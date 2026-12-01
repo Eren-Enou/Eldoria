@@ -1,0 +1,17 @@
+{
+  "schema": "material-experience-qualification-activation/v1",
+  "scope": "FixedQualificationOnly",
+  "scope_revision": "e2baeb6803df6f4a72f9a77604cc166ca497d4dc",
+  "runtime_revision": "fd577404f834d45ac1944d9b38fcbd058fd9d46f",
+  "source_id": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "binary_sha256": "8e56811f13ca60dce8ac1b3ad2430acae6d2da6309f072d26e5c491adea70a0e",
+  "compatibility_027": 100,
+  "compatibility_c1": 100,
+  "compatibility_fixed_c1": 50,
+  "native_fixed_configurations": 144,
+  "native_exact_repeats": 144,
+  "analytic_exclusions": 288,
+  "new_Experience_authorized": false,
+  "experiment028_authorized": false,
+  "compatibility_receipt_sha256": "2f54dbf94bdcd3a8bdc15147c0a4f60cd342430059dee184c667b86e87dffa8b"
+}
