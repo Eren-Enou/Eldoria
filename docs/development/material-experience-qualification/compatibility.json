@@ -1,0 +1,93 @@
+{
+  "schema": "material-experience-qualification-A1/v1",
+  "scope_revision": "e2baeb6803df6f4a72f9a77604cc166ca497d4dc",
+  "source_id": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "binary_sha256": "8e56811f13ca60dce8ac1b3ad2430acae6d2da6309f072d26e5c491adea70a0e",
+  "compatibility": {
+    "027_exact": 100,
+    "C1_exact": 100,
+    "Fixed_C1_exact": 50,
+    "source_id": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+    "new_candidate_worlds": 0
+  },
+  "legacy_inputs": {
+    "experiments/027/trials.jsonl.gz": {
+      "sha256": "c9a0402f39594018091bfeaea065a4ca3829811e0ba03d61722e01e9551c88dc",
+      "exact_registered_order": 100
+    },
+    "experiments/026/continuation-c1/trials.jsonl.gz": {
+      "sha256": "af58dbeaff7748c7eb365ded8d0fe9b77faf665ed54371d1e84cdddd8710de1c",
+      "exact_registered_order": 100
+    }
+  },
+  "checks": {
+    "fmt": 0,
+    "clippy_all_targets": 0,
+    "host_tests": {
+      "passed": 17,
+      "exit": 0
+    },
+    "reader_tests": {
+      "passed": 4,
+      "faults_rejected": [
+        "source",
+        "new_Experience",
+        "catalog",
+        "configuration",
+        "ineligible_mask",
+        "score",
+        "selection",
+        "work_cost",
+        "replenishment",
+        "duplicate_receipt",
+        "private_cell",
+        "future_cell",
+        "foreign_cell",
+        "invented_signal",
+        "active_adjustment",
+        "incomplete_campaign"
+      ],
+      "exit": 0
+    },
+    "reader_evidence_immutability": true,
+    "reader_json_roundtrip": true,
+    "failure_prefix_preservation": true,
+    "nonproducing_prepublication_refusals": 4,
+    "new_candidate_worlds": 0,
+    "fresh_001_026_027_custody": 0
+  },
+  "validation_test_hashes": {
+    "prototypes/material-experience-opportunity-study/tests/local.rs": "63dd83f3596a6eecc6a42a1f8be63485d421a3cd51fe56a10098d96768a41223",
+    "prototypes/material-experience/tests/local.rs": "7e2215cd7bc81b4fc232639e381ac8a6a3ec63220b64613b699007cf21165ce9"
+  },
+  "root_validation_reuse": {
+    "revision": "658bfa99ecd5d057e9e6512b391a233930fd6987",
+    "receipt": "docs/development/material-experience-next-study/verification.json",
+    "scope": "Unchanged root/protected sources:217 tests/fmt/Clippy/full001-024 read-only gate; new host freshly tested above"
+  },
+  "generated_source_changes": {
+    "original_generator_modified": false,
+    "old_generated_source_substitutions": 0,
+    "old_generated_source_appends": 0,
+    "new_outer_module": "qualification"
+  },
+  "development_corrections": [
+    "Unsupported stderr routing API in outer driver corrected before any candidate run; failed build preserved",
+    "Closure audit found original five integration tests absent from new crate; unchanged tests included with crate alias; all17 now pass"
+  ],
+  "logs": {
+    "fmt-complete.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build-initial-failure.log": "391194cecf7e33ed6eeae8a83f8111356367ceb32a975690ae8aa1d8cdacca08",
+    "build-corrected.log": "f6713ca7fa2ac704e30217aab4a8cacaa2dd3eca8d8e036c6c30ff0473334c62",
+    "clippy-complete.log": "9671260c3587b5aa399e0fd494add3f6cd9ab5e87743166dd4ca1fd789665755",
+    "tests-complete.log": "532bd447af0b02487b9a63434ecbcf0cfbf09c3ee86096b9a9cf946219dc1883",
+    "reader-tests.log": "866eacaebfd9090f58da2858e2967640dd4e78506da5c710e5207076ca9f94e7",
+    "compatibility-A1.log": "d3d67144118bb436d21a78693572423c791b0b14d12efd96b6d224f84a017f52",
+    "custody-A1.log": "717bba7779678bf6f4c88b2acc97a4366eaf53d002a2e93a5d0747fd3baaf31d",
+    "reader-immutability.json": "4e6ef9d7530b79df86ab681c322ad3d7b047fb9e033ded5a5c03996b3a95d8a5",
+    "failure-preservation-check.json": "849feb840af88b1b8d0c31ee72a32c370951a61da4fd02097ee3875b3355d475",
+    "prepublication-gate.json": "27eb9566eee5febb56846790a47d7362fbdd5e22466605230083c8df737acaff"
+  },
+  "qualification_not_started": true,
+  "new_Experience_not_authorized": true
+}

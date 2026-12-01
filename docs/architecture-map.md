@@ -4,6 +4,16 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Active Fixed-only material opportunity qualification
+
+The user's continuation authorizes the [qualification scope](development/material-experience-qualification/plan.md)
+after the design gate below. `prototypes/material-experience-opportunity-study/`
+adds an outer driver to unchanged generated027/C1 code; `tools/research-design/qualification_*.py`
+owns source publication, complete independent Fixed reconstruction and prospective
+selection. [Checkpoint](development/material-experience-qualification/checkpoint.md).
+Only144 predeclared Fixed configurations may run after published A1; no new Experience,
+028, adoption, protection extension or physics/default/population/horizon change.
+
 ## Next material-experience study — design gate only
 
 [Feasibility and NO-GO](development/material-experience-next-study/feasibility.md),
