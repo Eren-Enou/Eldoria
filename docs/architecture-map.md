@@ -4,6 +4,15 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Next material-experience study — design gate only
+
+[Feasibility and NO-GO](development/material-experience-next-study/feasibility.md),
+[proposed preregistration](development/material-experience-next-study/proposed-preregistration.md),
+and `tools/research-design/material_experience_feasibility.py`: read-only027
+reconstruction, failure/eligibility and lifetime barriers, proposed finite candidate
+space. No new study is registered or executed; no028,027 retuning or adoption.
+Protected001–026 unchanged. See the proposal's explicit future authorization gates.
+
 ## Optional development storage maintenance
 
 `tools/storage-maintenance/` owns read-only size reports and configurable warnings,

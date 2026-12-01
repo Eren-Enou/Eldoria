@@ -1,0 +1,229 @@
+{
+  "schema": "material-experience-design-audit/v1",
+  "scope": "Frozen027 reconstruction only; no new worlds or treatment",
+  "archive_sha256": "c9a0402f39594018091bfeaea065a4ca3829811e0ba03d61722e01e9551c88dc",
+  "source_sha256": {
+    "experiments/027/specification.md": "21d04a5c1da7cda5a1bed9a1b23834a218993d695f98f03ced16a73be5a5b6a0",
+    "experiments/027/results.md": "aad21139f157f0ad25d5318b02c50ca13c7914a22fb78deb05c1d57c3f8df247",
+    "experiments/027/source-freeze.json": "3df70165fbb8833ded59e0c88cb7291980e4676fdd786ce2abdd7cd553a4140e",
+    "experiments/027/archive-manifest.json": "2e9e49e9b7803ffa9d33fd32fee9e36d1867c90af269b922daa2d51ecd60d0a4",
+    "experiments/027/null-mechanism.json": "58b93e45f52e7cf3cd88f4b0faf42b8239131fa5159caf24a819abf519f3b3a8",
+    "experiments/027/registered-matrix.json": "26d55fd6bccaad640a3f809c1102fc8a2bd6b14fb7b40280418cf01c4e385581",
+    "prototypes/material-experience/src/experience.rs": "49a898bad83cbb54575cca7231f3e2ace4e7a21d4b9a9d6de54d12129f86a9b4",
+    "prototypes/material-experience/generate_host.py": "4241a3b1c99b7218f60aa4f83ee25da9382c97aa8e91f800736ceb80f8a008f5",
+    "prototypes/material-preparation/src/model.rs": "2b62ca86bb028540693d87267ef3bd0333c0606f3f97e5ffb4ea0fb312296a23",
+    "prototypes/material-preparation/src/coordinator.rs": "5f42ff0f8534636e5c1c3137fa3da7d97ff4d544ab373583c79d925821525979",
+    "prototypes/delayed-work-valuation/src/model.rs": "2fd7804855b3e2b25e17db7ba7ec8a3f9c26faff82b961292758e371b9e2d830",
+    "prototypes/delayed-work-valuation-c1/generate_host.py": "19a7dbd02e04a7206a573c48e190b8f40079593b2ca77f1f3d8d1817169df6b6",
+    "prototypes/continuous-world/src/model.rs": "7d9a3dce7a57a240a065528c3c8456fc6238b7c59376356c395b4b6efaf0018e"
+  },
+  "original_pairs": 50,
+  "normalized_inherited_bodies_equal": 50,
+  "counts": {
+    "Insufficient": 46,
+    "Taken": 83,
+    "access_expirations": 114,
+    "already_winning": 56,
+    "capacity_evictions": 7,
+    "changed_scores": 58,
+    "choices": 7819,
+    "choices_after_own_failure": 1209,
+    "eligible": 133,
+    "eligible_after_own_failure": 0,
+    "eligible_with_failure_cell": 0,
+    "eligible_with_feedback": 58,
+    "expectation_changes": 109,
+    "feedback_without_raw_knowledge": 64,
+    "margin_in_positive_flip_band": 0,
+    "still_losing": 2,
+    "terminal_expirations": 8
+  },
+  "failure_reading_stocks": {
+    "0": 45,
+    "1": 1
+  },
+  "eligible_margin_histogram": [
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": -39,
+      "sites": 2
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 4,
+      "sites": 12
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 8,
+      "sites": 2
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 10,
+      "sites": 4
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 12,
+      "sites": 1
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 14,
+      "sites": 4
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 16,
+      "sites": 2
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 18,
+      "sites": 2
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 20,
+      "sites": 2
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 21,
+      "sites": 40
+    },
+    {
+      "feedback": "empty",
+      "fixed_prepare_minus_other": 25,
+      "sites": 4
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": -39,
+      "sites": 2
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 3,
+      "sites": 1
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 4,
+      "sites": 6
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 5,
+      "sites": 1
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 6,
+      "sites": 3
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 8,
+      "sites": 2
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 9,
+      "sites": 2
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 11,
+      "sites": 6
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 13,
+      "sites": 1
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 14,
+      "sites": 2
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 15,
+      "sites": 1
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 16,
+      "sites": 2
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 18,
+      "sites": 1
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 24,
+      "sites": 24
+    },
+    {
+      "feedback": "retained",
+      "fixed_prepare_minus_other": 33,
+      "sites": 4
+    }
+  ],
+  "witnesses": {
+    "already_winning": {
+      "source025": 1,
+      "boundary": 7,
+      "choice": 0,
+      "owner": 0,
+      "tick": 7,
+      "hunger": 45,
+      "duration": 6,
+      "fixed_prepare": 44,
+      "other_action": "Invite",
+      "other_score": 20,
+      "gap": 24,
+      "cells": [
+        {
+          "owner": 0,
+          "received": 2,
+          "success": true
+        }
+      ]
+    },
+    "still_losing": {
+      "source025": 21,
+      "boundary": 21,
+      "choice": 0,
+      "owner": 0,
+      "tick": 25,
+      "hunger": 5,
+      "duration": 6,
+      "fixed_prepare": 4,
+      "other_action": "Invite",
+      "other_score": 43,
+      "gap": -39,
+      "cells": [
+        {
+          "owner": 0,
+          "received": 12,
+          "success": true
+        }
+      ]
+    }
+  },
+  "structural_findings": [
+    "Failure reveals globally nonrenewable stock<2; later own eligible Prepare impossible",
+    "24-tick preparation phase exhausts exclusive TTL24 before owner is available",
+    "Any reachable eligible retained feedback is success-only; adjustment is +10",
+    "Positive selection flip requires integer margin -9..0; no original site has it"
+  ],
+  "recommendation": "NO-GO treatment now: no verified natural flip-band witness; failure-caution endpoint structurally unavailable",
+  "proposed_candidate_count": 432,
+  "proposed_control_count": 9,
+  "proposed_native_qualification_count": 144
+}

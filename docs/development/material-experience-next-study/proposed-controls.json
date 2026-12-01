@@ -1,0 +1,424 @@
+{
+  "schema": "material-experience-design-controls/v1",
+  "status": "PROPOSED; NONE EXECUTED",
+  "arms_for_each": [
+    "Fixed",
+    "Experience"
+  ],
+  "rows": [
+    {
+      "id": "K00",
+      "label": "archived_already_winning",
+      "config": {
+        "family": "known",
+        "pair": 0,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "controlled"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 8,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Preserve original source1 score-only success witness"
+    },
+    {
+      "id": "K01",
+      "label": "archived_far_losing",
+      "config": {
+        "family": "atomic_inquiry",
+        "pair": 10,
+        "world": {
+          "case": "inquiry_conflict",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "controlled"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 4,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Preserve original source21 losing39-point margin"
+    },
+    {
+      "id": "K02",
+      "label": "long_phase_expiry",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 8,
+          "extraction_ticks": 8,
+          "preparation_ticks": 24,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "D32/preparation24 cannot carry own feedback to next available choice"
+    },
+    {
+      "id": "K03",
+      "label": "raw_unknown",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 8,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "ready_offsets": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "purpose": "Feedback/observer history cannot provide missing raw knowledge"
+    },
+    {
+      "id": "K04",
+      "label": "no_access",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": false,
+          "source_id": 0,
+          "raw_initial": 8,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Experience cannot manufacture legal access"
+    },
+    {
+      "id": "K05",
+      "label": "known_zero",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 0,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Known zero remains distinct from raw unknown; no fake failed attempt"
+    },
+    {
+      "id": "K06",
+      "label": "report_period7",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 7,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 8,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Observer report cadence placebo only"
+    },
+    {
+      "id": "K07",
+      "label": "report_period11",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 8,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Match K06 except report cadence"
+    },
+    {
+      "id": "K08",
+      "label": "odd_depletion",
+      "config": {
+        "family": "prospective_design_only",
+        "pair": null,
+        "world": {
+          "case": "scarcity",
+          "seed": 42,
+          "duration": 4,
+          "cadence": 8,
+          "horizon": 96,
+          "order": "Ascending",
+          "capacity": 2,
+          "period": 11,
+          "phase": "Epoch",
+          "mode": "Continuous",
+          "role": "candidate_not_run"
+        },
+        "valuation": "Baseline",
+        "preparation": {
+          "feature_enabled": true,
+          "access_enabled": true,
+          "source_id": 0,
+          "raw_initial": 3,
+          "extraction_ticks": 2,
+          "preparation_ticks": 4,
+          "observation": {
+            "period": 8,
+            "raw_offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ready_offsets": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "purpose": "Raw3 permits at most one success and leaves stock1; failure refreshes own knowledge"
+    }
+  ]
+}

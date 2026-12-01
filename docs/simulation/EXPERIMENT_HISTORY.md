@@ -456,3 +456,15 @@ expirations. Failure-feedback has no later eligible site; no meal attribution.
 Full independent100,17faults,exact native100 replay and full026 gate pass.
 [Results](../../experiments/027/results.md),[final report](../development/experiment-027-final-report.md).
 Not protected/adopted;001–026 unchanged. No028 or027 persistence acceptance.
+
+### Subsequent design-only opportunity review
+
+[Feasibility](../development/material-experience-next-study/feasibility.md) and
+[proposed preregistration](../development/material-experience-next-study/proposed-preregistration.md)
+end at a NO-GO for treatment on present opportunity evidence: failure reveals
+permanently insufficient raw stock and blocks later eligible Prepare;
+the long preparation phase also exhausts feedback TTL before availability.
+The independent read-only audit reproduces the original null and finds no archived
+eligible site in the positive flip band. This does not prove all success-driven
+effects impossible. Proposed configurations are not run or
+registered. No new experiment number, policy change, protection or adoption follows.

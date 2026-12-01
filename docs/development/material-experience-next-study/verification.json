@@ -1,0 +1,138 @@
+{
+  "schema": "material-experience-design-verification/v1",
+  "status": "PASS_DESIGN_GATE_NO_TREATMENT_ACTIVATION",
+  "baseline_revision": "5852e21949279f6734f200b697fd5a139933710f",
+  "scope": "Design only; no new qualification/treatment worlds, host, experiment number, adoption or behavior change",
+  "recommendation": "NO-GO treatment now; positive reachability unproved, failure caution structurally unavailable",
+  "checks": {
+    "diagnostic_tests": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0
+    },
+    "exact_published_artifacts": 0,
+    "root_fmt": 0,
+    "root_clippy_all_targets": 0,
+    "root_tests": {
+      "passed": 217,
+      "failed": 0,
+      "exit": 0
+    },
+    "historical_archive_replay": {
+      "command": "cargo run --release --locked -j 1 --example validate_contract",
+      "exit": 0,
+      "scope": "Existing historical001-024 only; original archives not regenerated in place"
+    },
+    "foundation026_custody": {
+      "exit": 0,
+      "portable": 495,
+      "raw_originals": 512,
+      "bindings": 93
+    },
+    "registration_source027": {
+      "exit": 0,
+      "source": "39cb0afcbd4c3dadbbac3c655687f82f77426b43060e5eea852b3301cf5c9c66"
+    },
+    "I1_reverse_projection": 0,
+    "post_gate_source_hashes_match_analysis": 13,
+    "final_local_links": 14
+  },
+  "catalog": {
+    "total": 432,
+    "analytic_exclusions": 288,
+    "requires_authorized_native_qualification": 144,
+    "controls": 9,
+    "conditional_selected_configurations": 15,
+    "conditional_treatment_worlds": 30,
+    "new_study_native_worlds_executed": 0
+  },
+  "saved_world_metadata_guard": {
+    "baseline_manifest": "target/storage-cleanup/audit-final.json",
+    "scope": "Prior retained world/session/notebook files: metadata identity check, not a new full content hash",
+    "files_checked": 13680,
+    "differences": []
+  },
+  "static_scope": {
+    "local_links_resolve": 14,
+    "catalog_nonfactor_fields_unchanged": 432,
+    "new_experiment_or_host_exists": false,
+    "protected_git_diff": ""
+  },
+  "validation_environment": {
+    "CARGO_INCREMENTAL": "0",
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0"
+  },
+  "benchmark": "Not applicable; no simulation runtime change",
+  "resolved_diagnostic_failure": "JSON histogram integer keys normalized to strings; complete archive JSON round-trip regression passes; initial failure log preserved",
+  "code_sha256": {
+    "tools/research-design/material_experience_feasibility.py": "11e2c4f621882864b6049da9552bd96003d66b896d1ff12da04c3fdb29983d09",
+    "tools/research-design/test_material_experience_feasibility.py": "c84bd8fc7417b0a3fe74ea69d699ce919050a228e382a45c9af82a8aaf9ebc05"
+  },
+  "artifact_sha256": {
+    "analysis.json": "c325b8b3cd193531d30b676dbc9c52368fd3ee67d527dff271eea93e2d283a34",
+    "feasibility.md": "1a8b662ec94ff3adefda0e68347aee6203769c84781741d03059c0b8d73939d0",
+    "proposed-candidates.json": "61ac6f4c82af737642dafa2711c08090dccf467950a4f37e834b0edac997b512",
+    "proposed-controls.json": "5fa021d9ce07c38a083e21f0c532f375c26357b255042ff877d2702c6c3c0ffe",
+    "proposed-preregistration.md": "0bd0eee56ad2b1c72201d3350647eb3ceecc13bc3db8f03fc4ea69ef7ff5b05c"
+  },
+  "log_sha256": {
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "clippy.log": "9d1bb3d7e3d7a9a6d8f46d15fe885c6f4e2f0fd12bcdb5708367bee8e6d50221",
+    "tests.log": "b6f889f3ce0d71df904b23cc89980442225abc5e3bc932808c5cdad5834e8e51",
+    "design-audit.log": "65be76a20e81363db4acd1448572045ef5f6b0638290257d44f3ccef7f857c08",
+    "design-delivery-check.log": "0677ae465d85ae7737c346987bfc861bee81927dca1f017400122f7a2dc78930",
+    "design-tests-delivery.log": "81cf8a58d4ff1c6f7fd26bcb8a0374bf24d2bc84d89f314baa6ba928bd0d2a77",
+    "custody-identities.log": "ffdac82d0e4abe2539cae8331e6d74e0b620edb8759c79cdbfe6da009e5defc2",
+    "static-scope.json": "25fb87623c89d62fc8d72b04faceb8b800e634c154d636daf33ecad1ed671329",
+    "saved-world-guard.json": "dd1d1b0b319bcdbd23dc6465ead4f500db32e1b9e379d318cd6f616f7a8d5863",
+    "archive-replay.log": "4021de699a73e7a80b71c8a2eebcfe26e772ae2e43edc3373f5fdc2449be3f4d",
+    "validation-status.json": "2066564dcfab19039283593a27d54ab981169a2520aff578c1d1b7c8b5d8550c",
+    "storage-after.log": "d02e29f7dcb530071e34a375043b001b170c98a4b84105f8cc6ddad99c92feba",
+    "storage-final.log": "279690007f4af521599a0260a2e22571f1750c5810c186dd2f585fa7c482f7ad"
+  },
+  "storage": {
+    "report": "target/storage-cleanup/material-experience-design-usage.json",
+    "report_sha256": "0623548da49f7e3032852d86bf65abc7cb14fd60a63f85dccce04f5038464889",
+    "total_repository_bytes": 39996657691,
+    "classification_bytes": {
+      "PRESERVE": 18607719280,
+      "UNKNOWN": 18978278302,
+      "REBUILDABLE": 2410657947,
+      "DISPOSABLE TEST OUTPUT": 2162,
+      "ACTIVE": 0
+    },
+    "safe_potential_bytes": 2410660109,
+    "process_blockers": 0,
+    "warnings": [
+      "unknown: 17.67 GiB exceeds 15 GiB"
+    ],
+    "cleanup_executed_this_goal": false,
+    "new_design_packet_bytes_before_final_receipt": 566362
+  },
+  "commands": [
+    {
+      "exit": 0,
+      "check": "fmt"
+    },
+    {
+      "exit": 0,
+      "check": "clippy"
+    },
+    {
+      "exit": 0,
+      "check": "tests"
+    },
+    {
+      "exit": 0,
+      "check": "archive_replay"
+    }
+  ],
+  "operational_report_refusal": {
+    "initial_exit": 1,
+    "cause": "Requested report outside maintenance-owned target/storage-cleanup; guard refused",
+    "corrected_exit": 0,
+    "log_preserved": "target/material-experience-design-review/storage-after.log"
+  }
+}
