@@ -1,0 +1,477 @@
+{
+  "schema": "eldoria-storage-cleanup-delivery/v1",
+  "date_local": "2026-11-30",
+  "workspace": "C:\\Users\\Aaron\\Eldoria",
+  "starting_revision": "ca47a576a97022a64a942a4409dba743d9119d2a",
+  "initial_logical_bytes": 84070504441,
+  "audit_logical_bytes": 84070565910,
+  "audit_classification_bytes": {
+    "PRESERVE": 18514586308,
+    "REBUILDABLE": 46556863569,
+    "UNKNOWN": 18999116033,
+    "DISPOSABLE TEST OUTPUT": 0,
+    "ACTIVE": 0
+  },
+  "manifest_sha256": "61e8fbb54b6763244fe727bdf3205d31d5fc0e47d5b7fb64288658c6f0545b87",
+  "deleted_files": 53219,
+  "deleted_logical_bytes": 46556863569,
+  "unique_eligible_file_data_bytes": 42344294483,
+  "disk_free_before_cleanup": 154595176448,
+  "disk_free_after_preservation_check": 196933296128,
+  "observed_free_space_increase_cleanup": 42338119680,
+  "disk_free_at_after_report": 196890370048,
+  "observed_free_space_increase_after_rebuild_checks": 42295193600,
+  "remaining_inventory_bytes_excluding_reports": 37704887622,
+  "maintenance_reports_bytes": 92422294,
+  "remaining_logical_bytes_including_reports": 37797309916,
+  "retained_files_content_verified": 48926,
+  "retained_hardlink_aliases": 87,
+  "process_blockers_after": 0,
+  "processes_terminated": 0,
+  "validation": {
+    "maintenance_tests": {
+      "run": 13,
+      "passed": 12,
+      "skipped": 1,
+      "exit": 0,
+      "skip_reason": "Windows symlink creation privilege unavailable; real junction and Cargo-lock regression pass"
+    },
+    "lifecycle_tests": {
+      "run": 6,
+      "passed": 6,
+      "exit": 0
+    },
+    "cargo_fmt_check": 0,
+    "cargo_check_first": 0,
+    "cargo_check_second": 0,
+    "cargo_target_roots_before_after_equal": true,
+    "cargo_target_root_count": 25,
+    "new_target_roots": 0,
+    "foundation026_identity": 0,
+    "registration_source027_identity": 0,
+    "I1_reverse_projection": 0,
+    "full_rust_clippy_tests_benchmark_scientific_replays": "Not rerun: no Rust/scientific source changes; cleanup-specific instruction avoids large campaigns. Fresh custody/source identities and retained byte verification complement preserved historical full validation."
+  },
+  "resolved_failure": {
+    "original_apply_exit": 1,
+    "phase": "After all deletions and both identity batches, final hashing tried reading a still-held Cargo lock",
+    "recovered_full_content_verification_exit": 0,
+    "fix": "Release Cargo locks after deletion and before full retained-file hashing",
+    "regression": "test_apply_releases_cargo_locks_before_hashing_retained_files passes"
+  },
+  "warnings": [
+    "unknown: 17.69 GiB exceeds 15 GiB"
+  ],
+  "deleted_directories": [
+    {
+      "path": "tools/workbench/target/release/examples",
+      "category": "compilation",
+      "logical_bytes": 20639967,
+      "files": 18
+    },
+    {
+      "path": "tools/workbench/target/release/deps",
+      "category": "compilation",
+      "logical_bytes": 1222976277,
+      "files": 896
+    },
+    {
+      "path": "tools/workbench/target/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 2878961839,
+      "files": 8470
+    },
+    {
+      "path": "tools/workbench/target/debug/examples",
+      "category": "compilation",
+      "logical_bytes": 33766114,
+      "files": 30
+    },
+    {
+      "path": "tools/workbench/target/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 2636199585,
+      "files": 1525
+    },
+    {
+      "path": "tools/portable-runner/target/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 141863047,
+      "files": 994
+    },
+    {
+      "path": "tools/portable-runner/target/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 152756272,
+      "files": 230
+    },
+    {
+      "path": "target/workbench-v2-tests/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 231944990,
+      "files": 1356
+    },
+    {
+      "path": "target/workbench-v2-tests/debug/examples",
+      "category": "compilation",
+      "logical_bytes": 15394042,
+      "files": 3
+    },
+    {
+      "path": "target/workbench-v2-tests/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 176173799,
+      "files": 83
+    },
+    {
+      "path": "target/workbench-v2-final/release/deps",
+      "category": "compilation",
+      "logical_bytes": 460081978,
+      "files": 444
+    },
+    {
+      "path": "target/workbench-v2-cli/release/examples",
+      "category": "compilation",
+      "logical_bytes": 2472186,
+      "files": 3
+    },
+    {
+      "path": "target/workbench-v2-cli/release/deps",
+      "category": "compilation",
+      "logical_bytes": 58417264,
+      "files": 68
+    },
+    {
+      "path": "target/workbench-core-acceptance/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 210187485,
+      "files": 1132
+    },
+    {
+      "path": "target/workbench-core-acceptance/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 166016146,
+      "files": 124
+    },
+    {
+      "path": "target/settlement-observer/release/examples",
+      "category": "compilation",
+      "logical_bytes": 4109533,
+      "files": 3
+    },
+    {
+      "path": "target/settlement-observer/release/deps",
+      "category": "compilation",
+      "logical_bytes": 593507495,
+      "files": 611
+    },
+    {
+      "path": "target/settlement-observer/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 401894032,
+      "files": 2111
+    },
+    {
+      "path": "target/settlement-observer/debug/examples",
+      "category": "compilation",
+      "logical_bytes": 100305885,
+      "files": 7
+    },
+    {
+      "path": "target/settlement-observer/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 1634367753,
+      "files": 977
+    },
+    {
+      "path": "target/settlement/release/deps",
+      "category": "compilation",
+      "logical_bytes": 217956918,
+      "files": 253
+    },
+    {
+      "path": "target/settlement/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 317560556,
+      "files": 1378
+    },
+    {
+      "path": "target/settlement/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 455302510,
+      "files": 386
+    },
+    {
+      "path": "target/release/examples",
+      "category": "compilation",
+      "logical_bytes": 305063599,
+      "files": 207
+    },
+    {
+      "path": "target/release/deps",
+      "category": "compilation",
+      "logical_bytes": 245696773,
+      "files": 208
+    },
+    {
+      "path": "target/portable-static/release/deps",
+      "category": "compilation",
+      "logical_bytes": 773394995,
+      "files": 652
+    },
+    {
+      "path": "target/portable-engine/release/deps",
+      "category": "compilation",
+      "logical_bytes": 290471851,
+      "files": 268
+    },
+    {
+      "path": "target/phase2-foundation/release/examples",
+      "category": "compilation",
+      "logical_bytes": 10193453,
+      "files": 3
+    },
+    {
+      "path": "target/phase2-foundation/release/deps",
+      "category": "compilation",
+      "logical_bytes": 233193423,
+      "files": 202
+    },
+    {
+      "path": "target/persistent-static/release/deps",
+      "category": "compilation",
+      "logical_bytes": 921052079,
+      "files": 692
+    },
+    {
+      "path": "target/persistent-delayed-work-world/release/deps",
+      "category": "compilation",
+      "logical_bytes": 357233842,
+      "files": 270
+    },
+    {
+      "path": "target/persistent-delayed-work-world/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 410780307,
+      "files": 107
+    },
+    {
+      "path": "target/persistent-delayed-work-world/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 153549172,
+      "files": 210
+    },
+    {
+      "path": "target/material-preparation-observer2/release/deps",
+      "category": "compilation",
+      "logical_bytes": 337373966,
+      "files": 208
+    },
+    {
+      "path": "target/material-preparation-observer2/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 974849763,
+      "files": 813
+    },
+    {
+      "path": "target/material-preparation-observer2/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 912955777,
+      "files": 321
+    },
+    {
+      "path": "target/material-preparation/release/deps",
+      "category": "compilation",
+      "logical_bytes": 268232021,
+      "files": 205
+    },
+    {
+      "path": "target/material-preparation/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 1864859962,
+      "files": 1520
+    },
+    {
+      "path": "target/material-preparation/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 918547934,
+      "files": 323
+    },
+    {
+      "path": "target/material-experience/release/deps",
+      "category": "compilation",
+      "logical_bytes": 269878739,
+      "files": 205
+    },
+    {
+      "path": "target/material-experience/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 2031964589,
+      "files": 1587
+    },
+    {
+      "path": "target/material-experience/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 918470711,
+      "files": 325
+    },
+    {
+      "path": "target/diagnostic025-build/release/deps",
+      "category": "compilation",
+      "logical_bytes": 264404815,
+      "files": 205
+    },
+    {
+      "path": "target/delayed-work-valuation/release/deps",
+      "category": "compilation",
+      "logical_bytes": 348193725,
+      "files": 324
+    },
+    {
+      "path": "target/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 5906619030,
+      "files": 17395
+    },
+    {
+      "path": "target/debug/examples",
+      "category": "compilation",
+      "logical_bytes": 5276772672,
+      "files": 465
+    },
+    {
+      "path": "target/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 2824304551,
+      "files": 590
+    },
+    {
+      "path": "target/continuous-world/release/examples",
+      "category": "compilation",
+      "logical_bytes": 4386007,
+      "files": 3
+    },
+    {
+      "path": "target/continuous-world/release/deps",
+      "category": "compilation",
+      "logical_bytes": 300241543,
+      "files": 208
+    },
+    {
+      "path": "target/continuous-world/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 1365127834,
+      "files": 1370
+    },
+    {
+      "path": "target/continuous-world/debug/examples",
+      "category": "compilation",
+      "logical_bytes": 77862991,
+      "files": 5
+    },
+    {
+      "path": "target/continuous-world/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 821619416,
+      "files": 326
+    },
+    {
+      "path": "target/activity-valuation/release/deps",
+      "category": "compilation",
+      "logical_bytes": 316204745,
+      "files": 217
+    },
+    {
+      "path": "target/activity-valuation/debug/incremental",
+      "category": "incremental",
+      "logical_bytes": 668630917,
+      "files": 599
+    },
+    {
+      "path": "target/activity-valuation/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 730925030,
+      "files": 321
+    },
+    {
+      "path": "target/026-v1-isolated/release/deps",
+      "category": "compilation",
+      "logical_bytes": 266985995,
+      "files": 205
+    },
+    {
+      "path": "target/026-c1-isolated/release/deps",
+      "category": "compilation",
+      "logical_bytes": 269316971,
+      "files": 205
+    },
+    {
+      "path": "prototypes/persistent-world/target/release/examples",
+      "category": "compilation",
+      "logical_bytes": 35227210,
+      "files": 24
+    },
+    {
+      "path": "prototypes/persistent-world/target/release/deps",
+      "category": "compilation",
+      "logical_bytes": 1000949158,
+      "files": 408
+    },
+    {
+      "path": "prototypes/persistent-world/target/debug/examples",
+      "category": "compilation",
+      "logical_bytes": 4278,
+      "files": 18
+    },
+    {
+      "path": "prototypes/persistent-world/target/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 801094890,
+      "files": 494
+    },
+    {
+      "path": "prototypes/persistent-material-world/target/debug/deps",
+      "category": "compilation",
+      "logical_bytes": 947373162,
+      "files": 409
+    }
+  ],
+  "evidence_sha256": {
+    "audit-final.json": "61e8fbb54b6763244fe727bdf3205d31d5fc0e47d5b7fb64288658c6f0545b87",
+    "audit-final.md": "08789d28613d066d252a4b1757fef8ff570a0003a35d10bf0f4823a63cd219da",
+    "audit-final-deletions.jsonl": "b90917a779aeece8048b8749e332a56a37b452ffcd507ebf2f00f127e7317429",
+    "apply.log": "951e666c651b11b9f279bc43e18bce62ac01557ee9364cc4fef6f63a45aba82e",
+    "recovered-final-verification.json": "cb6210c443c28611006209c7f1c64b8c427dedff9651a6cb2c93384f573dc8b9",
+    "recovered-final-verification.log": "f52378d09ea4ffef1779f9daf3f11bfe897841c4ac369449b37e719c9e807d17",
+    "maintenance-tests-final.log": "7c3f5879af590b9f2662f561bb8b17d6b0983294e4e72bc9d73f1e5c962fc76e",
+    "lifecycle-tests-final.log": "8f2049e1e73ca434a330f4a4f61cfd382aa26931510b9c29f6d4146e59f33246",
+    "reuse-regression.json": "ac0b0769aa21cb791d3d5238cc1fb69dc61d4d9ab7f0510d7763f3ef1be47f79",
+    "usage-after.json": "fb3591902ebe4793d7ba9d7ac2b31c1ef38f91ba425ffbafdff602a6862838a4",
+    "final-identities.log": "fab0a11b4d55e737af807efcd383ac6e7a3e73bb387e925008d12b33e40f9cd8",
+    "fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lifecycle-tests-delivery.log": "560c5cec96b38b19b67153b0b4ac0c8dd06f7e159ef5bdae0ff383eb720dd2ff",
+    "usage-final.json": "3e630be6d7770954a080c790881746a936f2b5075cf06cc37cf099aa2607db7d"
+  },
+  "final_tool_sha256": {
+    "tools/storage-maintenance/lifecycle.json": "68b6ca958213df31dab5574f213fa082d88f8eaf2be8d2796e829e120fa0aa3f",
+    "tools/storage-maintenance/lifecycle.py": "af1558ccfff9336ea7f87b9fdb1e65e111b3f5311429bc962b44406babdf5529",
+    "tools/storage-maintenance/maintain.py": "d09af48f6204e90068f6c5e669685f06faeee5d0fb87ed7f71cccc3e170075ae",
+    "tools/storage-maintenance/test_lifecycle.py": "9de557cfe90de2cc76e2eb0bf9e510fabcbf5f471efb8c1f272b86c6d1cc1f60",
+    "tools/storage-maintenance/test_maintain.py": "7726b39beb520f1fbc45ed3468b6ed6bdc50b54b2a91580e968977982623a4de"
+  },
+  "historical_receipts_preserved": {
+    "docs/development/experiment-026-full-foundation-validation.json": "7db4b53ada6a984569b526e2680cfd1fb12007de3bbaaf663f1ab7b6033d53af",
+    "docs/development/settlement-observer-notebook-validation.json": "51815ed8a88083fea2f6bd1b3f53d412ba7f8317b1c2578590a147107de48f56",
+    "experiments/027/verification.json": "301af087d545e6d8ac14d9380ff6b3fe985b212cc60c5d98614760ea9683ecde"
+  },
+  "final_usage_report": {
+    "total_bytes": 37797337052,
+    "inventory_bytes_excluding_reports": 37704914649,
+    "maintenance_report_bytes": 92422403,
+    "file_count": 53199,
+    "disk_free_bytes": 196805582848,
+    "warnings": [
+      "unknown: 17.69 GiB exceeds 15 GiB"
+    ]
+  }
+}

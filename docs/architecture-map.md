@@ -4,6 +4,15 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Optional development storage maintenance
+
+`tools/storage-maintenance/` owns read-only size reports and configurable warnings,
+stable headless Cargo/validation wrappers, explicit successful-log receipts and
+dry-run-first scoped cleanup. [Guide and local cleanup record](development/storage-maintenance.md).
+No simulation dependency or automatic deletion; saved worlds/evidence/unknowns stay
+preserved. Experiment026 v1/C1 Cargo targets remain disjoint. Safety and lifecycle
+regressions live alongside the tool.
+
 ## Eldoria native settlement observer
 
 `products/settlement-observer/` is a separate eframe desktop over the unchanged
