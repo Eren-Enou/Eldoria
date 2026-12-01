@@ -1,10 +1,15 @@
 # World of Individuals experiment index
 
+The subsequent [post hoc bottleneck analysis](../development/material-experience-follow-up/decision.md)
+explains the inquiry-conflict nulls from the existing144 Fixed histories. It proposes
+a separately gated scarcity question, without executing treatment or changing the
+failed six-stratum qualification rule. This is design work, not a new experiment.
+
 Unnumbered [material-opportunity qualification](../development/material-experience-qualification/results.md)
 completed144 Fixed worlds and144 exact repeats. Seven configurations qualify in
 three scarcity strata; three inquiry-conflict strata are missing. The published
 six-stratum rule gives NO-GO. No new Experience treatment,028 or adoption. Original027
-score-only null and protected001–026 remain unchanged.
+score-only null and protected001â€“026 remain unchanged.
 
 Separate product engineering: [Eldoria settlement](../../products/settlement/README.md)
 implements a finite headless autonomous world in its own workspace, with 8/12-person

@@ -19,10 +19,10 @@ binary SHA256 remains `8e56811f13ca60dce8ac1b3ad2430acae6d2da6309f072d26e5c491ad
 - Complete reader checks use frozen026 independent state/physics/cognition readers,
   C1 response-context checks and the complementary025 physical reader. New native
   Fixed learning must remain empty, with zero adjustment and expected50.
-- Fresh post-run001–026 custody:495 portable artifacts,512 raw originals and93
+- Fresh post-run001â€“026 custody:495 portable artifacts,512 raw originals and93
   additional source/review/evidence bindings pass; original027 identity and I1
   counted path projection/reverse checks pass. Source freeze and binary match.
-- The unchanged root formatting/Clippy/217 tests and full read-only001–024 archive
+- The unchanged root formatting/Clippy/217 tests and full read-only001â€“024 archive
   replay validation at658bfa9 are reused with fresh custody guards. The root source
   and fixtures did not change; this task freshly tests the new host and old-host parity.
 

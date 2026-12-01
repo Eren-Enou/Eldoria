@@ -1,0 +1,5558 @@
+{
+  "schema": "qualification-posthoc-bottlenecks/v1",
+  "scope": "post hoc descriptive diagnostics; no new native worlds or acceptance amendment",
+  "source": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "input_manifest_sha256": "8defaa79930cd48bb97858a42bc1937ff517f4fe7c4a5bbc21af578ce89dfa41",
+  "diagnostic_script_lf_sha256": "25d9555885caef53d6cb0baa18aeed2a3a1c56be43882f979d7e5905b6c3da2e",
+  "strata": {
+    "scarcity/Ascending": {
+      "worlds": 24,
+      "counts": {
+        "already_ahead": 104,
+        "choices": 2596,
+        "eligible": 179,
+        "eligible_with_success_feedback": 106,
+        "eligible_without_live_feedback": 73,
+        "flip_band": 2
+      },
+      "success_gap_histogram": {
+        "-2": 2,
+        "10": 1,
+        "11": 3,
+        "13": 2,
+        "14": 5,
+        "16": 1,
+        "18": 1,
+        "19": 2,
+        "20": 8,
+        "23": 6,
+        "24": 12,
+        "25": 2,
+        "26": 10,
+        "29": 6,
+        "31": 2,
+        "33": 21,
+        "35": 9,
+        "59": 4,
+        "63": 2,
+        "8": 3,
+        "9": 4
+      },
+      "success_competitors": {
+        "Invite": 92,
+        "Wait": 14
+      }
+    },
+    "scarcity/Descending": {
+      "worlds": 24,
+      "counts": {
+        "already_ahead": 105,
+        "choices": 2572,
+        "eligible": 181,
+        "eligible_with_success_feedback": 108,
+        "eligible_without_live_feedback": 73,
+        "flip_band": 3
+      },
+      "success_gap_histogram": {
+        "-2": 2,
+        "-6": 1,
+        "10": 2,
+        "11": 3,
+        "13": 1,
+        "14": 4,
+        "16": 1,
+        "20": 8,
+        "22": 2,
+        "23": 6,
+        "24": 13,
+        "26": 9,
+        "29": 6,
+        "33": 22,
+        "34": 1,
+        "35": 9,
+        "38": 2,
+        "4": 1,
+        "59": 4,
+        "63": 2,
+        "8": 3,
+        "9": 6
+      },
+      "success_competitors": {
+        "Invite": 95,
+        "Wait": 13
+      }
+    },
+    "scarcity/Rotating": {
+      "worlds": 24,
+      "counts": {
+        "already_ahead": 104,
+        "choices": 2572,
+        "eligible": 179,
+        "eligible_with_success_feedback": 106,
+        "eligible_without_live_feedback": 73,
+        "flip_band": 2
+      },
+      "success_gap_histogram": {
+        "-2": 2,
+        "10": 1,
+        "11": 3,
+        "13": 2,
+        "14": 5,
+        "16": 1,
+        "18": 1,
+        "19": 2,
+        "20": 8,
+        "23": 6,
+        "24": 12,
+        "25": 2,
+        "26": 10,
+        "29": 6,
+        "31": 2,
+        "33": 21,
+        "35": 9,
+        "59": 4,
+        "63": 2,
+        "8": 3,
+        "9": 4
+      },
+      "success_competitors": {
+        "Invite": 92,
+        "Wait": 14
+      }
+    },
+    "inquiry_conflict/Ascending": {
+      "worlds": 24,
+      "counts": {
+        "already_ahead": 48,
+        "choices": 3678,
+        "eligible": 189,
+        "eligible_with_success_feedback": 68,
+        "eligible_without_live_feedback": 121,
+        "too_far_behind": 20
+      },
+      "success_gap_histogram": {
+        "-35": 16,
+        "-39": 4,
+        "4": 27,
+        "6": 1,
+        "8": 20
+      },
+      "success_competitors": {
+        "Invite": 21,
+        "Wait": 47
+      }
+    },
+    "inquiry_conflict/Descending": {
+      "worlds": 24,
+      "counts": {
+        "already_ahead": 73,
+        "choices": 2373,
+        "eligible": 175,
+        "eligible_with_success_feedback": 76,
+        "eligible_without_live_feedback": 99,
+        "too_far_behind": 3
+      },
+      "success_gap_histogram": {
+        "-35": 2,
+        "-39": 1,
+        "10": 1,
+        "13": 4,
+        "4": 36,
+        "6": 1,
+        "8": 31
+      },
+      "success_competitors": {
+        "Invite": 6,
+        "Wait": 70
+      }
+    },
+    "inquiry_conflict/Rotating": {
+      "worlds": 24,
+      "counts": {
+        "already_ahead": 53,
+        "choices": 3139,
+        "eligible": 195,
+        "eligible_with_success_feedback": 74,
+        "eligible_without_live_feedback": 121,
+        "too_far_behind": 21
+      },
+      "success_gap_histogram": {
+        "-22": 1,
+        "-35": 16,
+        "-39": 4,
+        "4": 27,
+        "6": 1,
+        "8": 20,
+        "9": 5
+      },
+      "success_competitors": {
+        "Invite": 27,
+        "Wait": 47
+      }
+    }
+  },
+  "worlds": {
+    "C012": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 106,
+        "eligible": 6,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 1,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C013": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 105,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "26": 1,
+        "29": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 9,
+        "choice": 1,
+        "owner": 3,
+        "tick": 9,
+        "P": 49,
+        "Q": 23,
+        "gap": 26,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 50,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C014": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 112,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "26": 1,
+        "29": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 11,
+        "choice": 0,
+        "owner": 1,
+        "tick": 11,
+        "P": 49,
+        "Q": 23,
+        "gap": 26,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 50,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C015": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 111,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 1,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C016": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 104,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "24": 4
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 0,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C017": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 106,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "11": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 2,
+        "owner": 3,
+        "tick": 19,
+        "P": 19,
+        "Q": 8,
+        "gap": 11,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 20,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 11
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C018": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 115,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 21,
+        "choice": 1,
+        "owner": 1,
+        "tick": 21,
+        "P": 24,
+        "Q": 10,
+        "gap": 14,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 25,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C019": {
+      "counts": {
+        "already_ahead": 3,
+        "choices": 131,
+        "eligible": 5,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 1,
+        "tick": 14,
+        "P": 14,
+        "Q": 0,
+        "gap": 14,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C020": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 114,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "9": 4,
+        "24": 4
+      },
+      "success_competitors": {
+        "Invite": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 0,
+        "tick": 14,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C021": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 137,
+        "eligible": 9,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "11": 2,
+        "16": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 1,
+        "owner": 2,
+        "tick": 19,
+        "P": 19,
+        "Q": 8,
+        "gap": 11,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 20,
+        "live_success_ages": [
+          15,
+          5
+        ],
+        "distance_from_flip_band": 11
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C022": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 144,
+        "eligible": 9,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "14": 2,
+        "19": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 21,
+        "choice": 0,
+        "owner": 0,
+        "tick": 21,
+        "P": 24,
+        "Q": 10,
+        "gap": 14,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 25,
+        "live_success_ages": [
+          15,
+          5
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C023": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 148,
+        "eligible": 10,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "19": 1,
+        "24": 1,
+        "26": 1,
+        "31": 2
+      },
+      "success_competitors": {
+        "Invite": 4,
+        "Wait": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 1,
+        "tick": 14,
+        "P": 14,
+        "Q": 0,
+        "gap": 14,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C036": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 98,
+        "eligible": 5,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "33": 1
+      },
+      "success_competitors": {
+        "Invite": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 1,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C037": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 2,
+        "tick": 15,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C038": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 17,
+        "choice": 0,
+        "owner": 0,
+        "tick": 17,
+        "P": 63,
+        "Q": 28,
+        "gap": 35,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 60,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 35
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C039": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 0,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C040": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 88,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "33": 4
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 0,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C041": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 95,
+        "eligible": 6,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "23": 2,
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 28,
+        "choice": 2,
+        "owner": 2,
+        "tick": 28,
+        "P": 38,
+        "Q": 15,
+        "gap": 23,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 23
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C042": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 103,
+        "eligible": 7,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 2,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-2": 1,
+        "23": 1,
+        "25": 1,
+        "35": 2
+      },
+      "success_competitors": {
+        "Invite": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 30,
+          "choice": 0,
+          "owner": 0,
+          "tick": 30,
+          "P": 38,
+          "Q": 40,
+          "gap": -2,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            22,
+            9
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Ascending"
+    },
+    "C043": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 100,
+        "eligible": 6,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "20": 2,
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 26,
+        "choice": 0,
+        "owner": 0,
+        "tick": 26,
+        "P": 33,
+        "Q": 13,
+        "gap": 20,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 30,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 20
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C044": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 90,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "20": 4,
+        "33": 4
+      },
+      "success_competitors": {
+        "Invite": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 26,
+        "choice": 0,
+        "owner": 0,
+        "tick": 26,
+        "P": 33,
+        "Q": 13,
+        "gap": 20,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 30,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 20
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C045": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 100,
+        "eligible": 11,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "8": 1,
+        "10": 1,
+        "13": 1,
+        "23": 2,
+        "33": 2,
+        "35": 1
+      },
+      "success_competitors": {
+        "Invite": 7,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 57,
+        "choice": 1,
+        "owner": 3,
+        "tick": 57,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C046": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 103,
+        "eligible": 14,
+        "eligible_with_success_feedback": 9,
+        "eligible_without_live_feedback": 5,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-2": 1,
+        "13": 1,
+        "18": 1,
+        "23": 1,
+        "25": 1,
+        "35": 3,
+        "63": 1
+      },
+      "success_competitors": {
+        "Invite": 6,
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 30,
+          "choice": 0,
+          "owner": 0,
+          "tick": 30,
+          "P": 38,
+          "Q": 40,
+          "gap": -2,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            22,
+            9
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Ascending"
+    },
+    "C047": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 104,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "8": 2,
+        "20": 2,
+        "33": 2,
+        "35": 1,
+        "63": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 39,
+        "choice": 0,
+        "owner": 0,
+        "tick": 39,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Ascending"
+    },
+    "C084": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 99,
+        "eligible": 6,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "24": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 2,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C085": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 107,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "26": 1,
+        "29": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 9,
+        "choice": 1,
+        "owner": 3,
+        "tick": 9,
+        "P": 49,
+        "Q": 23,
+        "gap": 26,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 50,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C086": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 106,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "26": 1,
+        "29": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 11,
+        "choice": 0,
+        "owner": 1,
+        "tick": 11,
+        "P": 49,
+        "Q": 23,
+        "gap": 26,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 50,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C087": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 106,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 1,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C088": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 102,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "24": 4
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 0,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C089": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 114,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "11": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 2,
+        "owner": 3,
+        "tick": 19,
+        "P": 19,
+        "Q": 8,
+        "gap": 11,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 20,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 11
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C090": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 107,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 21,
+        "choice": 1,
+        "owner": 1,
+        "tick": 21,
+        "P": 24,
+        "Q": 10,
+        "gap": 14,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 25,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C091": {
+      "counts": {
+        "already_ahead": 3,
+        "choices": 135,
+        "eligible": 5,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "9": 1,
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 1,
+        "tick": 14,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C092": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 112,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "9": 4,
+        "24": 4
+      },
+      "success_competitors": {
+        "Invite": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 0,
+        "tick": 14,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C093": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 135,
+        "eligible": 9,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "11": 2,
+        "16": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 1,
+        "owner": 2,
+        "tick": 19,
+        "P": 19,
+        "Q": 8,
+        "gap": 11,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 20,
+        "live_success_ages": [
+          15,
+          5
+        ],
+        "distance_from_flip_band": 11
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C094": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 138,
+        "eligible": 10,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 3,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-6": 1,
+        "14": 2,
+        "26": 1,
+        "29": 1,
+        "34": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 29,
+        "choice": 3,
+        "owner": 3,
+        "tick": 29,
+        "P": 34,
+        "Q": 40,
+        "gap": -6,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 29,
+        "choice": 3,
+        "owner": 3,
+        "tick": 29,
+        "P": 34,
+        "Q": 40,
+        "gap": -6,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 29,
+          "choice": 3,
+          "owner": 3,
+          "tick": 29,
+          "P": 34,
+          "Q": 40,
+          "gap": -6,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            15,
+            8
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Descending"
+    },
+    "C095": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 151,
+        "eligible": 11,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "4": 1,
+        "9": 1,
+        "14": 1,
+        "22": 2,
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 6,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 28,
+        "choice": 0,
+        "owner": 0,
+        "tick": 28,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          16,
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C108": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 86,
+        "eligible": 6,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 2,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C109": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 2,
+        "tick": 15,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C110": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 17,
+        "choice": 0,
+        "owner": 0,
+        "tick": 17,
+        "P": 63,
+        "Q": 28,
+        "gap": 35,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 60,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 35
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C111": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 0,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C112": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 88,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "33": 4
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 0,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C113": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 101,
+        "eligible": 6,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "23": 2,
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 28,
+        "choice": 2,
+        "owner": 2,
+        "tick": 28,
+        "P": 38,
+        "Q": 15,
+        "gap": 23,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 23
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C114": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 98,
+        "eligible": 7,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 2,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-2": 1,
+        "23": 1,
+        "35": 2,
+        "38": 1
+      },
+      "success_competitors": {
+        "Invite": 4,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 30,
+        "choice": 1,
+        "owner": 1,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 30,
+        "choice": 1,
+        "owner": 1,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 30,
+          "choice": 1,
+          "owner": 1,
+          "tick": 30,
+          "P": 38,
+          "Q": 40,
+          "gap": -2,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            22,
+            9
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Descending"
+    },
+    "C115": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 101,
+        "eligible": 6,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "20": 2,
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 26,
+        "choice": 0,
+        "owner": 0,
+        "tick": 26,
+        "P": 33,
+        "Q": 13,
+        "gap": 20,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 30,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 20
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C116": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 88,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "20": 4,
+        "33": 4
+      },
+      "success_competitors": {
+        "Invite": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 26,
+        "choice": 0,
+        "owner": 0,
+        "tick": 26,
+        "P": 33,
+        "Q": 13,
+        "gap": 20,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 30,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 20
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C117": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 109,
+        "eligible": 11,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "8": 1,
+        "10": 1,
+        "13": 1,
+        "23": 2,
+        "33": 2,
+        "35": 1
+      },
+      "success_competitors": {
+        "Invite": 7,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 57,
+        "choice": 1,
+        "owner": 3,
+        "tick": 57,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C118": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 100,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-2": 1,
+        "10": 1,
+        "23": 1,
+        "35": 3,
+        "38": 1,
+        "63": 1
+      },
+      "success_competitors": {
+        "Invite": 6,
+        "Wait": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 30,
+        "choice": 1,
+        "owner": 1,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 30,
+        "choice": 1,
+        "owner": 1,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 30,
+          "choice": 1,
+          "owner": 1,
+          "tick": 30,
+          "P": 38,
+          "Q": 40,
+          "gap": -2,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            22,
+            9
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Descending"
+    },
+    "C119": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 107,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "8": 2,
+        "20": 2,
+        "33": 2,
+        "35": 1,
+        "63": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 39,
+        "choice": 0,
+        "owner": 0,
+        "tick": 39,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Descending"
+    },
+    "C156": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 106,
+        "eligible": 6,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 1,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C157": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 109,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "26": 1,
+        "29": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 9,
+        "choice": 1,
+        "owner": 3,
+        "tick": 9,
+        "P": 49,
+        "Q": 23,
+        "gap": 26,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 50,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C158": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 112,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "26": 1,
+        "29": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 11,
+        "choice": 0,
+        "owner": 1,
+        "tick": 11,
+        "P": 49,
+        "Q": 23,
+        "gap": 26,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 50,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C159": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 111,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 1,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C160": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 104,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "24": 4
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 7,
+        "choice": 0,
+        "owner": 0,
+        "tick": 7,
+        "P": 44,
+        "Q": 20,
+        "gap": 24,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 45,
+        "live_success_ages": [
+          5
+        ],
+        "distance_from_flip_band": 24
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C161": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 105,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "11": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 2,
+        "owner": 3,
+        "tick": 19,
+        "P": 19,
+        "Q": 8,
+        "gap": 11,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 20,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 11
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C162": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 108,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 21,
+        "choice": 1,
+        "owner": 1,
+        "tick": 21,
+        "P": 24,
+        "Q": 10,
+        "gap": 14,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 25,
+        "live_success_ages": [
+          15,
+          8
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C163": {
+      "counts": {
+        "already_ahead": 3,
+        "choices": 134,
+        "eligible": 5,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "24": 1,
+        "26": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 1,
+        "tick": 14,
+        "P": 14,
+        "Q": 0,
+        "gap": 14,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C164": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 110,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "9": 4,
+        "24": 4
+      },
+      "success_competitors": {
+        "Invite": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 0,
+        "tick": 14,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C165": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 131,
+        "eligible": 9,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "11": 2,
+        "16": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 1,
+        "owner": 2,
+        "tick": 19,
+        "P": 19,
+        "Q": 8,
+        "gap": 11,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 20,
+        "live_success_ages": [
+          15,
+          5
+        ],
+        "distance_from_flip_band": 11
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C166": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 129,
+        "eligible": 9,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "14": 2,
+        "19": 1,
+        "26": 1,
+        "29": 1,
+        "59": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 21,
+        "choice": 0,
+        "owner": 0,
+        "tick": 21,
+        "P": 24,
+        "Q": 10,
+        "gap": 14,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 25,
+        "live_success_ages": [
+          15,
+          5
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C167": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 148,
+        "eligible": 10,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "14": 1,
+        "19": 1,
+        "24": 1,
+        "26": 1,
+        "31": 2
+      },
+      "success_competitors": {
+        "Invite": 4,
+        "Wait": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 14,
+        "choice": 0,
+        "owner": 1,
+        "tick": 14,
+        "P": 14,
+        "Q": 0,
+        "gap": 14,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          12,
+          5
+        ],
+        "distance_from_flip_band": 14
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C180": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 98,
+        "eligible": 5,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "33": 1
+      },
+      "success_competitors": {
+        "Invite": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 1,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C181": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 2,
+        "tick": 15,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C182": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 17,
+        "choice": 0,
+        "owner": 0,
+        "tick": 17,
+        "P": 63,
+        "Q": 28,
+        "gap": 35,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 60,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 35
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C183": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 94,
+        "eligible": 4,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 0,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C184": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 88,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "33": 4
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 13,
+        "choice": 0,
+        "owner": 0,
+        "tick": 13,
+        "P": 58,
+        "Q": 25,
+        "gap": 33,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 55,
+        "live_success_ages": [
+          9
+        ],
+        "distance_from_flip_band": 33
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C185": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 101,
+        "eligible": 6,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "23": 2,
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 28,
+        "choice": 2,
+        "owner": 2,
+        "tick": 28,
+        "P": 38,
+        "Q": 15,
+        "gap": 23,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 23
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C186": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 100,
+        "eligible": 7,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 2,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-2": 1,
+        "23": 1,
+        "25": 1,
+        "35": 2
+      },
+      "success_competitors": {
+        "Invite": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 30,
+          "choice": 0,
+          "owner": 0,
+          "tick": 30,
+          "P": 38,
+          "Q": 40,
+          "gap": -2,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            22,
+            9
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Rotating"
+    },
+    "C187": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 101,
+        "eligible": 6,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "20": 2,
+        "33": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 26,
+        "choice": 0,
+        "owner": 0,
+        "tick": 26,
+        "P": 33,
+        "Q": 13,
+        "gap": 20,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 30,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 20
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C188": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 86,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "20": 4,
+        "33": 4
+      },
+      "success_competitors": {
+        "Invite": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 26,
+        "choice": 0,
+        "owner": 0,
+        "tick": 26,
+        "P": 33,
+        "Q": 13,
+        "gap": 20,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 30,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 20
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C189": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 102,
+        "eligible": 11,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "8": 1,
+        "10": 1,
+        "13": 1,
+        "23": 2,
+        "33": 2,
+        "35": 1
+      },
+      "success_competitors": {
+        "Invite": 7,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 57,
+        "choice": 1,
+        "owner": 3,
+        "tick": 57,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C190": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 103,
+        "eligible": 14,
+        "eligible_with_success_feedback": 9,
+        "eligible_without_live_feedback": 5,
+        "flip_band": 1
+      },
+      "success_gap_histogram": {
+        "-2": 1,
+        "13": 1,
+        "18": 1,
+        "23": 1,
+        "25": 1,
+        "35": 3,
+        "63": 1
+      },
+      "success_competitors": {
+        "Invite": 6,
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "P": 38,
+        "Q": 40,
+        "gap": -2,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 35,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 0
+      },
+      "sites": [
+        {
+          "boundary": 30,
+          "choice": 0,
+          "owner": 0,
+          "tick": 30,
+          "P": 38,
+          "Q": 40,
+          "gap": -2,
+          "competitor": "Invite",
+          "selected": "Invite",
+          "hunger": 35,
+          "live_success_ages": [
+            22,
+            9
+          ],
+          "distance_from_flip_band": 0
+        }
+      ],
+      "stratum": "scarcity/Rotating"
+    },
+    "C191": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 104,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "8": 2,
+        "20": 2,
+        "33": 2,
+        "35": 1,
+        "63": 1
+      },
+      "success_competitors": {
+        "Invite": 5,
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 39,
+        "choice": 0,
+        "owner": 0,
+        "tick": 39,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          22,
+          9
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "scarcity/Rotating"
+    },
+    "C228": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 181,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-39": 2,
+        "4": 1,
+        "6": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 2,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 21,
+        "choice": 0,
+        "owner": 0,
+        "tick": 25,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 30
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C229": {
+      "counts": {
+        "choices": 157,
+        "eligible": 6,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-39": 1
+      },
+      "success_competitors": {
+        "Invite": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 16,
+        "choice": 0,
+        "owner": 0,
+        "tick": 20,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 30
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 16,
+        "choice": 0,
+        "owner": 0,
+        "tick": 20,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 30
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C230": {
+      "counts": {
+        "choices": 157,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C231": {
+      "counts": {
+        "choices": 161,
+        "eligible": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C232": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 149,
+        "eligible": 6,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 1
+      },
+      "success_competitors": {
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C233": {
+      "counts": {
+        "choices": 151,
+        "eligible": 6,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-39": 1
+      },
+      "success_competitors": {
+        "Invite": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 16,
+        "choice": 0,
+        "owner": 0,
+        "tick": 20,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 30
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 16,
+        "choice": 0,
+        "owner": 0,
+        "tick": 20,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 30
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C234": {
+      "counts": {
+        "choices": 151,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C235": {
+      "counts": {
+        "choices": 151,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C236": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 172,
+        "eligible": 12,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 7
+      },
+      "success_competitors": {
+        "Wait": 7
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C237": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 175,
+        "eligible": 11,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 6
+      },
+      "success_competitors": {
+        "Wait": 6
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C238": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 159,
+        "eligible": 12,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 7
+      },
+      "success_competitors": {
+        "Wait": 7
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C239": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 176,
+        "eligible": 10,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 5
+      },
+      "success_competitors": {
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C252": {
+      "counts": {
+        "choices": 147,
+        "eligible": 7,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C253": {
+      "counts": {
+        "choices": 147,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C254": {
+      "counts": {
+        "choices": 147,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C255": {
+      "counts": {
+        "choices": 147,
+        "eligible": 7,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C256": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 162,
+        "eligible": 8,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2,
+        "8": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 23,
+        "choice": 0,
+        "owner": 0,
+        "tick": 27,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C257": {
+      "counts": {
+        "choices": 115,
+        "eligible": 7,
+        "eligible_without_live_feedback": 7
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C258": {
+      "counts": {
+        "choices": 132,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C259": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 162,
+        "eligible": 8,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2,
+        "8": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 23,
+        "choice": 0,
+        "owner": 0,
+        "tick": 27,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C260": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 165,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 3
+      },
+      "success_gap_histogram": {
+        "-35": 3,
+        "8": 5
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C261": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 114,
+        "eligible": 12,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 7,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-35": 1,
+        "8": 4
+      },
+      "success_competitors": {
+        "Invite": 1,
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C262": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 135,
+        "eligible": 10,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-35": 1,
+        "8": 4
+      },
+      "success_competitors": {
+        "Invite": 1,
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C263": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 165,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 3
+      },
+      "success_gap_histogram": {
+        "-35": 3,
+        "8": 5
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Ascending"
+    },
+    "C300": {
+      "counts": {
+        "choices": 96,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C301": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 124,
+        "eligible": 3,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "4": 1
+      },
+      "success_competitors": {
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C302": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 114,
+        "eligible": 3,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 2
+      },
+      "success_gap_histogram": {
+        "4": 1
+      },
+      "success_competitors": {
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 1,
+        "tick": 37,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          11
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C303": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 114,
+        "eligible": 4,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {
+        "4": 1
+      },
+      "success_competitors": {
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 1,
+        "tick": 37,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          11
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C304": {
+      "counts": {
+        "choices": 78,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C305": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 81,
+        "eligible": 6,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "4": 2
+      },
+      "success_competitors": {
+        "Wait": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C306": {
+      "counts": {
+        "already_ahead": 3,
+        "choices": 116,
+        "eligible": 7,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "4": 3
+      },
+      "success_competitors": {
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C307": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 115,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "4": 4
+      },
+      "success_competitors": {
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C308": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 133,
+        "eligible": 12,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 7
+      },
+      "success_competitors": {
+        "Wait": 7
+      },
+      "nearest_observed_site": {
+        "boundary": 11,
+        "choice": 1,
+        "owner": 2,
+        "tick": 28,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          7
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C309": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 89,
+        "eligible": 10,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "4": 6
+      },
+      "success_competitors": {
+        "Wait": 6
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C310": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 87,
+        "eligible": 9,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "4": 5
+      },
+      "success_competitors": {
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C311": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 88,
+        "eligible": 14,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 6,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-39": 1,
+        "4": 6,
+        "6": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 6
+      },
+      "nearest_observed_site": {
+        "boundary": 15,
+        "choice": 0,
+        "owner": 0,
+        "tick": 32,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 40,
+        "choice": 3,
+        "owner": 3,
+        "tick": 57,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          23,
+          10
+        ],
+        "distance_from_flip_band": 30
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C324": {
+      "counts": {
+        "choices": 88,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C325": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 74,
+        "eligible": 6,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 4,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-35": 1,
+        "13": 1
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 21,
+        "choice": 1,
+        "owner": 1,
+        "tick": 50,
+        "P": 18,
+        "Q": 5,
+        "gap": 13,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          22
+        ],
+        "distance_from_flip_band": 13
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 19,
+        "choice": 0,
+        "owner": 0,
+        "tick": 36,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C326": {
+      "counts": {
+        "choices": 79,
+        "eligible": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C327": {
+      "counts": {
+        "choices": 69,
+        "eligible": 3,
+        "eligible_without_live_feedback": 3
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C328": {
+      "counts": {
+        "choices": 68,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C329": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 101,
+        "eligible": 8,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "8": 4
+      },
+      "success_competitors": {
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 0,
+        "owner": 0,
+        "tick": 36,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C330": {
+      "counts": {
+        "already_ahead": 3,
+        "choices": 102,
+        "eligible": 7,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "8": 2,
+        "13": 1
+      },
+      "success_competitors": {
+        "Wait": 3
+      },
+      "nearest_observed_site": {
+        "boundary": 23,
+        "choice": 0,
+        "owner": 0,
+        "tick": 40,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C331": {
+      "counts": {
+        "already_ahead": 3,
+        "choices": 118,
+        "eligible": 7,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "8": 2,
+        "10": 1
+      },
+      "success_competitors": {
+        "Invite": 1,
+        "Wait": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 0,
+        "owner": 0,
+        "tick": 36,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C332": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 132,
+        "eligible": 10,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-35": 1,
+        "8": 4
+      },
+      "success_competitors": {
+        "Invite": 1,
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 2,
+        "owner": 2,
+        "tick": 36,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 19,
+        "choice": 0,
+        "owner": 0,
+        "tick": 36,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C333": {
+      "counts": {
+        "already_ahead": 8,
+        "choices": 117,
+        "eligible": 12,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "8": 8
+      },
+      "success_competitors": {
+        "Wait": 8
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 0,
+        "owner": 0,
+        "tick": 36,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C334": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 90,
+        "eligible": 11,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {
+        "8": 6,
+        "13": 1
+      },
+      "success_competitors": {
+        "Wait": 7
+      },
+      "nearest_observed_site": {
+        "boundary": 23,
+        "choice": 0,
+        "owner": 0,
+        "tick": 40,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C335": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 100,
+        "eligible": 11,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "8": 5,
+        "13": 1
+      },
+      "success_competitors": {
+        "Wait": 6
+      },
+      "nearest_observed_site": {
+        "boundary": 19,
+        "choice": 0,
+        "owner": 0,
+        "tick": 36,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Descending"
+    },
+    "C372": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 142,
+        "eligible": 7,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 3,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-39": 2,
+        "4": 1,
+        "6": 1
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 2,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 21,
+        "choice": 0,
+        "owner": 0,
+        "tick": 25,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 30
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C373": {
+      "counts": {
+        "choices": 132,
+        "eligible": 6,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-39": 1
+      },
+      "success_competitors": {
+        "Invite": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 16,
+        "choice": 0,
+        "owner": 0,
+        "tick": 20,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 30
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 16,
+        "choice": 0,
+        "owner": 0,
+        "tick": 20,
+        "P": 4,
+        "Q": 43,
+        "gap": -39,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          8
+        ],
+        "distance_from_flip_band": 30
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C374": {
+      "counts": {
+        "choices": 132,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C375": {
+      "counts": {
+        "choices": 136,
+        "eligible": 4,
+        "eligible_without_live_feedback": 4
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C376": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 144,
+        "eligible": 6,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 1
+      },
+      "success_competitors": {
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C377": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 116,
+        "eligible": 9,
+        "eligible_with_success_feedback": 4,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-39": 1,
+        "-22": 1,
+        "9": 2
+      },
+      "success_competitors": {
+        "Invite": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 18,
+        "choice": 1,
+        "owner": 1,
+        "tick": 35,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          21
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 18,
+        "choice": 0,
+        "owner": 0,
+        "tick": 35,
+        "P": 19,
+        "Q": 41,
+        "gap": -22,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 20,
+        "live_success_ages": [
+          23
+        ],
+        "distance_from_flip_band": 13
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C378": {
+      "counts": {
+        "already_ahead": 2,
+        "choices": 116,
+        "eligible": 7,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "9": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 18,
+        "choice": 1,
+        "owner": 1,
+        "tick": 35,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          21
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C379": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 121,
+        "eligible": 6,
+        "eligible_with_success_feedback": 1,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "9": 1
+      },
+      "success_competitors": {
+        "Invite": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 18,
+        "choice": 3,
+        "owner": 3,
+        "tick": 35,
+        "P": 14,
+        "Q": 5,
+        "gap": 9,
+        "competitor": "Invite",
+        "selected": "Prepare",
+        "hunger": 15,
+        "live_success_ages": [
+          21
+        ],
+        "distance_from_flip_band": 9
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C380": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 152,
+        "eligible": 12,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 7
+      },
+      "success_competitors": {
+        "Wait": 7
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C381": {
+      "counts": {
+        "already_ahead": 6,
+        "choices": 157,
+        "eligible": 11,
+        "eligible_with_success_feedback": 6,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 6
+      },
+      "success_competitors": {
+        "Wait": 6
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C382": {
+      "counts": {
+        "already_ahead": 7,
+        "choices": 149,
+        "eligible": 12,
+        "eligible_with_success_feedback": 7,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 7
+      },
+      "success_competitors": {
+        "Wait": 7
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C383": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 156,
+        "eligible": 10,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {
+        "4": 5
+      },
+      "success_competitors": {
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 12,
+        "choice": 1,
+        "owner": 2,
+        "tick": 16,
+        "P": 4,
+        "Q": 0,
+        "gap": 4,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          6
+        ],
+        "distance_from_flip_band": 4
+      },
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C396": {
+      "counts": {
+        "choices": 125,
+        "eligible": 7,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C397": {
+      "counts": {
+        "choices": 125,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C398": {
+      "counts": {
+        "choices": 125,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C399": {
+      "counts": {
+        "choices": 125,
+        "eligible": 7,
+        "eligible_with_success_feedback": 2,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2
+      },
+      "success_competitors": {
+        "Invite": 2
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C400": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 132,
+        "eligible": 8,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2,
+        "8": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 23,
+        "choice": 0,
+        "owner": 0,
+        "tick": 27,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C401": {
+      "counts": {
+        "choices": 109,
+        "eligible": 7,
+        "eligible_without_live_feedback": 7
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C402": {
+      "counts": {
+        "choices": 114,
+        "eligible": 5,
+        "eligible_without_live_feedback": 5
+      },
+      "success_gap_histogram": {},
+      "success_competitors": {},
+      "nearest_observed_site": null,
+      "nearest_nonwinning_site": null,
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C403": {
+      "counts": {
+        "already_ahead": 1,
+        "choices": 132,
+        "eligible": 8,
+        "eligible_with_success_feedback": 3,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 2
+      },
+      "success_gap_histogram": {
+        "-35": 2,
+        "8": 1
+      },
+      "success_competitors": {
+        "Invite": 2,
+        "Wait": 1
+      },
+      "nearest_observed_site": {
+        "boundary": 23,
+        "choice": 0,
+        "owner": 0,
+        "tick": 27,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          13
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C404": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 135,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 3
+      },
+      "success_gap_histogram": {
+        "-35": 3,
+        "8": 5
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C405": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 112,
+        "eligible": 12,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 7,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-35": 1,
+        "8": 4
+      },
+      "success_competitors": {
+        "Invite": 1,
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C406": {
+      "counts": {
+        "already_ahead": 4,
+        "choices": 117,
+        "eligible": 10,
+        "eligible_with_success_feedback": 5,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 1
+      },
+      "success_gap_histogram": {
+        "-35": 1,
+        "8": 4
+      },
+      "success_competitors": {
+        "Invite": 1,
+        "Wait": 4
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    },
+    "C407": {
+      "counts": {
+        "already_ahead": 5,
+        "choices": 135,
+        "eligible": 13,
+        "eligible_with_success_feedback": 8,
+        "eligible_without_live_feedback": 5,
+        "too_far_behind": 3
+      },
+      "success_gap_histogram": {
+        "-35": 3,
+        "8": 5
+      },
+      "success_competitors": {
+        "Invite": 3,
+        "Wait": 5
+      },
+      "nearest_observed_site": {
+        "boundary": 20,
+        "choice": 2,
+        "owner": 2,
+        "tick": 24,
+        "P": 8,
+        "Q": 0,
+        "gap": 8,
+        "competitor": "Wait",
+        "selected": "Prepare",
+        "hunger": 5,
+        "live_success_ages": [
+          12
+        ],
+        "distance_from_flip_band": 8
+      },
+      "nearest_nonwinning_site": {
+        "boundary": 20,
+        "choice": 0,
+        "owner": 0,
+        "tick": 24,
+        "P": 8,
+        "Q": 43,
+        "gap": -35,
+        "competitor": "Invite",
+        "selected": "Invite",
+        "hunger": 5,
+        "live_success_ages": [
+          10
+        ],
+        "distance_from_flip_band": 26
+      },
+      "sites": [],
+      "stratum": "inquiry_conflict/Rotating"
+    }
+  }
+}

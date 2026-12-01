@@ -4,6 +4,16 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Material learning follow-up: post hoc design decision only
+
+[Bottleneck diagnosis and proposed next goal](development/material-experience-follow-up/decision.md)
+projects the144 completed Fixed histories without new native runs. Inquiry-conflict
+has218 eligible choices with live success:174 already favor Prepare and44 trail
+by22/35/39, outside the unchanged bonus's flip band. The prior NO-GO stands.
+`tools/research-design/qualification_bottlenecks.py` owns this read-only projection
+and its custody/owner-locality tests. A proposed all72-scarcity paired study needs
+separate review, registration and explicit authorization; no treatment or028 here.
+
 ## Completed Fixed-only material opportunity qualification
 
 The user's continuation authorizes the [qualification scope](development/material-experience-qualification/plan.md)

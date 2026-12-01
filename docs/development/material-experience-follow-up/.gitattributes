@@ -1,0 +1,2 @@
+# The post hoc analysis binds the exact archived input bytes.
+*.json -text

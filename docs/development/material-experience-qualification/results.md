@@ -65,7 +65,7 @@ copies and logs were preserved. Storage reporting is read-only, and optional cle
 remains governed by the [storage maintenance guide](../storage-maintenance.md).
 
 The288 native invocations totaled132.204 seconds of measured subprocess time
-(range0.406–0.579 seconds per call), including process launch, publication guards
+(range0.406â€“0.579 seconds per call), including process launch, publication guards
 and serialization. This is not total campaign runtime or isolated learner cost.
 Peak working set and isolated reader CPU were not instrumented. No performance
 superiority claim follows. The current result closes qualification with NO-GO;

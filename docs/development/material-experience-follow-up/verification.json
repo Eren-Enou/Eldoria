@@ -1,0 +1,31 @@
+{
+  "schema": "material-learning-posthoc-verification/v1",
+  "baseline": "ae06225908cd59ccb7f57c53f4c3920d4989459b",
+  "scope": "read-only post hoc analysis and proposed next goal; no new native worlds",
+  "qualification_source_unchanged": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "input_manifest_sha256": "8defaa79930cd48bb97858a42bc1937ff517f4fe7c4a5bbc21af578ce89dfa41",
+  "diagnostic_script_lf_sha256": "25d9555885caef53d6cb0baa18aeed2a3a1c56be43882f979d7e5905b6c3da2e",
+  "diagnostic_json_sha256": "988a6136794cca0a9917652dd101d58f84e9a4983586e91bcb0384562726238e",
+  "diagnostic_json_bytes": 126174,
+  "tests": {
+    "passed": 4,
+    "exit": 0,
+    "coverage": [
+      "known first-divergence and input immutability",
+      "foreign feedback exclusion",
+      "eligibility corruption rejection",
+      "manifest corruption rejection"
+    ]
+  },
+  "evidence_hashes_verified": 723,
+  "world_analyses_reconciled": 144,
+  "complete_statuses": 432,
+  "fresh_foundation026_review027_I1_exit": 0,
+  "saved_world_metadata_unchanged": 13680,
+  "new_native_worlds": 0,
+  "new_build_targets": 0,
+  "cleanup_performed": false,
+  "prior_validation_reused": "unchanged root fmt/Clippy/217 tests/full001-024 replay at658bfa9; isolated17 tests and200 old replays/50 parity atfd57740;144+144 exact candidate replay atae06225; fresh custody/publication guards now",
+  "documentation_repair": "four Windows punctuation sequences converted to UTF-8 in three prior report/navigation files; no evidence/source-binding edits",
+  "scientific_limit": "post hoc selected domain and existing seed42; no executed Experience effects or confirmatory/general-benefit claim"
+}
