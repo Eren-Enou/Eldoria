@@ -1,0 +1,288 @@
+{
+  "candidate": "C186",
+  "counts": {
+    "Insufficient": 2,
+    "Taken": 4,
+    "choices": 100,
+    "eligible": 7,
+    "eligible_with_success_feedback": 5,
+    "post_own_failure_choices": 28
+  },
+  "qualifying_sites": [
+    {
+      "candidate": "C186",
+      "boundary": 30,
+      "choice": 0,
+      "owner": 0,
+      "tick": 30,
+      "duration": 12,
+      "hunger": 35,
+      "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b",
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 5,
+          "physical": 5
+        }
+      ],
+      "P": 38,
+      "Q": 40,
+      "other_action": "Invite",
+      "gap": -2,
+      "fixed_selected": "Invite",
+      "hypothetical_prepare": 48,
+      "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+    }
+  ],
+  "first_site": {
+    "candidate": "C186",
+    "boundary": 30,
+    "choice": 0,
+    "owner": 0,
+    "tick": 30,
+    "duration": 12,
+    "hunger": 35,
+    "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b",
+    "retained_receipts": [
+      {
+        "cell": {
+          "owner": 0,
+          "received": 8,
+          "success": true
+        },
+        "memory": 2,
+        "physical": 0
+      },
+      {
+        "cell": {
+          "owner": 0,
+          "received": 21,
+          "success": true
+        },
+        "memory": 5,
+        "physical": 5
+      }
+    ],
+    "P": 38,
+    "Q": 40,
+    "other_action": "Invite",
+    "gap": -2,
+    "fixed_selected": "Invite",
+    "hypothetical_prepare": 48,
+    "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+  },
+  "complete_independent_metrics": {
+    "social": 37,
+    "peak_social": 1,
+    "queries": 0,
+    "transfers": 0,
+    "zero_transfer": 37,
+    "meals": 4,
+    "grants": 0,
+    "failed_claims": 0,
+    "hunger_area": [
+      10580,
+      10580,
+      12700,
+      12700
+    ],
+    "committed_ticks": [
+      98,
+      94,
+      94,
+      92
+    ],
+    "reasons": {
+      "Declined": 4,
+      "Execute": 37,
+      "Reciprocal": 36,
+      "AtomicBlocked": 1,
+      "Unavailable": 2
+    },
+    "strict_crossings": [
+      {
+        "checkpoint": 11,
+        "commitment": 12,
+        "source": 4,
+        "kind": "Prepare"
+      },
+      {
+        "checkpoint": 11,
+        "commitment": 13,
+        "source": 4,
+        "kind": "Prepare"
+      },
+      {
+        "checkpoint": 22,
+        "commitment": 31,
+        "source": 17,
+        "kind": "Prepare"
+      },
+      {
+        "checkpoint": 22,
+        "commitment": 32,
+        "source": 17,
+        "kind": "Prepare"
+      },
+      {
+        "checkpoint": 33,
+        "commitment": 51,
+        "source": 30,
+        "kind": "Prepare"
+      },
+      {
+        "checkpoint": 33,
+        "commitment": 56,
+        "source": 30,
+        "kind": "Resource"
+      },
+      {
+        "checkpoint": 44,
+        "commitment": 57,
+        "source": 34,
+        "kind": "Prepare"
+      },
+      {
+        "checkpoint": 55,
+        "commitment": 95,
+        "source": 52,
+        "kind": "Resource"
+      },
+      {
+        "checkpoint": 77,
+        "commitment": 150,
+        "source": 74,
+        "kind": "Resource"
+      }
+    ],
+    "unfinished_at_nominal": {
+      "active": [
+        200
+      ],
+      "pending": []
+    },
+    "idle_or_global_blocked_ticks": [
+      31,
+      35,
+      35,
+      37
+    ],
+    "proposals": 80,
+    "budget_masked_candidates": 0,
+    "peak_live_commitments": 4,
+    "preparation_attempts": 6,
+    "successful_extractions": 4,
+    "failed_extractions": 2,
+    "completed_preparations": 4,
+    "final_raw": 0,
+    "final_waste": 4,
+    "raw_overwrites": 0,
+    "eligible_preparation_decisions": 7,
+    "preparation_not_selected": 1,
+    "budget_only_choice_changes": [],
+    "budget_only_candidate_masks": 0,
+    "occupancy_candidate_masks": 184,
+    "eligible_nonwait_candidates": 101,
+    "ordinary_work_selected": 90,
+    "stale_quantity_decisions": [],
+    "final_food": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_hunger": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "final_stock": 1,
+    "consumed": 4,
+    "final_directed_trust": [
+      -16,
+      0,
+      -100,
+      0,
+      0,
+      0,
+      -34,
+      -100,
+      -100,
+      0,
+      0,
+      0
+    ],
+    "pending_crossings": [
+      {
+        "checkpoint": 11,
+        "source": 10,
+        "proposer": 2
+      },
+      {
+        "checkpoint": 11,
+        "source": 10,
+        "proposer": 3
+      },
+      {
+        "checkpoint": 55,
+        "source": 54,
+        "proposer": 0
+      },
+      {
+        "checkpoint": 55,
+        "source": 54,
+        "proposer": 3
+      },
+      {
+        "checkpoint": 77,
+        "source": 76,
+        "proposer": 1
+      },
+      {
+        "checkpoint": 77,
+        "source": 76,
+        "proposer": 2
+      }
+    ],
+    "global_atomic_blocked_ticks": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_pending_tokens": 4,
+    "maximum_captured_own_episode_count": 16
+  },
+  "C1_response_extensions": 0,
+  "hunger_area": [
+    10580,
+    10580,
+    12700,
+    12700
+  ],
+  "ordinary_hunger_area": [
+    7280,
+    7280,
+    9400,
+    9400
+  ],
+  "stratum": [
+    "scarcity",
+    "Rotating"
+  ],
+  "qualified": true
+}

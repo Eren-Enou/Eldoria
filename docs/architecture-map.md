@@ -4,13 +4,15 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
-## Active Fixed-only material opportunity qualification
+## Completed Fixed-only material opportunity qualification
 
 The user's continuation authorizes the [qualification scope](development/material-experience-qualification/plan.md)
 after the design gate below. `prototypes/material-experience-opportunity-study/`
 adds an outer driver to unchanged generated027/C1 code; `tools/research-design/qualification_*.py`
 owns source publication, complete independent Fixed reconstruction and prospective
-selection. [Checkpoint](development/material-experience-qualification/checkpoint.md).
+selection. [Results](development/material-experience-qualification/results.md):144 Fixed worlds
+and144 exact repeats; seven opportunities in scarcity, none in inquiry-conflict.
+The all-six-stratum gate gives NO-GO for treatment. [Checkpoint](development/material-experience-qualification/checkpoint.md).
 Only144 predeclared Fixed configurations may run after published A1; no new Experience,
 028, adoption, protection extension or physics/default/population/horizon change.
 
@@ -20,7 +22,8 @@ Only144 predeclared Fixed configurations may run after published A1; no new Expe
 [proposed preregistration](development/material-experience-next-study/proposed-preregistration.md),
 and `tools/research-design/material_experience_feasibility.py`: read-only027
 reconstruction, failure/eligibility and lifetime barriers, proposed finite candidate
-space. No new study is registered or executed; no028,027 retuning or adoption.
+space. That packet was design-only; the separately published Fixed-only follow-up
+above is now complete. No028,027 retuning or adoption.
 Protected001–026 unchanged. See the proposal's explicit future authorization gates.
 
 ## Optional development storage maintenance

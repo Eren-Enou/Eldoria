@@ -1,0 +1,480 @@
+{
+  "schema": "fixed-opportunity-qualification-summary/v1",
+  "source": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "activation_revision": "060fdc656f14c58b61adde2d37529f921cb5144f",
+  "status_counts": {
+    "excluded_initial_raw_below4": 144,
+    "no_qualifying_site": 137,
+    "qualified": 7,
+    "excluded_long_phase": 144
+  },
+  "strata": {
+    "scarcity/Ascending": {
+      "worlds": 24,
+      "qualified_configs": 2,
+      "qualifying_sites": 2
+    },
+    "scarcity/Descending": {
+      "worlds": 24,
+      "qualified_configs": 3,
+      "qualifying_sites": 3
+    },
+    "scarcity/Rotating": {
+      "worlds": 24,
+      "qualified_configs": 2,
+      "qualifying_sites": 2
+    },
+    "inquiry_conflict/Ascending": {
+      "worlds": 24,
+      "qualified_configs": 0,
+      "qualifying_sites": 0
+    },
+    "inquiry_conflict/Descending": {
+      "worlds": 24,
+      "qualified_configs": 0,
+      "qualifying_sites": 0
+    },
+    "inquiry_conflict/Rotating": {
+      "worlds": 24,
+      "qualified_configs": 0,
+      "qualifying_sites": 0
+    }
+  },
+  "counts": {
+    "Insufficient": 306,
+    "Taken": 672,
+    "choices": 16930,
+    "eligible": 1098,
+    "eligible_with_success_feedback": 538,
+    "post_own_failure_choices": 5862
+  },
+  "qualifying_sites": 7,
+  "witnesses": [
+    {
+      "candidate": "C042",
+      "stratum": "scarcity/Ascending",
+      "owner": 0,
+      "tick": 30,
+      "D": 12,
+      "H": 35,
+      "P": 38,
+      "Q": 40,
+      "gap": -2,
+      "hypothetical_prepare": 48,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 2,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 4,
+          "physical": 4
+        }
+      ],
+      "retained_raw_upper": 4,
+      "objective_raw_at_site": 0,
+      "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b"
+    },
+    {
+      "candidate": "C046",
+      "stratum": "scarcity/Ascending",
+      "owner": 0,
+      "tick": 30,
+      "D": 12,
+      "H": 35,
+      "P": 38,
+      "Q": 40,
+      "gap": -2,
+      "hypothetical_prepare": 48,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 2,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 4,
+          "physical": 4
+        }
+      ],
+      "retained_raw_upper": 12,
+      "objective_raw_at_site": 8,
+      "input_sha256": "3c179f643b1a65a5e613c1f0dcb175d14797b74f3e836588816da24e840a48a6"
+    },
+    {
+      "candidate": "C094",
+      "stratum": "scarcity/Descending",
+      "owner": 3,
+      "tick": 29,
+      "D": 6,
+      "H": 35,
+      "P": 34,
+      "Q": 40,
+      "gap": -6,
+      "hypothetical_prepare": 44,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 0,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 3,
+            "received": 14,
+            "success": true
+          },
+          "memory": 6,
+          "physical": 5
+        },
+        {
+          "cell": {
+            "owner": 3,
+            "received": 21,
+            "success": true
+          },
+          "memory": 9,
+          "physical": 10
+        }
+      ],
+      "retained_raw_upper": 8,
+      "objective_raw_at_site": 0,
+      "input_sha256": "dcafb5d0ea18fa141f65513a6ef8d1eba5729a954f86872e1766a31dadc41600"
+    },
+    {
+      "candidate": "C114",
+      "stratum": "scarcity/Descending",
+      "owner": 1,
+      "tick": 30,
+      "D": 12,
+      "H": 35,
+      "P": 38,
+      "Q": 40,
+      "gap": -2,
+      "hypothetical_prepare": 48,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 2,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 1,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 1,
+            "received": 21,
+            "success": true
+          },
+          "memory": 4,
+          "physical": 4
+        }
+      ],
+      "retained_raw_upper": 4,
+      "objective_raw_at_site": 0,
+      "input_sha256": "0cb760147481278142d805142df6fffb9ed9579355483bc4c40ed102fb35c4e4"
+    },
+    {
+      "candidate": "C118",
+      "stratum": "scarcity/Descending",
+      "owner": 1,
+      "tick": 30,
+      "D": 12,
+      "H": 35,
+      "P": 38,
+      "Q": 40,
+      "gap": -2,
+      "hypothetical_prepare": 48,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 2,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 1,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 1,
+            "received": 21,
+            "success": true
+          },
+          "memory": 4,
+          "physical": 4
+        }
+      ],
+      "retained_raw_upper": 12,
+      "objective_raw_at_site": 8,
+      "input_sha256": "b63fac0a571845e7d25514ef9a9614c6fd457e167cf67f4a5bc33d85db86837a"
+    },
+    {
+      "candidate": "C186",
+      "stratum": "scarcity/Rotating",
+      "owner": 0,
+      "tick": 30,
+      "D": 12,
+      "H": 35,
+      "P": 38,
+      "Q": 40,
+      "gap": -2,
+      "hypothetical_prepare": 48,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 2,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 5,
+          "physical": 5
+        }
+      ],
+      "retained_raw_upper": 4,
+      "objective_raw_at_site": 0,
+      "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b"
+    },
+    {
+      "candidate": "C190",
+      "stratum": "scarcity/Rotating",
+      "owner": 0,
+      "tick": 30,
+      "D": 12,
+      "H": 35,
+      "P": 38,
+      "Q": 40,
+      "gap": -2,
+      "hypothetical_prepare": 48,
+      "actual_fixed_selected": "Invite",
+      "contact": {
+        "Invite": {
+          "recipient": 2,
+          "kind": "Inquiry"
+        }
+      },
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 5,
+          "physical": 5
+        }
+      ],
+      "retained_raw_upper": 12,
+      "objective_raw_at_site": 8,
+      "input_sha256": "3c179f643b1a65a5e613c1f0dcb175d14797b74f3e836588816da24e840a48a6"
+    }
+  ],
+  "selected": {
+    "scarcity/Ascending": {
+      "candidate": "C042",
+      "boundary": 30,
+      "choice": 0,
+      "owner": 0,
+      "tick": 30,
+      "duration": 12,
+      "hunger": 35,
+      "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b",
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 4,
+          "physical": 4
+        }
+      ],
+      "P": 38,
+      "Q": 40,
+      "other_action": "Invite",
+      "gap": -2,
+      "fixed_selected": "Invite",
+      "hypothetical_prepare": 48,
+      "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+    },
+    "scarcity/Descending": {
+      "candidate": "C094",
+      "boundary": 29,
+      "choice": 3,
+      "owner": 3,
+      "tick": 29,
+      "duration": 6,
+      "hunger": 35,
+      "input_sha256": "dcafb5d0ea18fa141f65513a6ef8d1eba5729a954f86872e1766a31dadc41600",
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 3,
+            "received": 14,
+            "success": true
+          },
+          "memory": 6,
+          "physical": 5
+        },
+        {
+          "cell": {
+            "owner": 3,
+            "received": 21,
+            "success": true
+          },
+          "memory": 9,
+          "physical": 10
+        }
+      ],
+      "P": 34,
+      "Q": 40,
+      "other_action": "Invite",
+      "gap": -6,
+      "fixed_selected": "Invite",
+      "hypothetical_prepare": 44,
+      "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+    },
+    "scarcity/Rotating": {
+      "candidate": "C186",
+      "boundary": 30,
+      "choice": 0,
+      "owner": 0,
+      "tick": 30,
+      "duration": 12,
+      "hunger": 35,
+      "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b",
+      "retained_receipts": [
+        {
+          "cell": {
+            "owner": 0,
+            "received": 8,
+            "success": true
+          },
+          "memory": 2,
+          "physical": 0
+        },
+        {
+          "cell": {
+            "owner": 0,
+            "received": 21,
+            "success": true
+          },
+          "memory": 5,
+          "physical": 5
+        }
+      ],
+      "P": 38,
+      "Q": 40,
+      "other_action": "Invite",
+      "gap": -2,
+      "fixed_selected": "Invite",
+      "hypothetical_prepare": 48,
+      "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+    }
+  },
+  "missing_strata": [
+    "inquiry_conflict/Ascending",
+    "inquiry_conflict/Descending",
+    "inquiry_conflict/Rotating"
+  ],
+  "recommendation": "NO-GO; do not expand or retune",
+  "raw_original_bytes": 278499978,
+  "compressed_original_bytes": 7824885,
+  "maximum_raw_world_bytes": 3202312,
+  "native_calls": 288,
+  "native_call_seconds": 132.2039999998815,
+  "native_call_seconds_range": [
+    0.40599999998812564,
+    0.5789999999979045
+  ],
+  "source_and_binary_unchanged": true,
+  "new_Experience_worlds": 0,
+  "observed_Experience_execution_effect": false,
+  "memory_performance_limit": "Peak working set and isolated reader/learner CPU not instrumented; timings include launch/publication/serialization"
+}

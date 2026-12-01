@@ -1,0 +1,2 @@
+# Preserve the exact campaign bytes bound by evidence-manifest.json.
+evidence/* -text

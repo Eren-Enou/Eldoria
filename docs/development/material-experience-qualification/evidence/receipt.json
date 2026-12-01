@@ -1,0 +1,132 @@
+{
+  "source": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "native_fixed": 144,
+  "native_replay": 144,
+  "analytic_exclusions": 288,
+  "all_statuses": 432,
+  "independent": 144,
+  "new_experience_worlds": 0,
+  "selection": {
+    "scope": "Fixed-only qualification; no executed Experience effect",
+    "selected": {
+      "scarcity/Ascending": {
+        "candidate": "C042",
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "duration": 12,
+        "hunger": 35,
+        "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b",
+        "retained_receipts": [
+          {
+            "cell": {
+              "owner": 0,
+              "received": 8,
+              "success": true
+            },
+            "memory": 2,
+            "physical": 0
+          },
+          {
+            "cell": {
+              "owner": 0,
+              "received": 21,
+              "success": true
+            },
+            "memory": 4,
+            "physical": 4
+          }
+        ],
+        "P": 38,
+        "Q": 40,
+        "other_action": "Invite",
+        "gap": -2,
+        "fixed_selected": "Invite",
+        "hypothetical_prepare": 48,
+        "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+      },
+      "scarcity/Descending": {
+        "candidate": "C094",
+        "boundary": 29,
+        "choice": 3,
+        "owner": 3,
+        "tick": 29,
+        "duration": 6,
+        "hunger": 35,
+        "input_sha256": "dcafb5d0ea18fa141f65513a6ef8d1eba5729a954f86872e1766a31dadc41600",
+        "retained_receipts": [
+          {
+            "cell": {
+              "owner": 3,
+              "received": 14,
+              "success": true
+            },
+            "memory": 6,
+            "physical": 5
+          },
+          {
+            "cell": {
+              "owner": 3,
+              "received": 21,
+              "success": true
+            },
+            "memory": 9,
+            "physical": 10
+          }
+        ],
+        "P": 34,
+        "Q": 40,
+        "other_action": "Invite",
+        "gap": -6,
+        "fixed_selected": "Invite",
+        "hypothetical_prepare": 44,
+        "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+      },
+      "scarcity/Rotating": {
+        "candidate": "C186",
+        "boundary": 30,
+        "choice": 0,
+        "owner": 0,
+        "tick": 30,
+        "duration": 12,
+        "hunger": 35,
+        "input_sha256": "d8555e54135c815ba22ca9c98fda521bd95eeb1c30a5837af1d4e0c16297802b",
+        "retained_receipts": [
+          {
+            "cell": {
+              "owner": 0,
+              "received": 8,
+              "success": true
+            },
+            "memory": 2,
+            "physical": 0
+          },
+          {
+            "cell": {
+              "owner": 0,
+              "received": 21,
+              "success": true
+            },
+            "memory": 5,
+            "physical": 5
+          }
+        ],
+        "P": 38,
+        "Q": 40,
+        "other_action": "Invite",
+        "gap": -2,
+        "fixed_selected": "Invite",
+        "hypothetical_prepare": 48,
+        "interpretation": "Hypothetical along Fixed history; only earliest site can anchor common prefix"
+      }
+    },
+    "missing_strata": [
+      "inquiry_conflict/Ascending",
+      "inquiry_conflict/Descending",
+      "inquiry_conflict/Rotating"
+    ],
+    "recommendation": "NO-GO; do not expand or retune"
+  },
+  "source_unchanged": true
+}

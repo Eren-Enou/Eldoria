@@ -1,0 +1,20 @@
+[
+  {
+    "command": [
+      "qualify",
+      "C189"
+    ],
+    "seconds": 0.42199999999138527,
+    "bytes": 1902121,
+    "stderr": "Published Fixed-only qualification/source guard PASS\r\n"
+  },
+  {
+    "command": [
+      "qualify",
+      "C189"
+    ],
+    "seconds": 0.4539999999979045,
+    "bytes": 1902121,
+    "stderr": "Published Fixed-only qualification/source guard PASS\r\n"
+  }
+]

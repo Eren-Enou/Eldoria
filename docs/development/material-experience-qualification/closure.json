@@ -1,0 +1,27 @@
+{
+  "schema": "fixed-qualification-closure/v1",
+  "source": "8b311fe9076677d32acacff9fb0909f22ca06c63c76ef5f337e04d443fd0685c",
+  "evidence_files": 723,
+  "status_counts": {
+    "excluded_initial_raw_below4": 144,
+    "no_qualifying_site": 137,
+    "qualified": 7,
+    "excluded_long_phase": 144
+  },
+  "originals": 144,
+  "native_calls": 288,
+  "raw_bytes": 278499978,
+  "selection_recomputed": true,
+  "source_binary_and_legacy_archives_unchanged": true,
+  "saved_world_files_metadata_unchanged": 13680,
+  "fresh_custody_I1_exit": 0,
+  "read_only_usage": {
+    "total_bytes": 40827939614,
+    "disk_free_bytes": 193258291200,
+    "maximum_safe_recovery_bytes": 3061930096,
+    "warnings": [
+      "unknown: 17.83 GiB exceeds 15 GiB"
+    ]
+  },
+  "new_Experience_worlds": 0
+}

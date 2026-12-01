@@ -1,0 +1,9 @@
+{
+  "command": [
+    "qualify",
+    "C018"
+  ],
+  "seconds": 0.4370000000053551,
+  "bytes": 2187441,
+  "stderr": "Published Fixed-only qualification/source guard PASS\r\n"
+}
