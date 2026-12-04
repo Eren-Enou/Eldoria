@@ -4,6 +4,15 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Settlement V2 headless observation engineering
+
+[Gate A and prospective campaign](development/settlement-v2/gate-a.md) and
+[checkpoint](development/settlement-v2/checkpoint.md): unchanged-source8/12 baselines
+pass, with a separately published12-world512/2048-tick observation matrix.
+`tools/settlement-analysis/` owns headless execution and derived read-only analyses.
+No behavioral intervention, cap increase, research adoption or028. Existing v1
+saves and external observer notebooks remain authoritative and unchanged.
+
 ## Material learning follow-up: post hoc design decision only
 
 [Bottleneck diagnosis and proposed next goal](development/material-experience-follow-up/decision.md)

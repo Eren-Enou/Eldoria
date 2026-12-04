@@ -1,0 +1,4 @@
+# Deterministic evidence and receipts retain their published bytes.
+*.json -text
+baseline/* -text
+campaign/* -text

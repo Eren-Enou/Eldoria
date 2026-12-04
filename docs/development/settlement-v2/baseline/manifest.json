@@ -1,0 +1,22 @@
+{
+  "schema": "settlement-v2-baseline/v1",
+  "runtime": "80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a",
+  "scratch_budget_bytes": 4294967296,
+  "retained_budget_bytes": 1073741824,
+  "worlds": [
+    {
+      "id": "A8",
+      "population": 8,
+      "seed": 42,
+      "horizon": 512,
+      "split": 64
+    },
+    {
+      "id": "A12",
+      "population": 12,
+      "seed": 42,
+      "horizon": 512,
+      "split": 64
+    }
+  ]
+}

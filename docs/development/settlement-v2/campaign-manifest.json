@@ -1,0 +1,101 @@
+{
+  "schema": "settlement-v2-observation-campaign/v1",
+  "runtime": "80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a",
+  "baseline_revision": "f2b591c29c61fa6b318d53e60ed68b1ff34e88ad",
+  "seed_selection": "1,7,42 fixed before main campaign; conventional deterministic examples, no outcome screening",
+  "window_ticks": 128,
+  "sustained_ticks": 64,
+  "repeated_action_run": 8,
+  "high_hunger": 90,
+  "scratch_budget_bytes": 4294967296,
+  "retained_budget_bytes": 1073741824,
+  "build_budget_bytes": 8589934592,
+  "minimum_free_bytes": 16106127360,
+  "estimated_final_raw_bytes": 471859200,
+  "worlds": [
+    {
+      "id": "P8-S1-H512",
+      "population": 8,
+      "seed": 1,
+      "horizon": 512,
+      "split": 257
+    },
+    {
+      "id": "P8-S1-H2048",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025
+    },
+    {
+      "id": "P8-S7-H512",
+      "population": 8,
+      "seed": 7,
+      "horizon": 512,
+      "split": 257
+    },
+    {
+      "id": "P8-S7-H2048",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025
+    },
+    {
+      "id": "P8-S42-H512",
+      "population": 8,
+      "seed": 42,
+      "horizon": 512,
+      "split": 257
+    },
+    {
+      "id": "P8-S42-H2048",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025
+    },
+    {
+      "id": "P12-S1-H512",
+      "population": 12,
+      "seed": 1,
+      "horizon": 512,
+      "split": 257
+    },
+    {
+      "id": "P12-S1-H2048",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025
+    },
+    {
+      "id": "P12-S7-H512",
+      "population": 12,
+      "seed": 7,
+      "horizon": 512,
+      "split": 257
+    },
+    {
+      "id": "P12-S7-H2048",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025
+    },
+    {
+      "id": "P12-S42-H512",
+      "population": 12,
+      "seed": 42,
+      "horizon": 512,
+      "split": 257
+    },
+    {
+      "id": "P12-S42-H2048",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025
+    }
+  ]
+}
