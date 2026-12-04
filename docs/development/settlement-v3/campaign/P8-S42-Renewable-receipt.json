@@ -1,0 +1,99 @@
+{
+  "config": {
+    "id": "P8-S42-Renewable",
+    "population": 8,
+    "seed": 42,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable"
+  },
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "archives": {
+    "initial": {
+      "file": "P8-S42-Renewable-initial.json.gz",
+      "raw_sha256": "2fc3e19b577700a5ad9763869f81ae8d586d02bb5c72d73b0f6fba07952ae575",
+      "gzip_sha256": "456947d79db0020ed02923f590f64da6a4f670147588aeae77ca77620c0892bc",
+      "raw_bytes": 2233,
+      "gzip_bytes": 737
+    },
+    "middle": {
+      "file": "P8-S42-Renewable-middle.json.gz",
+      "raw_sha256": "2789c2032853603f571656fb407cda818022c687df90872035c983380b2a8a05",
+      "gzip_sha256": "339cb390c68a8483f8d83d0c576da41259aedb52ccff3ef06f8d1f51c4c0054e",
+      "raw_bytes": 14731760,
+      "gzip_bytes": 348388
+    },
+    "final": {
+      "file": "P8-S42-Renewable-final.json.gz",
+      "raw_sha256": "ae8477a2aec5ddb4621edd05d247254adbe069c17bb8aa850904e229f20b7413",
+      "gzip_sha256": "7c957ca4b7c195a22f27e6d2ff1ea95c34434ffe1481e1d748d5f1e03aa3f043",
+      "raw_bytes": 30434555,
+      "gzip_bytes": 713734
+    }
+  },
+  "analysis_raw_sha256": "f6740336fcd3a6ce4fcbac2ef1e069800d3ae1866f0c743cc05261bef9b65b80",
+  "analysis_gzip_sha256": "76ac57149b0b464d4e24beeecd932003ca0652b48a2ab9468fb028325f98bffe",
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 25541,
+    "terminal_prefix": "d041fe4fdba24820d1a39da93e7a9ce8177af053e28404233ec8dfb8697fd735",
+    "world": "499f776539cfa7a883161240bcf0ec29fc32ac6bd30ec8e0216d054c582419c0",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 15618048,
+  "index_sha256": "599153b29954d1b0269202b482d63545ac17cb5ecad2f99e074302da53f3a968",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "target\\settlement-v3\\campaign\\P8-S42-Renewable\\initial.json",
+        "--environment",
+        "Renewable",
+        "--population",
+        "8",
+        "--seed",
+        "42",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.03643390000797808
+    },
+    {
+      "args": [
+        "run",
+        "target\\settlement-v3\\campaign\\P8-S42-Renewable\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "target\\settlement-v3\\campaign\\P8-S42-Renewable\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.3472930999996606
+    },
+    {
+      "args": [
+        "resume",
+        "target\\settlement-v3\\campaign\\P8-S42-Renewable\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "target\\settlement-v3\\campaign\\P8-S42-Renewable\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 0.7663632000039797
+    },
+    {
+      "args": [
+        "replay",
+        "target\\settlement-v3\\campaign\\P8-S42-Renewable\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.2506750000175089
+    }
+  ]
+}

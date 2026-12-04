@@ -23,10 +23,18 @@ hidden ecology and asserts complete OwnedView equality; controller choices also
 match across modes before physical production. IDs never normalized in evidence.
 Failure logs retained under target/settlement-v3/logs; earlier preflights retained.
 
-Next: commit/push source freeze/qualification, then execute run_campaign.py with
---output docs/development/settlement-v3/campaign --scratch target/settlement-v3/campaign.
-Guard requires published HEAD/freeze. All six Finite2048 controls run first and
-must equal sealed V2 references before remaining30 profiles.36 new +6 originals.
+Source freeze was published at65e7c96. The initial campaign then stopped after30
+verified worlds: P12-S7-NoWater native resume returned1 without stdout/stderr or
+final checkpoint. Midpoint passes read-only inspection. Cause unresolved; no
+implicit resume. Original campaign is invalid as a complete matrix and preserved.
+
+Operational R1 amendment and separate runner isolate each world in a fresh process,
+without altering original22 source bindings. Six64-tick development fixtures pass
+and match all18 original checkpoint bytes and six complete analysis payloads.
+Next: publish R1, then run tools/settlement-renewal-r1/run.py campaign with
+--output docs/development/settlement-v3/campaign-r1 --scratch target/settlement-v3/campaign-r1.
+All six Finite2048 controls run first and must equal sealed V2 references before
+remaining30 profiles. Repeat all36; failed campaign never substitutes for them.
 All initial/mid/final originals compressed, no duplicate replay export; native
 fresh-process replay, middle/final independent reconstruction, repeat analysis,
 index/actor privacy and budgets mandatory. Stop/preserve FAILED prefix, no resume.

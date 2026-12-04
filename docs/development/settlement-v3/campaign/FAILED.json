@@ -1,0 +1,6 @@
+{
+  "error": "AssertionError('native failure; prefix/stderr preserved')",
+  "completed": 30,
+  "all_prefixes_preserved": true,
+  "implicit_resume": false
+}

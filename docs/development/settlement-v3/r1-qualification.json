@@ -1,0 +1,75 @@
+{
+  "schema": "settlement-v3-operational-r1-qualification/v1",
+  "fixtures": [
+    {
+      "mode": "Finite",
+      "raw_checkpoints_exact": 3,
+      "analysis_exact": true,
+      "worker_exit": 0
+    },
+    {
+      "mode": "Renewable",
+      "raw_checkpoints_exact": 3,
+      "analysis_exact": true,
+      "worker_exit": 0
+    },
+    {
+      "mode": "Limited",
+      "raw_checkpoints_exact": 3,
+      "analysis_exact": true,
+      "worker_exit": 0
+    },
+    {
+      "mode": "Exhausted",
+      "raw_checkpoints_exact": 3,
+      "analysis_exact": true,
+      "worker_exit": 0
+    },
+    {
+      "mode": "NoEnergy",
+      "raw_checkpoints_exact": 3,
+      "analysis_exact": true,
+      "worker_exit": 0
+    },
+    {
+      "mode": "NoWater",
+      "raw_checkpoints_exact": 3,
+      "analysis_exact": true,
+      "worker_exit": 0
+    }
+  ],
+  "original_source_guard": {
+    "schema": "settlement-v3-runtime-readers/v1",
+    "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+    "bindings_lf": {
+      "docs/development/settlement-v3/matrix.json": "6d6d5876f84ab3db276bcf35307ac484ae8d78e17a978adc4e444d49f2e68bf6",
+      "docs/development/settlement-v3/original-source.json": "a542b7bfb3f9f9d6d89d36846f490a92739f055f7657d89cad8e37f6325d1dbd",
+      "docs/development/settlement-v3-design.md": "231012dfeec96689c54a9539fd060b95862feaac165a7b95cbe4cfdf893f680e",
+      "products/settlement-renewal/build.rs": "9c1b42aa9832525e3c3ed8be49d9d88dc266b00d0754b9f7a64dbf6b40c6f22d",
+      "products/settlement-renewal/Cargo.lock": "3b5baa87d1c2373a02c30228c39a3f7f1763b0fb6195aeb0e9fd79051cc2fd05",
+      "products/settlement-renewal/Cargo.toml": "1acce072c6ebcb78c00d6c3d30d0617bdaf4109d1b485163da83f22ff1105016",
+      "products/settlement-renewal/generate.py": "dd490b9294bebec84059fb48bc9c87eae3b54caf9a7bdf01ef71c6f1d987305f",
+      "products/settlement-renewal/src/ecology.rs": "5425201db5b9104dcd79d8014452a3ec327aaa7e2ac0eb542fa7cc5c82ae7070",
+      "products/settlement-renewal/src/lib.rs": "50fb0b2ac7edc2482f2e1cd5805f061f4ac2bd68059c090d88fa1dcdb071a149",
+      "products/settlement-renewal/src/main.rs": "3b9941e13c79f4b29baa217aa2580c5fa18e5e2cb6ae9c2bcaa56980d6f76518",
+      "products/settlement-renewal/src/privacy_tests.rs": "648cdb59785f7412f7f8c66236f7e77c1de75c3bc177ba073124d62a5c21cc45",
+      "products/settlement-renewal/tests/renewal.rs": "401422942b37fff9145c2eadf2d37b7827514536dcd15a9185ff3d6c935661d4",
+      "tools/settlement-analysis/analysis.py": "fe19c0ad90f17b0f107fb9c037f2bd32a29bfb14d1c4144f8939ceb30dca6eda",
+      "tools/settlement-analysis/campaign.py": "1414eb8f53f9e31979e9b7b78b27054204e87a35f2b5e45acf7cdd8e20e9f24b",
+      "tools/settlement-analysis/history_index.py": "813a923b248d39518dd3a952dafbecbf03cc11ba3b57a975397d69094bef1028",
+      "tools/settlement-renewal/index_adapter.py": "3bc114b9be8b673d6f6ca193a15c75b0ba9770a6d0964afc138d19c957852e0b",
+      "tools/settlement-renewal/preflight.py": "0cefa22ea64593b5491bb2c777ac8ef5715b91b59aeb6521b0f26e83cda51bd3",
+      "tools/settlement-renewal/reader.py": "387bf4b90ab5c0394a962ac1e45b56689a0789960fbb8424175fd71dbe7438a4",
+      "tools/settlement-renewal/report.py": "ed1046b5125dd9cb136f18efc5fe5f53578ad267958ffc16d124ad37bd104cb6",
+      "tools/settlement-renewal/run_campaign.py": "df910edefbe88969ff0f5a9feb41701ef8fa9066b2096c40f13292c17cadf69c",
+      "tools/settlement-renewal/support.py": "722081ce36df3ecd9323ff8e2563a3c891727e61f9b03a587aac4ad9fc640a90",
+      "tools/settlement-renewal/test_reader.py": "653f22f1dc9185a46e7cd3a0abb847bc1a1d0caae315cf393ce4cc97187e82ca"
+    }
+  },
+  "budgets": {
+    "scratch_bytes": 2958997549,
+    "retained_bytes": 99090194,
+    "build_bytes": 1920996260
+  },
+  "no_main_r1_worlds_yet": true
+}

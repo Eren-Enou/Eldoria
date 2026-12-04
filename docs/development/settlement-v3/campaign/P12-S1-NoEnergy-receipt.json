@@ -1,0 +1,99 @@
+{
+  "config": {
+    "id": "P12-S1-NoEnergy",
+    "population": 12,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "NoEnergy"
+  },
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "archives": {
+    "initial": {
+      "file": "P12-S1-NoEnergy-initial.json.gz",
+      "raw_sha256": "0bc832acad127c5accebc3085fe9e725e11b2e01aec44ee6c9d42e750ee286c8",
+      "gzip_sha256": "ce25557d05f704a9f30ad93796e50ff608d25f46737734589932c16954b1340e",
+      "raw_bytes": 2902,
+      "gzip_bytes": 824
+    },
+    "middle": {
+      "file": "P12-S1-NoEnergy-middle.json.gz",
+      "raw_sha256": "951abb7eead247fa7c808b27d296a947f87612c1e14a169a99b870632c0fdd4c",
+      "gzip_sha256": "38dcea284f54c2c9d543df3e227733662f791cfa6a093be01acc311c10676a9a",
+      "raw_bytes": 30357124,
+      "gzip_bytes": 1596811
+    },
+    "final": {
+      "file": "P12-S1-NoEnergy-final.json.gz",
+      "raw_sha256": "745d2083e2bb36830d477a78a355180e79dd326b873b7502eba66fcacbcdba37",
+      "gzip_sha256": "352bcc7a859eff4e11a23248ef4c87c6d8328244183a38d01d1ba1f05de06b98",
+      "raw_bytes": 65883874,
+      "gzip_bytes": 3707031
+    }
+  },
+  "analysis_raw_sha256": "4f8f80754f28b24e66812bfbc880fcb7ea0eee178db64539f18309d89ba84566",
+  "analysis_gzip_sha256": "f904636d238b93daa66be2817d6eb6436b5efa660f76f58f03fd6ddd97fdd9c2",
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 68300,
+    "terminal_prefix": "fc6416ef8412ed617fbbd6ffa42397ba2edd10075f803f5908e09cd5d4776098",
+    "world": "0b932bb6d8423d985b9446596a89894c5de9f01d1cdd35a0051709d85bf5d150",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 39923712,
+  "index_sha256": "c5ee5519b4578f3164ec51a9593f0ae33daca59360c0c1d73773d900fa75c614",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "target\\settlement-v3\\campaign\\P12-S1-NoEnergy\\initial.json",
+        "--environment",
+        "NoEnergy",
+        "--population",
+        "12",
+        "--seed",
+        "1",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.03912600001785904
+    },
+    {
+      "args": [
+        "run",
+        "target\\settlement-v3\\campaign\\P12-S1-NoEnergy\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "target\\settlement-v3\\campaign\\P12-S1-NoEnergy\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.878708700009156
+    },
+    {
+      "args": [
+        "resume",
+        "target\\settlement-v3\\campaign\\P12-S1-NoEnergy\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "target\\settlement-v3\\campaign\\P12-S1-NoEnergy\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.2831213000172284
+    },
+    {
+      "args": [
+        "replay",
+        "target\\settlement-v3\\campaign\\P12-S1-NoEnergy\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.899392400024226
+    }
+  ]
+}

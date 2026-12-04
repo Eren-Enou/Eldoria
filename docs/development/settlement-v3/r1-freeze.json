@@ -1,0 +1,10 @@
+{
+  "schema": "settlement-v3-operational-r1/v1",
+  "bindings_lf": {
+    "tools/settlement-renewal-r1/run.py": "7e6ddac78f820d966825c83f5500257868738dea7d8b51b812618111cf0a8059",
+    "tools/settlement-renewal-r1/qualify.py": "9fc23d316ee48f6cac39e25b8c637b2092d2f2f947cd6cd389bae545de1a8c6b",
+    "docs/development/settlement-v3/operational-r1.md": "adceb97e7117ef6da8479d1ea898e7cd439be74a4ed7e70ca9db7a7af62165b4",
+    "docs/development/settlement-v3/runtime-freeze.json": "a7433a0c865c5b9ff5c6d4b3dfede7ca28c693776a6491232131b4faed731bb6",
+    "docs/development/settlement-v3/matrix.json": "6d6d5876f84ab3db276bcf35307ac484ae8d78e17a978adc4e444d49f2e68bf6"
+  }
+}

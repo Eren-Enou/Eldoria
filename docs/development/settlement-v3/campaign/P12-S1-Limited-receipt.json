@@ -1,0 +1,99 @@
+{
+  "config": {
+    "id": "P12-S1-Limited",
+    "population": 12,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Limited"
+  },
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "archives": {
+    "initial": {
+      "file": "P12-S1-Limited-initial.json.gz",
+      "raw_sha256": "a0e954470b6a87e7706fbc91dda59bdfd8642bae437c92b77d98c1e1e2f94cf5",
+      "gzip_sha256": "79b1d47b15bc2b5ee5a33f50c41d1a46f414166e6a885861aeb3a7209d5c428a",
+      "raw_bytes": 2899,
+      "gzip_bytes": 823
+    },
+    "middle": {
+      "file": "P12-S1-Limited-middle.json.gz",
+      "raw_sha256": "02fc27e99bb5f945384b49144cc3d23c0d95a330e4404ebac3ccfa874032a103",
+      "gzip_sha256": "4ab183b74d7b783de931563f67ad2e7034c2fdd262c223c486ca405ab9062713",
+      "raw_bytes": 28789276,
+      "gzip_bytes": 1407053
+    },
+    "final": {
+      "file": "P12-S1-Limited-final.json.gz",
+      "raw_sha256": "1f0d5dea5971f56c6d0b97b03621cb45b874da5ec98eccd3737eafc93cb99c6f",
+      "gzip_sha256": "51682ad9a783f6ae884d103b6e43da4afb77bcf6802160655ece3485072fe74b",
+      "raw_bytes": 64409498,
+      "gzip_bytes": 3545399
+    }
+  },
+  "analysis_raw_sha256": "b1afc35d3d788f140c45afb68b3a4d48372a04b072e8e121f2a9d1ee4ab91ddf",
+  "analysis_gzip_sha256": "0302c9708b4a60831398ea67f9491b6691f111e1fac8dab21b2fe2eee77e012e",
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 65386,
+    "terminal_prefix": "9870deeef18e3d401cdc93ee75a992a5ba9f29a8fb4f6ed8fd5cfae83fa7b55b",
+    "world": "7d5c0a0551ba53865fec08be509759f8afee3a9852b5e4019c14a6cd066718e9",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 38400000,
+  "index_sha256": "7ebfca6c7f4e87cae5ff5ebe8787eeb9eaaf45cb6121f9f636099e6dc6fe8371",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "target\\settlement-v3\\campaign\\P12-S1-Limited\\initial.json",
+        "--environment",
+        "Limited",
+        "--population",
+        "12",
+        "--seed",
+        "1",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.03811559997848235
+    },
+    {
+      "args": [
+        "run",
+        "target\\settlement-v3\\campaign\\P12-S1-Limited\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "target\\settlement-v3\\campaign\\P12-S1-Limited\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.7748753000050783
+    },
+    {
+      "args": [
+        "resume",
+        "target\\settlement-v3\\campaign\\P12-S1-Limited\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "target\\settlement-v3\\campaign\\P12-S1-Limited\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.97746689998894
+    },
+    {
+      "args": [
+        "replay",
+        "target\\settlement-v3\\campaign\\P12-S1-Limited\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.8599228000093717
+    }
+  ]
+}
