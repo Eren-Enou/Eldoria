@@ -130,6 +130,8 @@ def execute(manifest_path, output, scratch):
     try:
         for c in manifest["worlds"]:
             budget(scratch, manifest["scratch_budget_bytes"])
+            build_bytes = sum(p.stat().st_size for p in BIN.parent.parent.rglob("*") if p.is_file())
+            assert build_bytes <= manifest.get("build_budget_bytes", 8 * 1024**3), "stable product build cache exceeds budget; preserved"
             results.append(run_world(c, scratch, output, frozen["runtime"], manifest["scratch_budget_bytes"]))
             write_new(output / (c["id"] + "-receipt.json"), results[-1])
             assert sum(p.stat().st_size for p in output.iterdir() if p.is_file()) <= manifest["retained_budget_bytes"]

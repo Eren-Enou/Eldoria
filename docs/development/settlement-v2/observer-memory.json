@@ -1,0 +1,38 @@
+{
+  "schema": "settlement-observer-memory-profile/v1",
+  "config": {
+    "seed": 42,
+    "population": 12,
+    "horizon": 2048
+  },
+  "stages": [
+    {
+      "stage": "startup",
+      "working_set_bytes": 20463616,
+      "process_peak_bytes": 20463616
+    },
+    {
+      "stage": "decoded_checkpoint",
+      "working_set_bytes": 382636032,
+      "process_peak_bytes": 579362816
+    },
+    {
+      "stage": "independent_ledger",
+      "seconds": 2.276183599984506,
+      "working_set_bytes": 395440128,
+      "process_peak_bytes": 579362816
+    },
+    {
+      "stage": "built_derived_index",
+      "seconds": 4.457514900015667,
+      "working_set_bytes": 396144640,
+      "process_peak_bytes": 579362816
+    },
+    {
+      "stage": "verified_index",
+      "working_set_bytes": 396312576,
+      "process_peak_bytes": 579362816
+    }
+  ],
+  "limit": "one Windows Python process; RSS/peak includes interpreter, decoded history, derived analysis and SQLite; allocator retention prevents subtracting stage RSS to isolate component heap"
+}

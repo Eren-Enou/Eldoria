@@ -3,12 +3,21 @@ use std::time::Instant;
 
 fn main() {
     let mut samples = vec![];
+    // Optional V2 profiling retains every fresh measurement checkpoint. The
+    // original six-point benchmark and simulation laws remain unchanged.
+    let retained = std::env::var_os("SETTLEMENT_V2_BENCH_DIR").map(std::path::PathBuf::from);
+    let horizon = if retained.is_some() { 2048 } else { 512 };
+    let points: &[u64] = if retained.is_some() {
+        &[128, 512, 1024, 2048]
+    } else {
+        &[64, 256, 512]
+    };
     for population in [8, 12] {
-        for ticks in [64, 256, 512] {
+        for &ticks in points {
             let mut world = Settlement::new(Config {
                 seed: 42,
                 population,
-                horizon: 512,
+                horizon,
             })
             .unwrap();
             let start = Instant::now();
@@ -21,10 +30,15 @@ fn main() {
             let restored = storage::decode(&bytes).unwrap();
             let restore_us = start.elapsed().as_micros();
             assert_eq!(world.checkpoint(), restored.checkpoint());
-            let path = std::env::temp_dir().join(format!(
-                "eldoria-benchmark-{}-{population}-{ticks}.json",
-                std::process::id()
-            ));
+            let path = retained.as_ref().map_or_else(
+                || {
+                    std::env::temp_dir().join(format!(
+                        "eldoria-benchmark-{}-{population}-{ticks}.json",
+                        std::process::id()
+                    ))
+                },
+                |root| root.join(format!("p{population}-t{ticks}.json")),
+            );
             let start = Instant::now();
             storage::write_new(&path, &bytes).unwrap();
             let publish_us = start.elapsed().as_micros();
@@ -32,7 +46,9 @@ fn main() {
             let loaded = storage::load(&path).unwrap();
             let load_restore_us = start.elapsed().as_micros();
             assert_eq!(world.checkpoint(), loaded.checkpoint());
-            std::fs::remove_file(&path).unwrap();
+            if retained.is_none() {
+                std::fs::remove_file(&path).unwrap();
+            }
             samples.push(serde_json::json!({ "population":population,"ticks":ticks,"advance_us":advance_us,
                 "encode_validate_us":encode_us,"restore_validate_us":restore_us,"publish_us":publish_us,
                 "load_restore_us":load_restore_us,"checkpoint_bytes":bytes.len(),

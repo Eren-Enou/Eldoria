@@ -1,5 +1,11 @@
 # World of Individuals experiment index
 
+Separate product engineering: [Settlement V2](../development/settlement-v2-observation.md)
+observes12 registered8/12-person worlds through512/2048 ticks with unchanged laws,
+exact repeats/continuation, individual/direct relationship traces and derived
+history indices. Finite supply exhausts while requests/refusals continue. This
+adds no research policy,027 adoption,028 or protection extension.
+
 The subsequent [post hoc bottleneck analysis](../development/material-experience-follow-up/decision.md)
 explains the inquiry-conflict nulls from the existing144 Fixed histories. It proposes
 a separately gated scarcity question, without executing treatment or changing the

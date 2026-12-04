@@ -1,0 +1,77 @@
+{
+  "comparisons": [
+    {
+      "id": "P8-S42-H512",
+      "native_page": {
+        "args": [
+          "events",
+          "target\\settlement-v2\\campaign\\P8-S42-H512\\final.json",
+          "--from",
+          "0",
+          "--limit",
+          "30"
+        ],
+        "exit": 0,
+        "seconds": 0.17031280000810511,
+        "sampled_peak_working_set_bytes": 34349056,
+        "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+      },
+      "index_unchanged": true
+    },
+    {
+      "id": "P8-S42-H2048",
+      "native_page": {
+        "args": [
+          "events",
+          "target\\settlement-v2\\campaign\\P8-S42-H2048\\final.json",
+          "--from",
+          "0",
+          "--limit",
+          "30"
+        ],
+        "exit": 0,
+        "seconds": 0.6145247999811545,
+        "sampled_peak_working_set_bytes": 195121152,
+        "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+      },
+      "index_unchanged": true
+    },
+    {
+      "id": "P12-S42-H512",
+      "native_page": {
+        "args": [
+          "events",
+          "target\\settlement-v2\\campaign\\P12-S42-H512\\final.json",
+          "--from",
+          "0",
+          "--limit",
+          "30"
+        ],
+        "exit": 0,
+        "seconds": 0.18173270000261255,
+        "sampled_peak_working_set_bytes": 57794560,
+        "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+      },
+      "index_unchanged": true
+    },
+    {
+      "id": "P12-S42-H2048",
+      "native_page": {
+        "args": [
+          "events",
+          "target\\settlement-v2\\campaign\\P12-S42-H2048\\final.json",
+          "--from",
+          "0",
+          "--limit",
+          "30"
+        ],
+        "exit": 0,
+        "seconds": 0.8378212999959942,
+        "sampled_peak_working_set_bytes": 229240832,
+        "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+      },
+      "index_unchanged": true
+    }
+  ],
+  "limit": "one native process call per case versus five warm index opens; includes different process startup costs, not an isolated algorithm benchmark"
+}

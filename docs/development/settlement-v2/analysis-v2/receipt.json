@@ -1,0 +1,657 @@
+{
+  "schema": "settlement-v2-analysis-receipt/v1",
+  "worlds": [
+    {
+      "id": "P8-S1-H512",
+      "config": {
+        "id": "P8-S1-H512",
+        "population": 8,
+        "seed": 1,
+        "horizon": 512,
+        "split": 257
+      },
+      "records": 7127,
+      "first": {
+        "source_exhaustion": 340,
+        "all_food_exhaustion": 454,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 94,
+        "consumed": 94,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 618,
+      "score_links": 171,
+      "score_links_after_episode_eviction": 1,
+      "checkpoint_bytes": 8037451,
+      "serialized_history_bytes": 8023253,
+      "serialized_live_payload_bytes": 13938,
+      "index_bytes": 4378624,
+      "index_sha256": "7a103115d1b398a43d72e26dd4bf143e52af67d3d7494e36269856d78ead8163",
+      "independent_seconds": 0.22680919998674653,
+      "index_seconds": 0.5730538000061642,
+      "index_verify_seconds": 0.44979300000704825,
+      "page30_seconds": [
+        0.0020881999807897955,
+        0.0012318000080995262,
+        0.0011163000017404556,
+        0.001132100005634129,
+        0.0011239000014029443
+      ],
+      "canonical_verification": {
+        "records": 7127,
+        "terminal_prefix": "b3f59d710966ee951928055e9f497226b67003d2f493f4ffb2c5bd0fe1add80d",
+        "world": "4611b36b9aa9bdd2142f3344101ad40de3dfd0c2fb7069c5ac8765c039695f65",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P8-S1-H2048",
+      "config": {
+        "id": "P8-S1-H2048",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "records": 36303,
+      "first": {
+        "source_exhaustion": 340,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 94,
+        "consumed": 94,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 6758,
+      "score_links": 3160,
+      "score_links_after_episode_eviction": 1,
+      "checkpoint_bytes": 38941626,
+      "serialized_history_bytes": 38927068,
+      "serialized_live_payload_bytes": 14298,
+      "index_bytes": 21880832,
+      "index_sha256": "98eb154e4594de4e9603e8102e4f56f7f85f80387b0594b515c65511b04159e1",
+      "independent_seconds": 1.1691205000097398,
+      "index_seconds": 2.249002399999881,
+      "index_verify_seconds": 1.4905786000017542,
+      "page30_seconds": [
+        0.0016229999891947955,
+        0.0011506000009831041,
+        0.001073999999789521,
+        0.0011030999885406345,
+        0.0012425000022631139
+      ],
+      "canonical_verification": {
+        "records": 36303,
+        "terminal_prefix": "1807f5f026c993220abbf4349a1ec32eb5bac46c5379db97c2a521b97d911096",
+        "world": "79b70ccc82bcbbbb6aa06e4a8d1cb0c66419fdcde9b9bd608ad0b9c84780b9f8",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P8-S7-H512",
+      "config": {
+        "id": "P8-S7-H512",
+        "population": 8,
+        "seed": 7,
+        "horizon": 512,
+        "split": 257
+      },
+      "records": 6850,
+      "first": {
+        "source_exhaustion": 400,
+        "all_food_exhaustion": 489,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 97,
+        "consumed": 97,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 477,
+      "score_links": 138,
+      "score_links_after_episode_eviction": 3,
+      "checkpoint_bytes": 7146325,
+      "serialized_history_bytes": 7132354,
+      "serialized_live_payload_bytes": 13711,
+      "index_bytes": 4087808,
+      "index_sha256": "6b69c2396dc6f48083ee06d6522681c6b5224408108535bcc90a74b48d2bc0f0",
+      "independent_seconds": 0.1397949999955017,
+      "index_seconds": 0.4606647999898996,
+      "index_verify_seconds": 0.2561353000055533,
+      "page30_seconds": [
+        0.002356100012548268,
+        0.0015126000216696411,
+        0.0012150999973528087,
+        0.0011792999866884202,
+        0.0010526000114623457
+      ],
+      "canonical_verification": {
+        "records": 6850,
+        "terminal_prefix": "e1ea573b85c097150a8acdc6dfaf998cf9af6b986ea029540ee48d51b0bdbaa5",
+        "world": "a48714f62f7fbd26d47978e2475e870f6e82edef0b56b06b0f0a6051d19dc0a2",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P8-S7-H2048",
+      "config": {
+        "id": "P8-S7-H2048",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "records": 36018,
+      "first": {
+        "source_exhaustion": 400,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 97,
+        "consumed": 97,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 6613,
+      "score_links": 3049,
+      "score_links_after_episode_eviction": 3,
+      "checkpoint_bytes": 37679830,
+      "serialized_history_bytes": 37665511,
+      "serialized_live_payload_bytes": 14059,
+      "index_bytes": 21323776,
+      "index_sha256": "e88d3dbcdf9abf052b940429d33c5c703a48d50e34664af979c6d3c417fe4b8a",
+      "independent_seconds": 1.038913099997444,
+      "index_seconds": 2.2498788999801036,
+      "index_verify_seconds": 1.4103938000043854,
+      "page30_seconds": [
+        0.0021681000071112067,
+        0.0016130000003613532,
+        0.0016928999975789338,
+        0.0010963999957311898,
+        0.0010708000045269728
+      ],
+      "canonical_verification": {
+        "records": 36018,
+        "terminal_prefix": "516a58d4345d1d626bb26a4740f276ba9b3ca3cd22a435224b551c198ca6e788",
+        "world": "28ff5dfda26411daee3d3dc6a8dc9912fb6c07c0dbff9fde4964502b5b775298",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P8-S42-H512",
+      "config": {
+        "id": "P8-S42-H512",
+        "population": 8,
+        "seed": 42,
+        "horizon": 512,
+        "split": 257
+      },
+      "records": 6889,
+      "first": {
+        "source_exhaustion": 372,
+        "all_food_exhaustion": 500,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 97,
+        "consumed": 97,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 494,
+      "score_links": 167,
+      "score_links_after_episode_eviction": 7,
+      "checkpoint_bytes": 7484714,
+      "serialized_history_bytes": 7470601,
+      "serialized_live_payload_bytes": 13853,
+      "index_bytes": 4206592,
+      "index_sha256": "d7498f35ee6fd8ca13fc899e3376bfd01ff758c1a72e57a33cbeaebcd022b34f",
+      "independent_seconds": 0.14640359999611974,
+      "index_seconds": 0.458548199996585,
+      "index_verify_seconds": 0.27893889998085797,
+      "page30_seconds": [
+        0.0015511999954469502,
+        0.0010995999909937382,
+        0.0010790000087581575,
+        0.001060700014932081,
+        0.0010697999969124794
+      ],
+      "canonical_verification": {
+        "records": 6889,
+        "terminal_prefix": "be2d072653de88a8843dfed60c6d578de6906bb7a50ea941f088b5c589bdc1b6",
+        "world": "05ad9553f90c76124dce39d09a7e35836263e5a8d619053b8ee80abdbbf9b004",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P8-S42-H2048",
+      "config": {
+        "id": "P8-S42-H2048",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "records": 36044,
+      "first": {
+        "source_exhaustion": 372,
+        "all_food_exhaustion": 500,
+        "no_meals64": 564,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 97,
+        "consumed": 97,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 6624,
+      "score_links": 3067,
+      "score_links_after_episode_eviction": 7,
+      "checkpoint_bytes": 38191699,
+      "serialized_history_bytes": 38177265,
+      "serialized_live_payload_bytes": 14174,
+      "index_bytes": 21499904,
+      "index_sha256": "985cffccede877f342be9a058b1fbb3c8666617e20ce3d49fdd304ce1d079e56",
+      "independent_seconds": 1.672833000018727,
+      "index_seconds": 2.464931599999545,
+      "index_verify_seconds": 1.640994600020349,
+      "page30_seconds": [
+        0.001513600000180304,
+        0.0011372999870218337,
+        0.0012516000133473426,
+        0.00120009999955073,
+        0.001125099981436506
+      ],
+      "canonical_verification": {
+        "records": 36044,
+        "terminal_prefix": "fc1bbd0eb0b0d13c1f3ad2a2c96c191ab7bdcc8cf1c3b56046b0f4a294a6c7f4",
+        "world": "bf81ec1fe44cd886d4bace319b809860ee0766ed99f7c153461d2cb9e47fdb40",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P12-S1-H512",
+      "config": {
+        "id": "P12-S1-H512",
+        "population": 12,
+        "seed": 1,
+        "horizon": 512,
+        "split": 257
+      },
+      "records": 11474,
+      "first": {
+        "source_exhaustion": 336,
+        "all_food_exhaustion": 454,
+        "no_meals64": null,
+        "no_transfers64": 80
+      },
+      "food_balance": {
+        "initial": 142,
+        "consumed": 142,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 1323,
+      "score_links": 504,
+      "score_links_after_episode_eviction": 31,
+      "checkpoint_bytes": 12635159,
+      "serialized_history_bytes": 12612924,
+      "serialized_live_payload_bytes": 21975,
+      "index_bytes": 6918144,
+      "index_sha256": "ca596ee5fa165af4c1b883b23eda35acf8eda6a440d7427a9051381ee686464b",
+      "independent_seconds": 0.2568438999878708,
+      "index_seconds": 0.7670092000043951,
+      "index_verify_seconds": 0.47589860000880435,
+      "page30_seconds": [
+        0.002424899983452633,
+        0.0015047999913804233,
+        0.0013402999902609736,
+        0.0017291000112891197,
+        0.0017816999752540141
+      ],
+      "canonical_verification": {
+        "records": 11474,
+        "terminal_prefix": "7c9ef24e72535f2bf72ab79a4f8759b83cb6faa19b2ab13ae5b03437795c9cc8",
+        "world": "38b568c27d91d9a0112bf8510e0598a835ef198725ab4f37528be365a2885909",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P12-S1-H2048",
+      "config": {
+        "id": "P12-S1-H2048",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "records": 68300,
+      "first": {
+        "source_exhaustion": 336,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 80
+      },
+      "food_balance": {
+        "initial": 142,
+        "consumed": 142,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 17077,
+      "score_links": 9379,
+      "score_links_after_episode_eviction": 605,
+      "checkpoint_bytes": 65883648,
+      "serialized_history_bytes": 65861001,
+      "serialized_live_payload_bytes": 22387,
+      "index_bytes": 39923712,
+      "index_sha256": "fd789f0e97ec17331a05e8d5f63169f68d48cd118b1dce13e04d8db799a592dc",
+      "independent_seconds": 1.9888675000111107,
+      "index_seconds": 4.44233799999347,
+      "index_verify_seconds": 2.8441717000096105,
+      "page30_seconds": [
+        0.002642300009028986,
+        0.001946400007000193,
+        0.0014213999966159463,
+        0.0012661999789997935,
+        0.001664999988861382
+      ],
+      "canonical_verification": {
+        "records": 68300,
+        "terminal_prefix": "7be03abfae0aa41c20815cdde0eb166581e747431198c88867e97aff5460bdd4",
+        "world": "d03bafc351088bcfa330977b4662c0c36936a38d929aa862c67c770575bb0d1a",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P12-S7-H512",
+      "config": {
+        "id": "P12-S7-H512",
+        "population": 12,
+        "seed": 7,
+        "horizon": 512,
+        "split": 257
+      },
+      "records": 11341,
+      "first": {
+        "source_exhaustion": 356,
+        "all_food_exhaustion": 449,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 144,
+        "consumed": 144,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 1251,
+      "score_links": 463,
+      "score_links_after_episode_eviction": 29,
+      "checkpoint_bytes": 12421333,
+      "serialized_history_bytes": 12398897,
+      "serialized_live_payload_bytes": 22176,
+      "index_bytes": 6807552,
+      "index_sha256": "00b8810748c574b3a256473d20888c0e8fcec65cd130205ad672b4e7304650e1",
+      "independent_seconds": 0.27362550000543706,
+      "index_seconds": 0.8109907000034582,
+      "index_verify_seconds": 0.48600239999359474,
+      "page30_seconds": [
+        0.0019322999869473279,
+        0.0013888000103179365,
+        0.0012638999905902892,
+        0.001264699996681884,
+        0.0012141999904997647
+      ],
+      "canonical_verification": {
+        "records": 11341,
+        "terminal_prefix": "e42785905ec7c16043d727dbd70f87bc2b20c71b39526d521f2999273c47de48",
+        "world": "eab39002cf4d065a18e6d5d1fb0f3ef33705a199e7aeb3ec1e425224e6d81674",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P12-S7-H2048",
+      "config": {
+        "id": "P12-S7-H2048",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "records": 68105,
+      "first": {
+        "source_exhaustion": 356,
+        "all_food_exhaustion": 449,
+        "no_meals64": 513,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 144,
+        "consumed": 144,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 16973,
+      "score_links": 9275,
+      "score_links_after_episode_eviction": 594,
+      "checkpoint_bytes": 65821794,
+      "serialized_history_bytes": 65798974,
+      "serialized_live_payload_bytes": 22560,
+      "index_bytes": 39858176,
+      "index_sha256": "eaf28047d718e808a4e47ac039b5753e0ce802b31e66a7343bdc7abfbb5b64f9",
+      "independent_seconds": 2.1596263999817893,
+      "index_seconds": 4.9785862999851815,
+      "index_verify_seconds": 3.2869688000064343,
+      "page30_seconds": [
+        0.00237199998809956,
+        0.0018154999997932464,
+        0.0016089999990072101,
+        0.0013414999993983656,
+        0.0015318000223487616
+      ],
+      "canonical_verification": {
+        "records": 68105,
+        "terminal_prefix": "4d1c195c8f20d81910edfce946e699f8cbee506207a080719cd609eda04a07fd",
+        "world": "dfca5021bcee99c63c31ec16bd632d110ab29919cf3cc5de8a52d3d2117990d6",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P12-S42-H512",
+      "config": {
+        "id": "P12-S42-H512",
+        "population": 12,
+        "seed": 42,
+        "horizon": 512,
+        "split": 257
+      },
+      "records": 10872,
+      "first": {
+        "source_exhaustion": 366,
+        "all_food_exhaustion": 489,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 145,
+        "consumed": 145,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 1020,
+      "score_links": 297,
+      "score_links_after_episode_eviction": 19,
+      "checkpoint_bytes": 12105543,
+      "serialized_history_bytes": 12083127,
+      "serialized_live_payload_bytes": 22156,
+      "index_bytes": 6578176,
+      "index_sha256": "fd45913350c0e99da67171eda585b6ba29ef36d3734714e66032f62b3198a2e6",
+      "independent_seconds": 0.3694032000203151,
+      "index_seconds": 0.8046529999992345,
+      "index_verify_seconds": 0.45920849998947233,
+      "page30_seconds": [
+        0.0022012999979779124,
+        0.0015968999941833317,
+        0.0013543999812100083,
+        0.0012180000194348395,
+        0.0014228999789338559
+      ],
+      "canonical_verification": {
+        "records": 10872,
+        "terminal_prefix": "fa5c712cb24fd4bfc9bb71fe49dfb5da382d2861d67e03a86d1dae2474f66189",
+        "world": "2658ee80f405eb7b5d399d4efac44a722ae7dbff2996c0b48449c4b1daa3eae6",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    },
+    {
+      "id": "P12-S42-H2048",
+      "config": {
+        "id": "P12-S42-H2048",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "records": 67742,
+      "first": {
+        "source_exhaustion": 366,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "food_balance": {
+        "initial": 145,
+        "consumed": 145,
+        "sources": 0,
+        "owned": 0
+      },
+      "memory_evictions": 16816,
+      "score_links": 9153,
+      "score_links_after_episode_eviction": 572,
+      "checkpoint_bytes": 65574665,
+      "serialized_history_bytes": 65551913,
+      "serialized_live_payload_bytes": 22492,
+      "index_bytes": 39657472,
+      "index_sha256": "755e1fa6ab00dd7bb20349107cbeae2476de1a877b92ebdca48f04d232009194",
+      "independent_seconds": 2.102205600007437,
+      "index_seconds": 4.610703000013018,
+      "index_verify_seconds": 2.7667804999800865,
+      "page30_seconds": [
+        0.0021277000196278095,
+        0.001502599974628538,
+        0.0012206000101286918,
+        0.001264399994397536,
+        0.0013042000064160675
+      ],
+      "canonical_verification": {
+        "records": 67742,
+        "terminal_prefix": "7c875ac3065159a65dc41104e2a7e14408e051313c5a9dc608c19420bd4d8fa1",
+        "world": "c6607d3e8c09bde0efde0849e83c5c031baefaab3823d1d1d882c6692d79f122",
+        "canonical_history_exact": true,
+        "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+      },
+      "analysis_repeated_exact": true
+    }
+  ],
+  "files": {
+    "P8-S1-H512-analysis.json.gz": {
+      "raw_sha256": "6e1c17b015a4bc2e3e4602fa76a6a14b1b7c9e02c3804c909bb48200dac8bfd0",
+      "gzip_sha256": "7da9e0aabfef4336c94708575e829e32f9da4abca8c9930958f523c3965961a0",
+      "gzip_bytes": 37603
+    },
+    "P8-S1-H2048-analysis.json.gz": {
+      "raw_sha256": "1d927e85aae051462acf8e1198f857489e05cb456ba38c703aa1aca895c3c161",
+      "gzip_sha256": "d00705b7ffe6fe6618ddbfc573a05d76752635f5cf2434401415080cb9b242e7",
+      "gzip_bytes": 245012
+    },
+    "P8-S7-H512-analysis.json.gz": {
+      "raw_sha256": "be703523636ba8bd2038763414ee072d9171963ef6abe69b7703301fba7ef471",
+      "gzip_sha256": "c41a076a14917ff05bbcaaa6f8c66a0a12b9a2eb6f135b894399b7cf57cfe253",
+      "gzip_bytes": 33496
+    },
+    "P8-S7-H2048-analysis.json.gz": {
+      "raw_sha256": "3807ccfa92a631922c33058d1f8376a63de234a0df3c722d9ec793feb0d12835",
+      "gzip_sha256": "51ce7d94470a1301c179e557bddb876523c616e2e37ba6ebbd7e3c6825dd6b18",
+      "gzip_bytes": 239235
+    },
+    "P8-S42-H512-analysis.json.gz": {
+      "raw_sha256": "f5bf869dc949a3601a0c2b7bcebf78ef0a534400ffa174a7690d21ed324912a8",
+      "gzip_sha256": "8cbbd77ccd17004222128df9025680e4a4ba3b5c1e9bfd5cf827805b6e51fa35",
+      "gzip_bytes": 34594
+    },
+    "P8-S42-H2048-analysis.json.gz": {
+      "raw_sha256": "6eb9b5d65ef4ae63eca172c60a872e92cf7c180f79b5ca820913860249818cf4",
+      "gzip_sha256": "b997bfc00c8598140ca0cf78edf00475dfce5241cdfc2943bdda5b8bc13432ae",
+      "gzip_bytes": 240657
+    },
+    "P12-S1-H512-analysis.json.gz": {
+      "raw_sha256": "11c5c2ef41b1effc4eaa8951810d99fbdf1f8a4c0fd6ad1c1fc5409a5da47e9e",
+      "gzip_sha256": "a889ff811fc307a4ffe4618465d5950e0ad542ece11c7d07f6c2feb3a0e6dadc",
+      "gzip_bytes": 66861
+    },
+    "P12-S1-H2048-analysis.json.gz": {
+      "raw_sha256": "32aee63a52761189866966464af26447fb8adb546bdf60f5602a9da6ee7931b5",
+      "gzip_sha256": "3cbefee9da8267ebc79c79dd5a947019e3d50f63ef8a753c6bfdaae87953ea17",
+      "gzip_bytes": 573424
+    },
+    "P12-S7-H512-analysis.json.gz": {
+      "raw_sha256": "aa23695e740b0a5d72345eb125c16697a43be05c474eb8955de7473b2acd2bee",
+      "gzip_sha256": "cc82ce0d352f29c6a1b4faf35c270bf9f3af29c0e2b3f0241c34f500ff57eb37",
+      "gzip_bytes": 65304
+    },
+    "P12-S7-H2048-analysis.json.gz": {
+      "raw_sha256": "8f7d8900255f59b076d831fadc9afa40388ff2b5513a478a06ea8fbb40f0b243",
+      "gzip_sha256": "4970e2c4c6a0d7c8e05d2b64ee9fd93e19c9a130eb23c0612a9e3363bc20e7c1",
+      "gzip_bytes": 570820
+    },
+    "P12-S42-H512-analysis.json.gz": {
+      "raw_sha256": "e07eda9219165882e16113b2a91fe09e44511f73196c470d51cbdfa5ed73bbeb",
+      "gzip_sha256": "75b36235e688d4a232b11f8e18c91dbd8d98e9e978e58e4c1b5fa0bf57ad5b5d",
+      "gzip_bytes": 57812
+    },
+    "P12-S42-H2048-analysis.json.gz": {
+      "raw_sha256": "229bedd5d883348e4d0849c7dcb859def12cd8f72a4a024a68e9d3d78b918d1a",
+      "gzip_sha256": "d26cd07301c8c0664f5b3de886430e19e8463dd34dd989535d38d505bae53809",
+      "gzip_bytes": 562361
+    }
+  },
+  "input_receipt_sha256": "dfae68358e8c78159cec7b86bd0ed7ed94fb9d83e80c57be63292dcec8a06c2f",
+  "scope": "derived observer artifacts, not saves/cognition; timing outside deterministic analyses"
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "derived index publication only",
+  "error": "Windows fsync on read-only pending-index handle: OSError9",
+  "native_campaign_affected": false,
+  "classification": "invalid incomplete derived prefix preserved; not accepted analysis",
+  "replacement": "../analysis-v2/receipt.json"
+}

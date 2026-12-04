@@ -6,10 +6,14 @@ rows when ownership, entry points or mode boundaries change.
 
 ## Settlement V2 headless observation engineering
 
-[Gate A and prospective campaign](development/settlement-v2/gate-a.md) and
+[Observation](development/settlement-v2-observation.md),
+[relationships](development/settlement-v2-relationships.md),
+[constraints](development/settlement-v2-bottlenecks.md),
+[storage](development/settlement-v2-storage.md) and
 [checkpoint](development/settlement-v2/checkpoint.md): unchanged-source8/12 baselines
-pass, with a separately published12-world512/2048-tick observation matrix.
-`tools/settlement-analysis/` owns headless execution and derived read-only analyses.
+and12 registered512/2048-tick worlds pass exact repeat/reopen and independent
+reconstruction. `tools/settlement-analysis/` owns headless execution, life/network
+reports and versioned immutable derived SQLite history queries; v1 saves stay exact.
 No behavioral intervention, cap increase, research adoption or028. Existing v1
 saves and external observer notebooks remain authoritative and unchanged.
 

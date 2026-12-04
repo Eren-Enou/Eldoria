@@ -1,0 +1,2458 @@
+{
+  "config": {
+    "id": "P12-S1-H2048",
+    "population": 12,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025
+  },
+  "runtime": "80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a",
+  "rules": "eldoria-settlement-rules/v1",
+  "initial_food": 142,
+  "initial_characters": [
+    {
+      "id": 1001,
+      "name": "Aster-1001",
+      "place": 0,
+      "food": 1,
+      "hunger": 66,
+      "generosity": 93,
+      "caution": 41,
+      "reserve_goal": 2,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1018,
+      "name": "Bryn-1018",
+      "place": 1,
+      "food": 2,
+      "hunger": 74,
+      "generosity": 62,
+      "caution": 30,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1035,
+      "name": "Cedar-1035",
+      "place": 2,
+      "food": 1,
+      "hunger": 58,
+      "generosity": 57,
+      "caution": 47,
+      "reserve_goal": 2,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1052,
+      "name": "Dara-1052",
+      "place": 0,
+      "food": 0,
+      "hunger": 61,
+      "generosity": 82,
+      "caution": 58,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1069,
+      "name": "Ember-1069",
+      "place": 1,
+      "food": 0,
+      "hunger": 29,
+      "generosity": 60,
+      "caution": 18,
+      "reserve_goal": 2,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1086,
+      "name": "Fern-1086",
+      "place": 2,
+      "food": 0,
+      "hunger": 53,
+      "generosity": 75,
+      "caution": 13,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1103,
+      "name": "Galen-1103",
+      "place": 0,
+      "food": 1,
+      "hunger": 57,
+      "generosity": 53,
+      "caution": 41,
+      "reserve_goal": 2,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1120,
+      "name": "Hazel-1120",
+      "place": 1,
+      "food": 1,
+      "hunger": 55,
+      "generosity": 78,
+      "caution": 68,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1137,
+      "name": "Aster-1137",
+      "place": 2,
+      "food": 2,
+      "hunger": 64,
+      "generosity": 41,
+      "caution": 56,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1154,
+      "name": "Bryn-1154",
+      "place": 0,
+      "food": 2,
+      "hunger": 43,
+      "generosity": 36,
+      "caution": 73,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1171,
+      "name": "Cedar-1171",
+      "place": 1,
+      "food": 0,
+      "hunger": 32,
+      "generosity": 48,
+      "caution": 76,
+      "reserve_goal": 2,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    },
+    {
+      "id": 1188,
+      "name": "Dara-1188",
+      "place": 2,
+      "food": 0,
+      "hunger": 58,
+      "generosity": 36,
+      "caution": 78,
+      "reserve_goal": 3,
+      "beliefs": [],
+      "relationships": [],
+      "memories": [],
+      "signal": null
+    }
+  ],
+  "terminal_characters": [
+    {
+      "id": 1001,
+      "name": "Aster-1001",
+      "place": 2,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 93,
+      "caution": 41,
+      "reserve_goal": 2,
+      "beliefs": [
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 4,
+          "receipt": 90
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68299
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1052,
+          "trust": -100,
+          "receipt": 67894
+        },
+        {
+          "other": 1103,
+          "trust": -100,
+          "receipt": 68083
+        },
+        {
+          "other": 1154,
+          "trust": -100,
+          "receipt": 67804
+        },
+        {
+          "other": 1018,
+          "trust": 8,
+          "receipt": 407
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 66924,
+          "tick": 2010,
+          "other": 1052,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 66946,
+          "tick": 2011,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67101,
+          "tick": 2015,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67110,
+          "tick": 2015,
+          "other": 1103,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67326,
+          "tick": 2021,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67337,
+          "tick": 2021,
+          "other": 1154,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67404,
+          "tick": 2023,
+          "other": 1052,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67420,
+          "tick": 2024,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67593,
+          "tick": 2028,
+          "other": 1103,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67612,
+          "tick": 2029,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67804,
+          "tick": 2034,
+          "other": 1154,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67825,
+          "tick": 2035,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67872,
+          "tick": 2036,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67894,
+          "tick": 2036,
+          "other": 1052,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68083,
+          "tick": 2041,
+          "other": 1103,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68101,
+          "tick": 2042,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2035,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1018,
+      "name": "Bryn-1018",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 62,
+      "caution": 30,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 357,
+          "receipt": 6498
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68288
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1069,
+          "trust": -100,
+          "receipt": 68143
+        },
+        {
+          "other": 1001,
+          "trust": 8,
+          "receipt": 407
+        },
+        {
+          "other": 1171,
+          "trust": -100,
+          "receipt": 68079
+        },
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 67806
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 67890
+        },
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 68225
+        },
+        {
+          "other": 1035,
+          "trust": -100,
+          "receipt": 68042
+        },
+        {
+          "other": 1120,
+          "trust": -100,
+          "receipt": 67953
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67793,
+          "tick": 2034,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67806,
+          "tick": 2034,
+          "other": 1086,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67833,
+          "tick": 2035,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67843,
+          "tick": 2035,
+          "other": 1120,
+          "kind": "unavailable_or_other_priority",
+          "valence": 0
+        },
+        {
+          "receipt": 67890,
+          "tick": 2036,
+          "other": 1137,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67907,
+          "tick": 2037,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67953,
+          "tick": 2038,
+          "other": 1120,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67974,
+          "tick": 2039,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68014,
+          "tick": 2040,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68042,
+          "tick": 2040,
+          "other": 1035,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68067,
+          "tick": 2041,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68079,
+          "tick": 2041,
+          "other": 1171,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68143,
+          "tick": 2043,
+          "other": 1069,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68161,
+          "tick": 2044,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68225,
+          "tick": 2045,
+          "other": 1188,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68244,
+          "tick": 2046,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2040,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1035,
+      "name": "Cedar-1035",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 57,
+      "caution": 47,
+      "reserve_goal": 2,
+      "beliefs": [
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 373,
+          "receipt": 6832
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 375,
+          "receipt": 6885
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68289
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 68184
+        },
+        {
+          "other": 1018,
+          "trust": -80,
+          "receipt": 68042
+        },
+        {
+          "other": 1120,
+          "trust": -100,
+          "receipt": 68108
+        },
+        {
+          "other": 1069,
+          "trust": -100,
+          "receipt": 67841
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 68223
+        },
+        {
+          "other": 1171,
+          "trust": -100,
+          "receipt": 67892
+        },
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 67955
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67745,
+          "tick": 2032,
+          "other": 1137,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67763,
+          "tick": 2033,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67835,
+          "tick": 2035,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67841,
+          "tick": 2035,
+          "other": 1069,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67892,
+          "tick": 2036,
+          "other": 1171,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67909,
+          "tick": 2037,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67955,
+          "tick": 2038,
+          "other": 1188,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67976,
+          "tick": 2039,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68042,
+          "tick": 2040,
+          "other": 1018,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68063,
+          "tick": 2041,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68105,
+          "tick": 2042,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68108,
+          "tick": 2042,
+          "other": 1120,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68169,
+          "tick": 2044,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68184,
+          "tick": 2044,
+          "other": 1086,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68207,
+          "tick": 2045,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68223,
+          "tick": 2045,
+          "other": 1137,
+          "kind": "declined",
+          "valence": -4
+        }
+      ],
+      "signal": {
+        "tick": 2044,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1052,
+      "name": "Dara-1052",
+      "place": 2,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 82,
+      "caution": 58,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 4,
+          "receipt": 88
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 333,
+          "receipt": 6072
+        },
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68290
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1001,
+          "trust": -96,
+          "receipt": 67894
+        },
+        {
+          "other": 1103,
+          "trust": -100,
+          "receipt": 68219
+        },
+        {
+          "other": 1154,
+          "trust": -100,
+          "receipt": 67988
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67027,
+          "tick": 2013,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67035,
+          "tick": 2013,
+          "other": 1154,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67249,
+          "tick": 2019,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67259,
+          "tick": 2019,
+          "other": 1103,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67396,
+          "tick": 2023,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67404,
+          "tick": 2023,
+          "other": 1001,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67506,
+          "tick": 2026,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67517,
+          "tick": 2026,
+          "other": 1154,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67747,
+          "tick": 2032,
+          "other": 1103,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67765,
+          "tick": 2033,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67894,
+          "tick": 2036,
+          "other": 1001,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67911,
+          "tick": 2037,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67988,
+          "tick": 2039,
+          "other": 1154,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68008,
+          "tick": 2040,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68209,
+          "tick": 2045,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68219,
+          "tick": 2045,
+          "other": 1103,
+          "kind": "declined",
+          "valence": -4
+        }
+      ],
+      "signal": {
+        "tick": 2044,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1069,
+      "name": "Ember-1069",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 60,
+      "caution": 18,
+      "reserve_goal": 2,
+      "beliefs": [
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5993
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68291
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1001,
+          "trust": 0,
+          "receipt": 168
+        },
+        {
+          "other": 1103,
+          "trust": 0,
+          "receipt": 219
+        },
+        {
+          "other": 1018,
+          "trust": -24,
+          "receipt": 68143
+        },
+        {
+          "other": 1120,
+          "trust": -100,
+          "receipt": 68221
+        },
+        {
+          "other": 1171,
+          "trust": -100,
+          "receipt": 68249
+        },
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 67957
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 68044
+        },
+        {
+          "other": 1035,
+          "trust": -100,
+          "receipt": 67841
+        },
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 68081
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67770,
+          "tick": 2033,
+          "other": 1171,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67791,
+          "tick": 2034,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67841,
+          "tick": 2035,
+          "other": 1035,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67864,
+          "tick": 2036,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67957,
+          "tick": 2038,
+          "other": 1086,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67978,
+          "tick": 2039,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68012,
+          "tick": 2040,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68044,
+          "tick": 2040,
+          "other": 1137,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68069,
+          "tick": 2041,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68081,
+          "tick": 2041,
+          "other": 1188,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68131,
+          "tick": 2043,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68143,
+          "tick": 2043,
+          "other": 1018,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68211,
+          "tick": 2045,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68221,
+          "tick": 2045,
+          "other": 1120,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68249,
+          "tick": 2046,
+          "other": 1171,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68262,
+          "tick": 2047,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2044,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1086,
+      "name": "Fern-1086",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 75,
+      "caution": 13,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 337,
+          "receipt": 6156
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 339,
+          "receipt": 6186
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68292
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 67896
+        },
+        {
+          "other": 1035,
+          "trust": -64,
+          "receipt": 68184
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 68145
+        },
+        {
+          "other": 1171,
+          "trust": -100,
+          "receipt": 67624
+        },
+        {
+          "other": 1069,
+          "trust": -80,
+          "receipt": 67957
+        },
+        {
+          "other": 1018,
+          "trust": -100,
+          "receipt": 67806
+        },
+        {
+          "other": 1120,
+          "trust": -100,
+          "receipt": 68085
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67681,
+          "tick": 2031,
+          "other": 1035,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67703,
+          "tick": 2032,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67806,
+          "tick": 2034,
+          "other": 1018,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67827,
+          "tick": 2035,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67896,
+          "tick": 2036,
+          "other": 1188,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67913,
+          "tick": 2037,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67939,
+          "tick": 2038,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67957,
+          "tick": 2038,
+          "other": 1069,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67984,
+          "tick": 2039,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67992,
+          "tick": 2039,
+          "other": 1120,
+          "kind": "unavailable_or_other_priority",
+          "valence": 0
+        },
+        {
+          "receipt": 68085,
+          "tick": 2041,
+          "other": 1120,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68103,
+          "tick": 2042,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68133,
+          "tick": 2043,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68145,
+          "tick": 2043,
+          "other": 1137,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68184,
+          "tick": 2044,
+          "other": 1035,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68205,
+          "tick": 2045,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2042,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1103,
+      "name": "Galen-1103",
+      "place": 2,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 53,
+      "caution": 41,
+      "reserve_goal": 2,
+      "beliefs": [
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 5,
+          "receipt": 125
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 333,
+          "receipt": 6074
+        },
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68293
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1001,
+          "trust": -100,
+          "receipt": 68083
+        },
+        {
+          "other": 1154,
+          "trust": -100,
+          "receipt": 68147
+        },
+        {
+          "other": 1052,
+          "trust": -100,
+          "receipt": 68219
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67186,
+          "tick": 2017,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67193,
+          "tick": 2017,
+          "other": 1154,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67259,
+          "tick": 2019,
+          "other": 1052,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67279,
+          "tick": 2020,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67572,
+          "tick": 2028,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67593,
+          "tick": 2028,
+          "other": 1001,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67648,
+          "tick": 2030,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67657,
+          "tick": 2030,
+          "other": 1154,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67707,
+          "tick": 2032,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67747,
+          "tick": 2032,
+          "other": 1052,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68071,
+          "tick": 2041,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68083,
+          "tick": 2041,
+          "other": 1001,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68135,
+          "tick": 2043,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68147,
+          "tick": 2043,
+          "other": 1154,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68219,
+          "tick": 2045,
+          "other": 1052,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68238,
+          "tick": 2046,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2042,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1120,
+      "name": "Hazel-1120",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 78,
+      "caution": 68,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 337,
+          "receipt": 6158
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68294
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1069,
+          "trust": -100,
+          "receipt": 68221
+        },
+        {
+          "other": 1001,
+          "trust": 0,
+          "receipt": 396
+        },
+        {
+          "other": 1171,
+          "trust": -100,
+          "receipt": 67990
+        },
+        {
+          "other": 1018,
+          "trust": -100,
+          "receipt": 67953
+        },
+        {
+          "other": 1035,
+          "trust": -100,
+          "receipt": 68108
+        },
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 68085
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 67808
+        },
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 67839
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67741,
+          "tick": 2032,
+          "other": 1069,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67759,
+          "tick": 2033,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67795,
+          "tick": 2034,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67808,
+          "tick": 2034,
+          "other": 1137,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67839,
+          "tick": 2035,
+          "other": 1188,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67862,
+          "tick": 2036,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67941,
+          "tick": 2038,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67953,
+          "tick": 2038,
+          "other": 1018,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67990,
+          "tick": 2039,
+          "other": 1171,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68010,
+          "tick": 2040,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68073,
+          "tick": 2041,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68085,
+          "tick": 2041,
+          "other": 1086,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68108,
+          "tick": 2042,
+          "other": 1035,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68129,
+          "tick": 2043,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68221,
+          "tick": 2045,
+          "other": 1069,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68240,
+          "tick": 2046,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2040,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1137,
+      "name": "Aster-1137",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 41,
+      "caution": 56,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 369,
+          "receipt": 6737
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 371,
+          "receipt": 6771
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68295
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 68145
+        },
+        {
+          "other": 1018,
+          "trust": -100,
+          "receipt": 67890
+        },
+        {
+          "other": 1069,
+          "trust": -100,
+          "receipt": 68044
+        },
+        {
+          "other": 1035,
+          "trust": -100,
+          "receipt": 68223
+        },
+        {
+          "other": 1120,
+          "trust": -76,
+          "receipt": 67808
+        },
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 67951
+        },
+        {
+          "other": 1171,
+          "trust": -100,
+          "receipt": 67918
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67709,
+          "tick": 2032,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67745,
+          "tick": 2032,
+          "other": 1035,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67808,
+          "tick": 2034,
+          "other": 1120,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67829,
+          "tick": 2035,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67866,
+          "tick": 2036,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67890,
+          "tick": 2036,
+          "other": 1018,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67915,
+          "tick": 2037,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67918,
+          "tick": 2037,
+          "other": 1171,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67943,
+          "tick": 2038,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67951,
+          "tick": 2038,
+          "other": 1188,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68044,
+          "tick": 2040,
+          "other": 1069,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68065,
+          "tick": 2041,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68145,
+          "tick": 2043,
+          "other": 1086,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68163,
+          "tick": 2044,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68223,
+          "tick": 2045,
+          "other": 1035,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68242,
+          "tick": 2046,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2037,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1154,
+      "name": "Bryn-1154",
+      "place": 2,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 36,
+      "caution": 73,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2,
+          "receipt": 41
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 353,
+          "receipt": 6433
+        },
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68296
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1001,
+          "trust": -100,
+          "receipt": 67804
+        },
+        {
+          "other": 1103,
+          "trust": -100,
+          "receipt": 68147
+        },
+        {
+          "other": 1052,
+          "trust": -100,
+          "receipt": 67988
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67035,
+          "tick": 2013,
+          "other": 1052,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67056,
+          "tick": 2014,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67193,
+          "tick": 2017,
+          "other": 1103,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67211,
+          "tick": 2018,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67337,
+          "tick": 2021,
+          "other": 1001,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67356,
+          "tick": 2022,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67517,
+          "tick": 2026,
+          "other": 1052,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67536,
+          "tick": 2027,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67657,
+          "tick": 2030,
+          "other": 1103,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67674,
+          "tick": 2031,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67797,
+          "tick": 2034,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67804,
+          "tick": 2034,
+          "other": 1001,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67980,
+          "tick": 2039,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67988,
+          "tick": 2039,
+          "other": 1052,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68147,
+          "tick": 2043,
+          "other": 1103,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68165,
+          "tick": 2044,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        }
+      ],
+      "signal": {
+        "tick": 2038,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1171,
+      "name": "Cedar-1171",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 48,
+      "caution": 76,
+      "reserve_goal": 2,
+      "beliefs": [
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 325,
+          "receipt": 5914
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68297
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1001,
+          "trust": 0,
+          "receipt": 340
+        },
+        {
+          "other": 1069,
+          "trust": -100,
+          "receipt": 68249
+        },
+        {
+          "other": 1018,
+          "trust": -100,
+          "receipt": 68079
+        },
+        {
+          "other": 1035,
+          "trust": -100,
+          "receipt": 67892
+        },
+        {
+          "other": 1120,
+          "trust": -100,
+          "receipt": 67990
+        },
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 67624
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 67918
+        },
+        {
+          "other": 1188,
+          "trust": -100,
+          "receipt": 68149
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67767,
+          "tick": 2033,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67770,
+          "tick": 2033,
+          "other": 1069,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67799,
+          "tick": 2034,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67810,
+          "tick": 2034,
+          "other": 1137,
+          "kind": "unavailable_or_other_priority",
+          "valence": 0
+        },
+        {
+          "receipt": 67868,
+          "tick": 2036,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67892,
+          "tick": 2036,
+          "other": 1035,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67918,
+          "tick": 2037,
+          "other": 1137,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67937,
+          "tick": 2038,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 67982,
+          "tick": 2039,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67990,
+          "tick": 2039,
+          "other": 1120,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68079,
+          "tick": 2041,
+          "other": 1018,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68097,
+          "tick": 2042,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68149,
+          "tick": 2043,
+          "other": 1188,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68167,
+          "tick": 2044,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68246,
+          "tick": 2046,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68249,
+          "tick": 2046,
+          "other": 1069,
+          "kind": "declined",
+          "valence": -4
+        }
+      ],
+      "signal": {
+        "tick": 2045,
+        "asking_food": true
+      }
+    },
+    {
+      "id": 1188,
+      "name": "Dara-1188",
+      "place": 0,
+      "food": 0,
+      "hunger": 100,
+      "generosity": 36,
+      "caution": 78,
+      "reserve_goal": 3,
+      "beliefs": [
+        {
+          "place": 2,
+          "stock": 0,
+          "observed_at": 373,
+          "receipt": 6842
+        },
+        {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 375,
+          "receipt": 6883
+        },
+        {
+          "place": 0,
+          "stock": 0,
+          "observed_at": 2048,
+          "receipt": 68298
+        }
+      ],
+      "relationships": [
+        {
+          "other": 1018,
+          "trust": -100,
+          "receipt": 68225
+        },
+        {
+          "other": 1035,
+          "trust": -100,
+          "receipt": 67955
+        },
+        {
+          "other": 1120,
+          "trust": -100,
+          "receipt": 67839
+        },
+        {
+          "other": 1069,
+          "trust": -100,
+          "receipt": 68081
+        },
+        {
+          "other": 1086,
+          "trust": -100,
+          "receipt": 67896
+        },
+        {
+          "other": 1137,
+          "trust": -100,
+          "receipt": 67951
+        },
+        {
+          "other": 1171,
+          "trust": -92,
+          "receipt": 68149
+        }
+      ],
+      "memories": [
+        {
+          "receipt": 67711,
+          "tick": 2032,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67743,
+          "tick": 2032,
+          "other": 1018,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67831,
+          "tick": 2035,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67839,
+          "tick": 2035,
+          "other": 1120,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67870,
+          "tick": 2036,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67896,
+          "tick": 2036,
+          "other": 1086,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67945,
+          "tick": 2038,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 67951,
+          "tick": 2038,
+          "other": 1137,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 67955,
+          "tick": 2038,
+          "other": 1035,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 67972,
+          "tick": 2039,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68081,
+          "tick": 2041,
+          "other": 1069,
+          "kind": "declined",
+          "valence": 0
+        },
+        {
+          "receipt": 68099,
+          "tick": 2042,
+          "other": null,
+          "kind": "replied",
+          "valence": 0
+        },
+        {
+          "receipt": 68137,
+          "tick": 2043,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68149,
+          "tick": 2043,
+          "other": 1171,
+          "kind": "declined",
+          "valence": -4
+        },
+        {
+          "receipt": 68213,
+          "tick": 2045,
+          "other": null,
+          "kind": "invitation_delivered",
+          "valence": 0
+        },
+        {
+          "receipt": 68225,
+          "tick": 2045,
+          "other": 1018,
+          "kind": "declined",
+          "valence": -4
+        }
+      ],
+      "signal": {
+        "tick": 2044,
+        "asking_food": true
+      }
+    }
+  ],
+  "terminal_places": {
+    "0": {
+      "id": 0,
+      "name": "Lantern Square",
+      "neighbors": [
+        1
+      ],
+      "food": 0
+    },
+    "1": {
+      "id": 1,
+      "name": "Bramble Grove",
+      "neighbors": [
+        0,
+        2
+      ],
+      "food": 0
+    },
+    "2": {
+      "id": 2,
+      "name": "Old Orchard",
+      "neighbors": [
+        1
+      ],
+      "food": 0
+    }
+  },
+  "consumed": 142,
+  "records": 68300,
+  "exact_repeat": true,
+  "exact_resume": true,
+  "checkpoints": {
+    "initial": {
+      "file": "P12-S1-H2048-initial.json.gz",
+      "raw_sha256": "c5b68a4c74ce33d2b74966ab0606ad28a80ba5841f03eba00b9d5f7b59a85cfa",
+      "gzip_sha256": "2759563c3dc26ad5bd3e89a5229bd6181f300806be12767da3412e53d02caa18",
+      "raw_bytes": 2676,
+      "gzip_bytes": 750
+    },
+    "middle": {
+      "file": "P12-S1-H2048-middle.json.gz",
+      "raw_sha256": "530c941560e7a09012cd4683fcded1e5fd21176b2d3773d6add8580b3782fb76",
+      "gzip_sha256": "d3fd80d4ea71d2cab542a178987bfac8475270625c80a8b55c502c269787dd0c",
+      "raw_bytes": 30356898,
+      "gzip_bytes": 1596711
+    },
+    "final": {
+      "file": "P12-S1-H2048-final.json.gz",
+      "raw_sha256": "7141cdef394da5b07302ba00c4e4adec6dc826530d69e9e093abdca2a7626952",
+      "gzip_sha256": "0e1303cabc43c19012c1df67a02f916529522cb5376f8c238b21e1fade429a8f",
+      "raw_bytes": 65883648,
+      "gzip_bytes": 3706935
+    }
+  },
+  "calls": [
+    {
+      "args": [
+        "init",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\initial.json",
+        "--population",
+        "12",
+        "--seed",
+        "1",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.034899699996458367,
+      "sampled_peak_working_set_bytes": 5152768,
+      "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+    },
+    {
+      "args": [
+        "run",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.484393499995349,
+      "sampled_peak_working_set_bytes": 119676928,
+      "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+    },
+    {
+      "args": [
+        "resume",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.8159654999908525,
+      "sampled_peak_working_set_bytes": 244649984,
+      "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+    },
+    {
+      "args": [
+        "run",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\initial.json",
+        "--ticks",
+        "2048",
+        "--out",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\uninterrupted.json"
+      ],
+      "exit": 0,
+      "seconds": 1.496935199975269,
+      "sampled_peak_working_set_bytes": 242704384,
+      "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+    },
+    {
+      "args": [
+        "run",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\initial.json",
+        "--ticks",
+        "2048",
+        "--out",
+        "target\\settlement-v2\\campaign\\P12-S1-H2048\\repeat.json"
+      ],
+      "exit": 0,
+      "seconds": 1.2020088999997824,
+      "sampled_peak_working_set_bytes": 242647040,
+      "memory_limit": "Windows process peak sampled while alive; very short process may be missed; includes live state, history, validation and serialization"
+    }
+  ]
+}
