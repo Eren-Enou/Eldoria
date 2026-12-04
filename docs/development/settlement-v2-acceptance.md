@@ -39,6 +39,9 @@ machine-readable verification receipt.
 - Existing original/long native runs validate checkpoints and exact continuation;
   independent ledger reconstructs physical state, resources, cognition, trust,
   observations, local scoring, commitments and saved RNG at terminal time.
+  The final [custody recheck](settlement-v2/custody-verification.json) additionally
+  checks actual admission resources/timing/participants and per-person summary
+  balances against all14 original/registered worlds, with identical derived bytes.
 - Root/protected001-026/027 completion results are recorded when their required
   read-only gates finish; they are not inferred from successful product execution.
 

@@ -78,6 +78,7 @@ Windows. It reports RSS/peak, not an isolated component heap, and retains its in
 
 ```powershell
 python -B -m unittest discover -s tools/settlement-analysis -p test_analysis.py
+python -B tools/settlement-analysis/verify_delivery.py --output target/settlement-v2-fresh-custody.json
 python -B tools/storage-maintenance/lifecycle.py report --json-output target/storage-cleanup/settlement-v2-usage.json
 ```
 

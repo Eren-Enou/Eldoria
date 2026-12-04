@@ -235,22 +235,38 @@ def reconstruct(initial, final, window=128):
             _, decision = variant(history[j["cause"]]["kind"])
             initiator = history[j["cause"]]["actor"]
             selected_kind, selected_fields = variant(decision["choice"]["selected"])
+            own = actors[initiator]
+            remaining = state["config"]["horizon"] - tick
+            busy_before_start = {i for old in open_jobs.values() for i in old["participants"]}
             expected_participants = [initiator]
             if selected_kind in ("Eat", "Gather"):
                 expected_work = selected_kind
+                assert (own["food"] > 0 and remaining >= 1) if selected_kind == "Eat" else (own["place"] != 0 and own["food"] < 1000 and remaining >= 3)
             elif selected_kind == "Travel":
                 expected_work = {"Travel": selected_fields}
+                assert selected_fields["to"] in places[str(own["place"])]["neighbors"] and remaining >= 2
             elif selected_kind == "Invite":
                 expected_work = {"Send": selected_fields}
+                recipient = actors[selected_fields["to"]]
+                assert recipient["id"] != initiator and recipient["id"] not in busy_before_start and recipient["place"] == own["place"] and remaining >= 3
+                assert selected_fields["kind"] != "OfferFood" or own["food"] > 0
             elif selected_kind in ("Accept", "Decline"):
                 invitation = jobs[selected_fields["invitation"]]
                 sender = invitation["participants"][0]
                 _, sent = variant(invitation["work"])
                 assert sent["to"] == initiator
+                assert remaining >= 1
                 if selected_kind == "Decline":
                     expected_work = "Reply"
                 else:
                     assert selected_fields["invitation"] in offers
+                    assert sender not in busy_before_start and actors[sender]["place"] == own["place"] == invitation["place"]
+                    if sent["kind"] == "GatherTogether":
+                        assert remaining >= 2 and own["place"] != 0 and own["food"] < 1000 and actors[sender]["food"] < 1000
+                    elif sent["kind"] == "RequestFood":
+                        assert own["food"] > 0 and actors[sender]["food"] < 1000
+                    else:
+                        assert sent["kind"] == "OfferFood" and actors[sender]["food"] > 0 and own["food"] < 1000
                     expected_participants.append(sender)
                     expected_work = "JointGather" if sent["kind"] == "GatherTogether" else {"Transfer": {"donor": initiator if sent["kind"] == "RequestFood" else sender, "receiver": sender if sent["kind"] == "RequestFood" else initiator}}
             else:
