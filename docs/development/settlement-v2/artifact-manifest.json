@@ -1,0 +1,552 @@
+{
+  "schema": "settlement-v2-artifact-manifest/v1",
+  "native_runtime": "80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a",
+  "files": {
+    "docs/architecture-map.md": {
+      "mode": "lf",
+      "sha256": "f7022ca4403e87f9d55eca7c8eaadb778f11fefbad14479723716df1fbc136a0",
+      "normalized_bytes": 38341
+    },
+    "docs/development/settlement-v2/.gitattributes": {
+      "mode": "lf",
+      "sha256": "da8d219238ba9745ffea2d1d8ff55545ec3227e29d7dee757cca08de5c590087",
+      "normalized_bytes": 115
+    },
+    "docs/development/settlement-v2/analysis/FAILED.json": {
+      "mode": "raw",
+      "sha256": "a3814172f2b443dba85be8b70dbad9eaaea58096cbdd42733e9115a7a33206c3",
+      "normalized_bytes": 295
+    },
+    "docs/development/settlement-v2/analysis/P8-S1-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "7da9e0aabfef4336c94708575e829e32f9da4abca8c9930958f523c3965961a0",
+      "normalized_bytes": 37603
+    },
+    "docs/development/settlement-v2/analysis-v2/P12-S1-H2048-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "3cbefee9da8267ebc79c79dd5a947019e3d50f63ef8a753c6bfdaae87953ea17",
+      "normalized_bytes": 573424
+    },
+    "docs/development/settlement-v2/analysis-v2/P12-S1-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "a889ff811fc307a4ffe4618465d5950e0ad542ece11c7d07f6c2feb3a0e6dadc",
+      "normalized_bytes": 66861
+    },
+    "docs/development/settlement-v2/analysis-v2/P12-S42-H2048-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "d26cd07301c8c0664f5b3de886430e19e8463dd34dd989535d38d505bae53809",
+      "normalized_bytes": 562361
+    },
+    "docs/development/settlement-v2/analysis-v2/P12-S42-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "75b36235e688d4a232b11f8e18c91dbd8d98e9e978e58e4c1b5fa0bf57ad5b5d",
+      "normalized_bytes": 57812
+    },
+    "docs/development/settlement-v2/analysis-v2/P12-S7-H2048-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "4970e2c4c6a0d7c8e05d2b64ee9fd93e19c9a130eb23c0612a9e3363bc20e7c1",
+      "normalized_bytes": 570820
+    },
+    "docs/development/settlement-v2/analysis-v2/P12-S7-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "cc82ce0d352f29c6a1b4faf35c270bf9f3af29c0e2b3f0241c34f500ff57eb37",
+      "normalized_bytes": 65304
+    },
+    "docs/development/settlement-v2/analysis-v2/P8-S1-H2048-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "d00705b7ffe6fe6618ddbfc573a05d76752635f5cf2434401415080cb9b242e7",
+      "normalized_bytes": 245012
+    },
+    "docs/development/settlement-v2/analysis-v2/P8-S1-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "7da9e0aabfef4336c94708575e829e32f9da4abca8c9930958f523c3965961a0",
+      "normalized_bytes": 37603
+    },
+    "docs/development/settlement-v2/analysis-v2/P8-S42-H2048-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "b997bfc00c8598140ca0cf78edf00475dfce5241cdfc2943bdda5b8bc13432ae",
+      "normalized_bytes": 240657
+    },
+    "docs/development/settlement-v2/analysis-v2/P8-S42-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "8cbbd77ccd17004222128df9025680e4a4ba3b5c1e9bfd5cf827805b6e51fa35",
+      "normalized_bytes": 34594
+    },
+    "docs/development/settlement-v2/analysis-v2/P8-S7-H2048-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "51ce7d94470a1301c179e557bddb876523c616e2e37ba6ebbd7e3c6825dd6b18",
+      "normalized_bytes": 239235
+    },
+    "docs/development/settlement-v2/analysis-v2/P8-S7-H512-analysis.json.gz": {
+      "mode": "raw",
+      "sha256": "c41a076a14917ff05bbcaaa6f8c66a0a12b9a2eb6f135b894399b7cf57cfe253",
+      "normalized_bytes": 33496
+    },
+    "docs/development/settlement-v2/analysis-v2/receipt.json": {
+      "mode": "raw",
+      "sha256": "2c47b7f1ad5585f515af1d6ad5384cff22b5d196d1d981a125b369c4b7c620a7",
+      "normalized_bytes": 22122
+    },
+    "docs/development/settlement-v2/baseline/A12-final.json.gz": {
+      "mode": "raw",
+      "sha256": "c8d04e3bde0ad44bbee18e125298aba7fbbd8087cea855527931aec6cbbfb7a4",
+      "normalized_bytes": 453326
+    },
+    "docs/development/settlement-v2/baseline/A12-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "a7373129199b4a69e985ea2c669c0230ec6e87673533183ef31d2faadc24ac03",
+      "normalized_bytes": 733
+    },
+    "docs/development/settlement-v2/baseline/A12-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "b39cf96e345158452a88570fba653fb59db4207df23e482a0f04eb7a5de0b9f1",
+      "normalized_bytes": 34506
+    },
+    "docs/development/settlement-v2/baseline/A12-receipt.json": {
+      "mode": "raw",
+      "sha256": "95a1abedd32fdbe67a533b7149bee3429c1a5a8cf6e70490fc92c6347182b9a8",
+      "normalized_bytes": 52309
+    },
+    "docs/development/settlement-v2/baseline/A8-final.json.gz": {
+      "mode": "raw",
+      "sha256": "6dad6894661ced282862f0143729c930fb1f0142bd55be6ac1aa5ad3a8662800",
+      "normalized_bytes": 198868
+    },
+    "docs/development/settlement-v2/baseline/A8-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "9de585ee4dbfc3b88c09a8b85c64d13d0c2caea2229066e8f44bc328b3981817",
+      "normalized_bytes": 663
+    },
+    "docs/development/settlement-v2/baseline/A8-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "0ea01cca811ea7a5df1915f8f85efd305cdd90cf5aa04c5d5727884d6ab33e5b",
+      "normalized_bytes": 21125
+    },
+    "docs/development/settlement-v2/baseline/A8-receipt.json": {
+      "mode": "raw",
+      "sha256": "6a2657119fe35efe7fe52e4cbab8a60684f08b5533e0d3ba1a4dfa7bc9e31b4b",
+      "normalized_bytes": 34075
+    },
+    "docs/development/settlement-v2/baseline/manifest.json": {
+      "mode": "raw",
+      "sha256": "a8679011ad51b66596595441bf012abc933d39e9cc3fed34efb28a3089e1200a",
+      "normalized_bytes": 446
+    },
+    "docs/development/settlement-v2/baseline/receipt.json": {
+      "mode": "raw",
+      "sha256": "081355bfca40b10c119f22ade71b57c8cc131d1fab1669b5c2ccd7b8ab9c954e",
+      "normalized_bytes": 103027
+    },
+    "docs/development/settlement-v2/baseline/source.json": {
+      "mode": "raw",
+      "sha256": "a542b7bfb3f9f9d6d89d36846f490a92739f055f7657d89cad8e37f6325d1dbd",
+      "normalized_bytes": 984
+    },
+    "docs/development/settlement-v2/baseline-manifest.json": {
+      "mode": "raw",
+      "sha256": "a8679011ad51b66596595441bf012abc933d39e9cc3fed34efb28a3089e1200a",
+      "normalized_bytes": 446
+    },
+    "docs/development/settlement-v2/campaign/manifest.json": {
+      "mode": "raw",
+      "sha256": "803854eca178c44791a68a0314bd5db1aef076c8a99aa7df57d0d3a3546f64e9",
+      "normalized_bytes": 2105
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H2048-final.json.gz": {
+      "mode": "raw",
+      "sha256": "0e1303cabc43c19012c1df67a02f916529522cb5376f8c238b21e1fade429a8f",
+      "normalized_bytes": 3706935
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H2048-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "2759563c3dc26ad5bd3e89a5229bd6181f300806be12767da3412e53d02caa18",
+      "normalized_bytes": 750
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H2048-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "d3fd80d4ea71d2cab542a178987bfac8475270625c80a8b55c502c269787dd0c",
+      "normalized_bytes": 1596711
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H2048-receipt.json": {
+      "mode": "raw",
+      "sha256": "b25aef1327b5dab1ad152c961acb5f8ad529b9f62ca04737f46aa9b1c4b52d05",
+      "normalized_bytes": 52505
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H512-final.json.gz": {
+      "mode": "raw",
+      "sha256": "0048bb0e30b494c50b020231f2a234ad3e002ccac3cd23deb9ee8e86a4bdc650",
+      "normalized_bytes": 520895
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H512-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "e89ce36e64ca204087704759206f388b323ad5402b24f8dbe2666efdbee24434",
+      "normalized_bytes": 748
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H512-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "0d96a8f25f6f8c4a721131a324d15dcfd83bc012657a7230f185f951c232698b",
+      "normalized_bytes": 164545
+    },
+    "docs/development/settlement-v2/campaign/P12-S1-H512-receipt.json": {
+      "mode": "raw",
+      "sha256": "e4d6bdaeb5ed5efd84ad63fdca892a6956de138761fbb57c363cb0377421544a",
+      "normalized_bytes": 52073
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H2048-final.json.gz": {
+      "mode": "raw",
+      "sha256": "94e22c00c1d8aaef9f7ef47edf6d81e3ccd87a5dd056ebda4452fa476842288a",
+      "normalized_bytes": 3609725
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H2048-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "181656189a848853e472c51691e1118809a1ee86cf19734866d86a21a5d09926",
+      "normalized_bytes": 734
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H2048-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "133c5da67e7d2f3fb8528b5af37bee86d156506aa7863001412dde1cbe09fccd",
+      "normalized_bytes": 1526676
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H2048-receipt.json": {
+      "mode": "raw",
+      "sha256": "c2b2bf76e7125c532b04e47a7a85fb76183074aacb63871a4b59a32016663aac",
+      "normalized_bytes": 52785
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H512-final.json.gz": {
+      "mode": "raw",
+      "sha256": "c8d04e3bde0ad44bbee18e125298aba7fbbd8087cea855527931aec6cbbfb7a4",
+      "normalized_bytes": 453326
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H512-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "a7373129199b4a69e985ea2c669c0230ec6e87673533183ef31d2faadc24ac03",
+      "normalized_bytes": 733
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H512-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "cd2e3cf4bb7fbbf84bae56669e10055dea9ed3ff343487ea19be0b6a00cb8eea",
+      "normalized_bytes": 146370
+    },
+    "docs/development/settlement-v2/campaign/P12-S42-H512-receipt.json": {
+      "mode": "raw",
+      "sha256": "3b348623a2ef79e0289ae7a811e46bbf5972065087e094e063d5b90d55d35558",
+      "normalized_bytes": 52431
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H2048-final.json.gz": {
+      "mode": "raw",
+      "sha256": "3b63681cf947d59e5f2ff41c00323ae46b297df1bc22fcae89dbbd56a322f068",
+      "normalized_bytes": 3765488
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H2048-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "8156fa9e8a35e29430fc624017290d8b2f2a4e4d0713998ec3b068e41082d913",
+      "normalized_bytes": 739
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H2048-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "ab14d805720e2e90165dc95f74d08a04f334b57c3b9302796cf9d3fdbd593af6",
+      "normalized_bytes": 1615199
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H2048-receipt.json": {
+      "mode": "raw",
+      "sha256": "a191a458f0eb69d3fc04abb3675603eb2ff2e313f4befd8e8816a355ea00b5de",
+      "normalized_bytes": 52841
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H512-final.json.gz": {
+      "mode": "raw",
+      "sha256": "577953252d9ad70feb6aeb3bf121690a95d8b6ba736a3a0995824e1920cfc2b3",
+      "normalized_bytes": 519622
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H512-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "dc6dc3d6c1b261cdeff1796a199813aa2aff7c2fe37756753caf977e2caa9d0c",
+      "normalized_bytes": 738
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H512-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "58891d2572a14786021ec7d567a79b1f18fe4a2a1fdb92a979182cc7a083434c",
+      "normalized_bytes": 165306
+    },
+    "docs/development/settlement-v2/campaign/P12-S7-H512-receipt.json": {
+      "mode": "raw",
+      "sha256": "c1b5e3add31877982c6294ccd26c77adca7655c4067f88eccf8eebd6cc0f7e34",
+      "normalized_bytes": 52436
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H2048-final.json.gz": {
+      "mode": "raw",
+      "sha256": "acf619aa6fb9851409ce2230973925f6f8d626d579dcbdc3baea2514285af35d",
+      "normalized_bytes": 1217407
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H2048-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "e61f15a80c6d70bf2954344652e4d9441986a4f922b3532e6568b14c7e3dc57c",
+      "normalized_bytes": 676
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H2048-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "4a878f0bcf609dc0721cb418b422f7669a2151092d0e1c63e099d07849e74905",
+      "normalized_bytes": 551767
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H2048-receipt.json": {
+      "mode": "raw",
+      "sha256": "829c41f7a243fa7b140e9b3ec84045ab816349828640ef182b87dd32500fb3f0",
+      "normalized_bytes": 34808
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H512-final.json.gz": {
+      "mode": "raw",
+      "sha256": "b2a34fb209abc5ba73b3139bd787df2a9f423776a9e790dbb4acf715f4465857",
+      "normalized_bytes": 214425
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H512-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "c1144a147c417b6c246c1a88c7e0519c1e02653bed1307b3e391a8e8f80b5008",
+      "normalized_bytes": 675
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H512-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "c56a253be4b08e89ddb45d7b8c316294873b974796196d3f7033bb2fd1456ecc",
+      "normalized_bytes": 86732
+    },
+    "docs/development/settlement-v2/campaign/P8-S1-H512-receipt.json": {
+      "mode": "raw",
+      "sha256": "b76a81b1225767426b87f2a3fd840be22abbb379c96138b0c42ec7144db58023",
+      "normalized_bytes": 34426
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H2048-final.json.gz": {
+      "mode": "raw",
+      "sha256": "5fa15dce209d0822d0de3775f98a257c94ef90ded99d59b10e58be2acb0a61ce",
+      "normalized_bytes": 1172644
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H2048-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "cd6f723448e3803aacfc30ca6eff5628a20c66292cabbbed4080a0601c51e359",
+      "normalized_bytes": 663
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H2048-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "6dec7f1c242956d8324da73f6d54f8b15eee66c6f776af0085b85ce9a4c2cd27",
+      "normalized_bytes": 524248
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H2048-receipt.json": {
+      "mode": "raw",
+      "sha256": "8e84a9ffd6087354562ee3d4db28bfaaa7ec764c110e3a0da608dadbb2e289f8",
+      "normalized_bytes": 34540
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H512-final.json.gz": {
+      "mode": "raw",
+      "sha256": "6dad6894661ced282862f0143729c930fb1f0142bd55be6ac1aa5ad3a8662800",
+      "normalized_bytes": 198868
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H512-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "9de585ee4dbfc3b88c09a8b85c64d13d0c2caea2229066e8f44bc328b3981817",
+      "normalized_bytes": 663
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H512-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "a86466ca755d4da574e7ebee72db107df7b730013cc55da6b2f45c5f8776b9f5",
+      "normalized_bytes": 79311
+    },
+    "docs/development/settlement-v2/campaign/P8-S42-H512-receipt.json": {
+      "mode": "raw",
+      "sha256": "f11044eedc169904126615b5db396361f8e4a9cbb639bec5fbe8eeb890ce44b4",
+      "normalized_bytes": 34195
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H2048-final.json.gz": {
+      "mode": "raw",
+      "sha256": "b109266c085c546581116a54cc26008b390203829c5c748f95b23c4d526aaad5",
+      "normalized_bytes": 1143340
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H2048-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "54174f3a2e1df71aad19f397cd018fc4526876911e0b87a93c3303987b2fba6c",
+      "normalized_bytes": 672
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H2048-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "81f9f0c1faf633c8b0cb743b00add8b5a479fcbf28b11e0f2f6760d3c81080ba",
+      "normalized_bytes": 512289
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H2048-receipt.json": {
+      "mode": "raw",
+      "sha256": "59bb567dcfd3508a0f8846828b04243d86a8651aa37148457abe991a0c452a55",
+      "normalized_bytes": 34248
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H512-final.json.gz": {
+      "mode": "raw",
+      "sha256": "1fbc461f6fd90301543650398c78bc6de62d5688821022007db107c3226feb04",
+      "normalized_bytes": 192830
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H512-initial.json.gz": {
+      "mode": "raw",
+      "sha256": "cc1d9b7fb90fa91ab9d40c34b6141a35261363333159044eded1c79d42955738",
+      "normalized_bytes": 672
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H512-middle.json.gz": {
+      "mode": "raw",
+      "sha256": "85bd8bcb5522e87f0d8580d023a07532f23b727690349cdcc10862e6a911e34b",
+      "normalized_bytes": 75710
+    },
+    "docs/development/settlement-v2/campaign/P8-S7-H512-receipt.json": {
+      "mode": "raw",
+      "sha256": "3bd77f3b3a1fdc37cbb4b3084c056ea05a0608c3bd3194037a2133fd64c39a58",
+      "normalized_bytes": 33877
+    },
+    "docs/development/settlement-v2/campaign/receipt.json": {
+      "mode": "raw",
+      "sha256": "dfae68358e8c78159cec7b86bd0ed7ed94fb9d83e80c57be63292dcec8a06c2f",
+      "normalized_bytes": 619020
+    },
+    "docs/development/settlement-v2/campaign/source.json": {
+      "mode": "raw",
+      "sha256": "a542b7bfb3f9f9d6d89d36846f490a92739f055f7657d89cad8e37f6325d1dbd",
+      "normalized_bytes": 984
+    },
+    "docs/development/settlement-v2/campaign-manifest.json": {
+      "mode": "raw",
+      "sha256": "803854eca178c44791a68a0314bd5db1aef076c8a99aa7df57d0d3a3546f64e9",
+      "normalized_bytes": 2105
+    },
+    "docs/development/settlement-v2/checkpoint.md": {
+      "mode": "lf",
+      "sha256": "697ac5f93a5c5454103901b33f0735812670dd1591913fd645dd324b8272ebf9",
+      "normalized_bytes": 3287
+    },
+    "docs/development/settlement-v2/custody-verification-final.json": {
+      "mode": "raw",
+      "sha256": "6b57d1aebb2982f4730270e1a579e9b07acac63b750b8cfd2e550de88884876a",
+      "normalized_bytes": 1303
+    },
+    "docs/development/settlement-v2/custody-verification.json": {
+      "mode": "raw",
+      "sha256": "b18de267cf6f3c9cd0fe3b8ecd546afb07d1ed49df25468c0c243f7c210da7fd",
+      "normalized_bytes": 1240
+    },
+    "docs/development/settlement-v2/gate-a.md": {
+      "mode": "lf",
+      "sha256": "8e843a5bdd618c5b017bf47910ace0becf8b0f2f4a0399fc72b6fd54d2cb24cd",
+      "normalized_bytes": 5407
+    },
+    "docs/development/settlement-v2/life-network-summary.json": {
+      "mode": "raw",
+      "sha256": "355f038b81fb7b91d24b8515a2ec8cf962652a8d8f50be4e8128e686faa9190b",
+      "normalized_bytes": 4534932
+    },
+    "docs/development/settlement-v2/observer-memory.json": {
+      "mode": "raw",
+      "sha256": "6eb1695a476bdb5841e2d00f3f6199933133f794f3f1ef4d30f0f8d02a5a367e",
+      "normalized_bytes": 1033
+    },
+    "docs/development/settlement-v2/opportunity-audit.json.gz": {
+      "mode": "raw",
+      "sha256": "774c97e8b4a54273ef698ab61e1f9f80a62f0486abe2c53137e48b7d68772e68",
+      "normalized_bytes": 99054
+    },
+    "docs/development/settlement-v2/query-costs.json": {
+      "mode": "raw",
+      "sha256": "f7e8010592fd88517ee2a42cac517f53db22ce2e9ed0c63af51bad5b9ade8559",
+      "normalized_bytes": 2445
+    },
+    "docs/development/settlement-v2/storage-benchmark.json": {
+      "mode": "raw",
+      "sha256": "1164f2da1ec026989d87fe51219a4bd4fef2ce7998297bb9945714ef9a06c707",
+      "normalized_bytes": 6171
+    },
+    "docs/development/settlement-v2/verification.json": {
+      "mode": "raw",
+      "sha256": "494ba8ed57215c44641bf1c378979d6dd0191630cfdd83fbf478f221c2d2a3a9",
+      "normalized_bytes": 14028
+    },
+    "docs/development/settlement-v2-acceptance.md": {
+      "mode": "lf",
+      "sha256": "3cd6327339b669fc789666491582eb2947034fc84c903665a90c9c7318f48f68",
+      "normalized_bytes": 10238
+    },
+    "docs/development/settlement-v2-bottlenecks.md": {
+      "mode": "lf",
+      "sha256": "3041dca24611c2610200b348712cd934eca50b3ea925d7c90d3215779ab19af1",
+      "normalized_bytes": 5894
+    },
+    "docs/development/settlement-v2-observation.md": {
+      "mode": "lf",
+      "sha256": "229c270b61e0031eefbbdf70ff18b512b8f6092c75997612c331714ae401c322",
+      "normalized_bytes": 5373
+    },
+    "docs/development/settlement-v2-relationships.md": {
+      "mode": "lf",
+      "sha256": "248af58948fa0fcc9abf465be628b67ffb70ab65635b7d7978156d0278eb11a8",
+      "normalized_bytes": 4139
+    },
+    "docs/development/settlement-v2-storage.md": {
+      "mode": "lf",
+      "sha256": "9b22d39ec3facdfb379e41f63266b8a02651ef8f7959b064c99c4f174115a4db",
+      "normalized_bytes": 8187
+    },
+    "docs/simulation/EXPERIMENT_HISTORY.md": {
+      "mode": "lf",
+      "sha256": "257c01aea9325249476a8a65738b003fc6b5e8933afb86c499a0a7b185aad636",
+      "normalized_bytes": 38297
+    },
+    "products/settlement/benches/settlement.rs": {
+      "mode": "lf",
+      "sha256": "f586113c689ec574d97d01254b59a41fac1521194f2d6e7937633be09a59e6ac",
+      "normalized_bytes": 2841
+    },
+    "products/settlement/tests/v2_observation.rs": {
+      "mode": "lf",
+      "sha256": "99432eb559ea3e81cf76bf8878ec7ea8fc49e7d6e6d475ec9a22ea553496c2f2",
+      "normalized_bytes": 1667
+    },
+    "tools/settlement-analysis/analysis.py": {
+      "mode": "lf",
+      "sha256": "fe19c0ad90f17b0f107fb9c037f2bd32a29bfb14d1c4144f8939ceb30dca6eda",
+      "normalized_bytes": 23637
+    },
+    "tools/settlement-analysis/campaign.py": {
+      "mode": "lf",
+      "sha256": "1414eb8f53f9e31979e9b7b78b27054204e87a35f2b5e45acf7cdd8e20e9f24b",
+      "normalized_bytes": 7827
+    },
+    "tools/settlement-analysis/history_index.py": {
+      "mode": "lf",
+      "sha256": "813a923b248d39518dd3a952dafbecbf03cc11ba3b57a975397d69094bef1028",
+      "normalized_bytes": 7122
+    },
+    "tools/settlement-analysis/observe.py": {
+      "mode": "lf",
+      "sha256": "26bf42a25e7eca299a60405462c666113dd088fb5eb6d11949197bf38e4cf697",
+      "normalized_bytes": 5700
+    },
+    "tools/settlement-analysis/opportunities.py": {
+      "mode": "lf",
+      "sha256": "e6e44ab7bdb682674742a7fda510866fe2c689c2bb6d0291545a3dd66ef03a44",
+      "normalized_bytes": 5068
+    },
+    "tools/settlement-analysis/profile_analysis.py": {
+      "mode": "lf",
+      "sha256": "e7fcfa22d71f9973c2748a2a50c03994c9c8013a896d51f8d9bd9b970c89fc8c",
+      "normalized_bytes": 2234
+    },
+    "tools/settlement-analysis/README.md": {
+      "mode": "lf",
+      "sha256": "ec69857dab5e2102a306620b4362dbaa9783292b7d080e0a89e4b4704f12171c",
+      "normalized_bytes": 6390
+    },
+    "tools/settlement-analysis/summarize.py": {
+      "mode": "lf",
+      "sha256": "dbe16f3a8f952e314a9aaaf81a8eda58db01347ac01fce0e1bc05c4a5af12ede",
+      "normalized_bytes": 4523
+    },
+    "tools/settlement-analysis/test_analysis.py": {
+      "mode": "lf",
+      "sha256": "ef8e0739f6204d901b632e9c8ac57f47a5bc0e74c1fd47160f37963f46c73872",
+      "normalized_bytes": 6860
+    },
+    "tools/settlement-analysis/verify_delivery.py": {
+      "mode": "lf",
+      "sha256": "a3ffc4f2ec90711ab2088dbb4afadc3444167f6a3b085b468d74a006277b0921",
+      "normalized_bytes": 4296
+    }
+  },
+  "note": "manifest excludes itself; raw scientific archives and JSON receipts exact, text source/report hashes LF-normalized; containing Git commit supplies publication identity"
+}

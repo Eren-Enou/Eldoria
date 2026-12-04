@@ -1,34 +1,49 @@
-# Settlement V2 continuation checkpoint
+# Completed Settlement V2 checkpoint
 
-Authorized attachment31e824cb; starting f2b591c; Gate A/matrix published e06e524.
-Runtime80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a unchanged.
-No protected science, product runtime law, old world or notebook changed.
+Authorized attachment31e824cb; starting HEAD f2b591c29c61fa6b318d53e60ed68b1ff34e88ad.
+Gate A/matrix e06e524; observation/index implementation6e552a8; admission/custody
+a7c4c64, all published. This final checkpoint is identified by its containing
+closure commit; git rev-parse HEAD is authoritative for the checkout revision.
+Native runtime80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a.
 
-Completed A-H:2 original8/12 baselines exact;12 registered512/2048 worlds, exact
-repeat and reopened continuation each; full independent ledger/local choices,
-repeat analyses, individual/network/temporal constraints; derived immutable indexed
-pages, all canonical history verified,6889 actual Rust notebook anchors exact.
-Stable target/settlement; no per-world targets. Scratch1.75GB, retained33MB,
-product cache1.05GB, within4GiB/1GiB/8GiB budgets. No cleanup.
+All gates complete:2 unchanged original8/12 baselines;12 prospectively registered
+512/2048-tick worlds with exact repeat and reopen continuation; independent final
+and middle-state reconstruction28 prefixes; complete actor-local choices, physical,
+resource, cognition, directed relationships and RNG checks. Every accepted analysis
+repeats exactly. Supplemental post hoc opportunity audit leaves those bytes exact.
+
+Derived immutable SQLite index preserves every canonical record and original
+notebook binding;6889 actual Rust anchors exact, separate-process analyses/indices
+repeat exactly. Current v1 checkpoint/old notebook formats remain unchanged.
+Measured history/save/restore/query/memory costs and limitations are documented.
 
 Product fmt/locked all-target Clippy pass;12 domain+2 CLI tests pass;9 unchanged
-observer/notebook tests plus1 new headless anchor test pass. Python6 tests with
-11 ledger/8 index faults and cross-window commitment coverage pass. All12 existing
-analyses match the corrected window definition exactly. Root fmt/Clippy/217 tests
-pass; full026 foundation (includes001-024 archive gate) is running, followed by027
-preservation from the existing task driver. Do not claim pending gates passed.
-Log driver session78712; logs target/settlement-v2/logs/research-checks.json.
-No known failing check remains after documented reader/index/test-harness corrections.
+observer/notebook contract tests plus1 new headless anchor test pass. Python7 tests
+include11 ledger/8 index faults, privacy, pagination, cross-window activity and inert
+opportunity sampling. Root fmt/locked Clippy/217 tests pass; complete026 foundation
+and027 preservation pass. Storage safety12 pass/1 Windows symlink privilege skip;
+lifecycle/reuse6 pass. No failing required check remains. See verification.json,
+artifact-manifest.json and target/settlement-v2/logs/research-checks.json.
 
-Main findings: source exhaustion336..400; all food449..500; all long terminal
-actors hunger100,food0. Late activity is requests/refusals/waiting without meals,
-transfers or travel. Actual trust-update/scoring chains preserved, no causal winner
-or welfare claim. Recommend separately gated physically accounted finite renewal,
-not implemented. Required five top-level reports and CLI guide written.
+Scientific/protected/product core/observer source diffs against f2b591c are empty.
+Metadata for13680 old saved-world/notebook files unchanged. No scientific original,
+user world or unknown directory deleted; no cleanup executed. Source locks,
+026 v1/C1/I1 distinction and unadopted027 remain exact. No028, renewal or other law.
 
-Next exact steps: await root/protected gates; record all errors if any; finalize
-source/artifact manifest, world/notebook custody and storage report; verify all
-changed files and publish coherent passing stages to origin/main, no force.
-Accepted derived attempt analysis-v2; analysis/FAILED.json preserves invalid
-fsync prefix. Do not overwrite or delete originals/failed prefixes. All output
-creation is exclusive. No new native campaign required at unchanged source.
+Changed ownership:tools/settlement-analysis; optional retained-profile benchmark
+and headless observer-contract test under products/settlement; five top-level
+settlement-v2 reports; this evidence directory; map/history pointers. Native core
+is unchanged. Accepted derived attempt analysis-v2; initial analysis/FAILED.json
+and ignored failed prefixes/logs remain preserved.
+
+Task scratch about1.80GB, product cache1.11GB, retained scientific packet about33MB,
+within4GiB/8GiB/1GiB budgets;15GiB free minimum passes. Full repository census after
+legacy validation54.54GB logical; size/unknown warnings retained, ACTIVE0. Rebuilt
+legacy validation caches are separately reported and remain in their existing roots.
+No per-world Cargo targets. All data/logs/index paths and fingerprints in receipts.
+
+No required implementation work remains. Final action: publish the closure commit
+to origin/main and verify local/remote hashes and clean status; the final task
+report records that actual hash. The next major recommendation is one separately
+registered, physically accounted finite renewal study, not authorized implementation
+or a fix inserted here. See ../settlement-v2-bottlenecks.md for evidence/gates.

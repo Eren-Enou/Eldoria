@@ -78,7 +78,7 @@ def choices(view):
     return {"candidates": result, "selected": max(result, key=lambda c: c["score"])["action"]}
 
 
-def reconstruct(initial, final, window=128):
+def reconstruct(initial, final, window=128, opportunity_samples=None):
     begin = initial["payload"]
     saved = final["payload"]
     state = saved["state"]
@@ -140,6 +140,13 @@ def reconstruct(initial, final, window=128):
         w = windows[tick // window]
         busy = {i for j in open_jobs.values() for i in j["participants"]}
         w["active"].update(busy)
+        if opportunity_samples is not None:
+            opportunity_samples.append({"tick": tick, "source_food": stocks, "owned_food": owned,
+                "source_food_by_place": {key: p["food"] for key, p in places.items()},
+                "free_actors": sorted(ids - busy),
+                "free_actors_at_positive_gather_site": sorted(i for i, a in actors.items()
+                    if i not in busy and a["place"] != 0 and a["food"] < 1000
+                    and state["config"]["horizon"] - tick >= 3 and places[str(a["place"])]["food"] > 0)})
         for i, a in actors.items():
             trajectories[i]["hunger_area"] += a["hunger"]
             trajectories[i]["busy_ticks"] += i in busy

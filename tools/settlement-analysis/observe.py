@@ -59,6 +59,8 @@ def analyze(evidence, output, indices):
         summary.append(metrics)
         print(cid, "analysis/index PASS", metrics["checkpoint_bytes"], metrics["index_bytes"], flush=True)
         budget(indices.parent, 4 * 1024**3)
+        # Release the preceding decoded world before loading the next one.
+        del first, final, result, raw, history, live, page
     write_new(output / "receipt.json", {"schema": "settlement-v2-analysis-receipt/v1", "worlds": summary, "files": files, "input_receipt_sha256": sha((evidence / "receipt.json").read_bytes()), "scope": "derived observer artifacts, not saves/cognition; timing outside deterministic analyses"})
 
 

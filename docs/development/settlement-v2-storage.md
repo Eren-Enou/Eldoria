@@ -9,6 +9,7 @@ in target/settlement-v2/profile. Their costs are in [raw benchmark receipt](sett
 These are one sample per point on Windows, not confidence intervals or a broad
 performance claim. Advancement includes scheduler setup; root validation sometimes
 ran concurrently. Timing stays outside deterministic scientific records.
+Measured toolchain: Windows x86_64, rustc1.99.0, Python3.12.6, SQLite3.45.3.
 
 | People / tick | Records | Checkpoint MB | Advance ms | Encode+validate ms | File load+restore ms |
 |---|---:|---:|---:|---:|---:|
@@ -23,6 +24,11 @@ ran concurrently. Timing stays outside deterministic scientific records.
 
 MB is decimal. Original horizon512 endpoint histories differ near the stop from
 the tick512 prefixes of horizon2048 worlds; do not mix their record counts.
+At the2048 endpoint, seed42 averages17.60/33.08 records per elapsed tick for8/12
+people, and18641/32008 canonical historical bytes per tick respectively. These
+whole-run averages are not constant-rate forecasts: activity mix and retained
+decision-input sizes change over time. Window data measures that change directly.
+
 Seed42 terminal live-payload serialized sizes excluding history are14174/22492
 bytes versus38.19/65.57MB complete saves. These serialized sizes distinguish data
 ownership, not separately instrumented heap/RSS. Windows sampled process peaks in
@@ -83,7 +89,7 @@ No old notebook, checkpoint schema or saved world was migrated or deleted.
 
 The published budgets are4GiB task scratch,1GiB retained evidence,8GiB stable product
 cache and15GiB minimum free disk. Measured pre-publication task scratch is about
-1.75GB, product build cache1.05GB and retained deliverables about33MB; final custody
+1.80GB, product build cache1.11GB and retained deliverables about33MB; final custody
 and usage receipts record exact totals after checks. Raw duplicates, profiling saves,
 failed derived prefixes and validation logs remain preserved rather than automatically
 deleted.026 v1/C1 targets stay disjoint; all new product builds reuse target/settlement.
@@ -94,6 +100,16 @@ reporting. The fresh root cargo test rebuild alone leaves about11.44GB in its
 existing target/debug root. That is a real retained validation cost, not hidden
 scientific data or a reason to clean an active cache. No new research target is
 created to evade an isolation boundary or hide this retained growth.
+
+The final read-only census measured54537901652 logical repository bytes (50.79GiB),
+with131553349632 bytes free. ACTIVE was0;14721606794 bytes were classified rebuildable,
+while unknown content remained preserved. Repository45GiB and unknown15GiB warning
+thresholds fired (unknown19.68GiB). This is a measured retained footprint after full
+legacy verification, not an enforced global cap or a promise that arbitrary future
+histories cannot grow. The new product cache and task/evidence budgets pass; final
+exact local totals are in the verification receipt. No cleanup was executed.
+The full census is target/storage-cleanup/settlement-v2-usage-final.json; it excludes
+Git internals and predates the small final closure-manifest publication.
 
 Additional real histories, full v1 save generations and objective decision snapshots
 grow without bound across repeated campaigns. Bounded actor cognition does not bound

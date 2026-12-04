@@ -31,7 +31,8 @@ completions one; transfers move existing food. Native outcomes and independent
 ledger reconstruction agree with initial/consumed/terminal resource accounting.
 No history is dropped for being repetitive or unremarkable.
 
-At2048 every actor has zero food and hunger100. In the last512 ticks, the six long
+At2048 every actor has zero food and hunger100. From tick1536 through the terminal
+boundary, the six long
 worlds contain509/509/510 and1377/1367/1397 refusal records respectively, and zero
 meals, transfers or completed travel. Continued social activity does not imply
 productive activity, improved welfare or social development. These are finite-stock
@@ -53,7 +54,9 @@ and category first/last anchors. For8/seed42/h2048,1001 ate13 meals and complete
 joint works;1052 ate12 and completed12;1120 ate11 and no joint works. Their given/
 received food counts are3/4,3/2 and3/4. These differences are actual histories,
 not success labels or claims that one initial trait independently caused them.
-All end hungry; individual hunger areas differ even though terminal hunger agrees.
+All end hungry; individual hunger sums differ even though terminal hunger agrees.
+The `hunger_area` field is explicitly the discrete sum of end-of-boundary hunger
+samples for ticks0..H inclusive, not a separately integrated continuous-time measure.
 
 [Life/network summaries](settlement-v2/life-network-summary.json) and the
 [headless workflow](../../tools/settlement-analysis/README.md) make the other
@@ -62,3 +65,16 @@ conditions and actual outcomes. No jealousy, loyalty, resentment or emotional
 character arcs are inferred from trust values. See [relationships](settlement-v2-relationships.md),
 [bottlenecks](settlement-v2-bottlenecks.md), [storage](settlement-v2-storage.md)
 and [acceptance](settlement-v2-acceptance.md).
+
+The [supplemental opportunity audit](settlement-v2/opportunity-audit.json.gz) is
+explicitly post hoc descriptive analysis of the same12 worlds. It records the
+first lack of an immediate free actor at a positive-stock gathering site, exact
+source-by-source depletion times (with initially empty sites labeled separately),
+individual64-tick meal gaps, completed trips made without a retained destination-stock belief,
+and decisions where a known Gather candidate loses. For8/seed42, the first immediate
+opportunity absence is tick4 while source exhaustion is372; committed workers are
+not the same as resource starvation. Individual first64-tick meal gaps span469..564,
+even though world-level meals continue until500. All8 actors complete at least one
+trip without prior destination-stock belief;17 recorded decisions choose something
+other than an available known Gather. Those choices include legitimate alternatives
+and are not automatically failures. Every marker has original decision/outcome IDs.

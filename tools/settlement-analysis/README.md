@@ -49,6 +49,11 @@ inputs and outcomes. The compact [life/network summary](../../docs/development/s
 adds per-person event counts and first/last category anchors, directed invitation,
 transfer and joint-work edges and early/middle/late counts. It is reproducible with
 `summarize.py EVIDENCE ANALYSIS --output NEW.json`.
+The separate `opportunities.py EVIDENCE ANALYSIS --output NEW.json.gz` supplements
+these data with post hoc per-boundary positive-source gathering opportunities,
+individual meal-gap markers and completed trips without retained destination-stock
+beliefs. It rechecks every accepted analysis unchanged; committed workers and
+resource absence remain different observations.
 
 These are explicit observer research projections. An actor-filtered page includes
 that actor's own private decision, never a foreign private decision. Involved-event

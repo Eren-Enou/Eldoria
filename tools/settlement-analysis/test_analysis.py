@@ -92,6 +92,19 @@ class AnalysisTests(unittest.TestCase):
         self.assertTrue(carried)
         self.assertTrue(carried <= set(result["windows"][2]["active"]))
 
+    def test_optional_opportunity_projection_is_inert_and_distinguishes_stock(self):
+        samples = []
+        plain = reconstruct(self.initial, self.final)
+        projected = reconstruct(self.initial, self.final, opportunity_samples=samples)
+        self.assertEqual(plain, projected)
+        self.assertEqual(len(samples), 513)
+        self.assertGreater(samples[0]["source_food"], 0)
+        self.assertEqual(samples[0]["source_food"], sum(samples[0]["source_food_by_place"].values()))
+        self.assertTrue(samples[0]["free_actors_at_positive_gather_site"])
+        self.assertEqual(samples[-1]["source_food"], 0)
+        self.assertEqual(len(samples[-1]["free_actors"]), 8)
+        self.assertFalse(samples[-1]["free_actors_at_positive_gather_site"])
+
     def test_index_pages_all_events_exactly_once_and_private_filter(self):
         ids = []
         after = -1

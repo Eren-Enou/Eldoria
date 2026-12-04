@@ -1,0 +1,358 @@
+{
+  "schema": "settlement-v2-final-acceptance/v1",
+  "scope": "unchanged-law headless product observation; no experiment028 or adoption",
+  "baseline_revision": "f2b591c29c61fa6b318d53e60ed68b1ff34e88ad",
+  "publication_stages": [
+    "e06e524",
+    "6e552a8",
+    "a7c4c64"
+  ],
+  "native_source": {
+    "runtime": "80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a",
+    "bindings_lf": {
+      "build.rs": "90791d2a925b9893b05008a63def6a83c2a87b71159ea01e4eb514ce55145e03",
+      "Cargo.toml": "0676c1182434d700f3b4a8e10f1c487957161b05a28e43973834c2758e2b7626",
+      "Cargo.lock": "5bb99225f4393adc5c7c2953e94c78639446d8b5bae569ec8613a6c21643c21f",
+      "src/lib.rs": "e6754e70004248115450643d681beb8d04f8367f0d956ac15a136a0641b198a9",
+      "src/model.rs": "85c91f0457f39b6022e9f3514b035327ffaf436d569a42e7555c29020693b688",
+      "src/policy.rs": "179614e51c11d4d54f907238b5a49e329fb617be5268b66284cb1f532ebc72cd",
+      "src/runtime.rs": "84f1b382a2079337286676ebeb638c5db2ff80215ff6d2ad3f5b471aed89b9ad",
+      "src/storage.rs": "0e0164a0ea73229ced8b09cf36e94c025d6deca1bc5b648202f1792519414079",
+      "src/observer.rs": "e8f48099bacac53fe6c5df3b8b5b7b345504814a54bae6941827d737cf854cb6",
+      "src/main.rs": "fce878340dab210f74287c067be827ac424f6071eb8e04a0ffdffb86dce5bece"
+    }
+  },
+  "native_binary_sha256": "48840899332af7cb55f86b87866c02375cad0fdd3f5bcfa0ccb272c8835708a5",
+  "analysis_source_bindings_lf": {
+    "tools/settlement-analysis/analysis.py": "fe19c0ad90f17b0f107fb9c037f2bd32a29bfb14d1c4144f8939ceb30dca6eda",
+    "tools/settlement-analysis/campaign.py": "1414eb8f53f9e31979e9b7b78b27054204e87a35f2b5e45acf7cdd8e20e9f24b",
+    "tools/settlement-analysis/history_index.py": "813a923b248d39518dd3a952dafbecbf03cc11ba3b57a975397d69094bef1028",
+    "tools/settlement-analysis/observe.py": "26bf42a25e7eca299a60405462c666113dd088fb5eb6d11949197bf38e4cf697",
+    "tools/settlement-analysis/opportunities.py": "e6e44ab7bdb682674742a7fda510866fe2c689c2bb6d0291545a3dd66ef03a44",
+    "tools/settlement-analysis/profile_analysis.py": "e7fcfa22d71f9973c2748a2a50c03994c9c8013a896d51f8d9bd9b970c89fc8c",
+    "tools/settlement-analysis/summarize.py": "dbe16f3a8f952e314a9aaaf81a8eda58db01347ac01fce0e1bc05c4a5af12ede",
+    "tools/settlement-analysis/test_analysis.py": "ef8e0739f6204d901b632e9c8ac57f47a5bc0e74c1fd47160f37963f46c73872",
+    "tools/settlement-analysis/verify_delivery.py": "a3ffc4f2ec90711ab2088dbb4afadc3444167f6a3b085b468d74a006277b0921",
+    "products/settlement/benches/settlement.rs": "f586113c689ec574d97d01254b59a41fac1521194f2d6e7937633be09a59e6ac",
+    "products/settlement/tests/v2_observation.rs": "99432eb559ea3e81cf76bf8878ec7ea8fc49e7d6e6d475ec9a22ea553496c2f2"
+  },
+  "analysis_source_lf_sha256": "24045240c32b7ad514affaeb6830d74e333709ee2bef3cba7083e8ec09564b24",
+  "toolchain": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "python": "3.12.6",
+    "sqlite": "3.45.3",
+    "platform": "Windows-11-10.0.26100-SP0"
+  },
+  "required_research_checks": [
+    {
+      "check": "root-fmt",
+      "exit": 0,
+      "seconds": 3.1489996000018436
+    },
+    {
+      "check": "root-clippy",
+      "exit": 0,
+      "seconds": 53.54915259999689
+    },
+    {
+      "check": "root-tests",
+      "exit": 0,
+      "seconds": 680.5238911999913
+    },
+    {
+      "check": "foundation026",
+      "exit": 0,
+      "seconds": 2816.2834472999966
+    },
+    {
+      "check": "preserve027",
+      "exit": 0,
+      "seconds": 827.4817380000022
+    }
+  ],
+  "product_checks": {
+    "fmt": 0,
+    "locked_clippy_all_targets_denied_warnings": 0,
+    "original_domain_tests": 12,
+    "original_CLI_tests": 2,
+    "unchanged_observer_notebook_tests": 9,
+    "new_actual_anchor_query_test": 1,
+    "python_tests": 7,
+    "ledger_faults": 11,
+    "index_binding_faults": 8,
+    "storage_safety_passed": 12,
+    "storage_safety_skipped": 1,
+    "skip_reason": "Windows symlink privilege unavailable",
+    "storage_lifecycle_reuse_tests": 6
+  },
+  "worlds": {
+    "original_baselines": 2,
+    "registered_main": 12,
+    "exact_main_terminal_executions": 36,
+    "independent_middle_and_final_prefixes": 28,
+    "repeated_analyses_exact": 12,
+    "separate_process_baseline_analyses_exact": 2,
+    "native_page_comparisons": 4,
+    "actual_Rust_notebook_anchors_exact": 6889,
+    "independently_repeated_index_byte_matches": 3
+  },
+  "preservation": {
+    "protected_research_and_product_core_diff_empty": true,
+    "native_binary_unchanged": true,
+    "old_saved_world_notebook_metadata_unchanged": 13680,
+    "cleanup_performed": false,
+    "source_lock_guarantees_unchanged": true,
+    "experiment027_unadopted": true
+  },
+  "budget_snapshot": {
+    "scratch_bytes": 1801736682,
+    "scratch_limit_bytes": 4294967296,
+    "stable_product_cache_bytes": 1107609141,
+    "stable_product_cache_limit_bytes": 8589934592,
+    "retained_before_closure_bytes": 33256905,
+    "retained_limit_bytes": 1073741824,
+    "free_minimum_bytes": 16106127360,
+    "note": "existing root/scientific validation caches separately included in whole-repository census; source manifest/closure publication follows this snapshot"
+  },
+  "read_only_disk_census": {
+    "file": "target/storage-cleanup/settlement-v2-usage-final.json",
+    "sha256": "71cde632b00e4ea54c54848f9f7f37fe83e400251567a400bae4272ac67fd68f",
+    "total_bytes": 54537901652,
+    "file_count": 71899,
+    "disk_free_bytes": 131553349632,
+    "classification_bytes": {
+      "PRESERVE": 18684187619,
+      "UNKNOWN": 21132105077,
+      "REBUILDABLE": 14721606794,
+      "DISPOSABLE TEST OUTPUT": 2162,
+      "ACTIVE": 0
+    },
+    "warnings": [
+      "repository: 50.79 GiB exceeds 45 GiB",
+      "unknown: 19.68 GiB exceeds 15 GiB"
+    ]
+  },
+  "artifact_lifecycle": "PRESERVE authoritative compressed worlds, raw world copies, receipts, test/scientific logs and failures. Indices are regenerable derived data but not automatically disposable. Optional maintenance stays limited to its existing inactive compiler/log allowlist.",
+  "scientific_limitations": [
+    "three conventional seeds,8/12 populations only",
+    "finite stock and capped hunger; no mortality or sustained economy",
+    "observed trust score contributions do not prove changed choices or welfare",
+    "whole-world ingestion remains memory-expensive; no checkpoint/journal migration",
+    "performance samples are operational and unreplicated except query repeats"
+  ],
+  "next_single_major_milestone": "separately registered finite physically accounted renewal study; no renewal implemented",
+  "operational_log_manifest": {
+    "active-window-recheck.log": {
+      "bytes": 41,
+      "sha256": "a5641e93d564d8ccb3758ea58ce3a2d8a9ad3be5131547b3b3ddc1b130fdaa71"
+    },
+    "analysis-v2.log": {
+      "bytes": 607,
+      "sha256": "ffed5518ff078130d1f232cc1afa9607f764d502038b6aff042a1d946974e823"
+    },
+    "analysis.log": {
+      "bytes": 465,
+      "sha256": "6a391fd6fbac87acd1f1eddd5de1ab5844d5c3827b55063527a343aa9f284369"
+    },
+    "baseline.log": {
+      "bytes": 30,
+      "sha256": "1f7823f8e0b05ef073d1dd329b3d7a157eaec0161eb2cca6edb52f7a6d8e006b"
+    },
+    "build.log": {
+      "bytes": 2387,
+      "sha256": "68f58cfecc20266c13dafc3126ad272f2a66a1f7d7bdc1c879c555f9ee5e41a8"
+    },
+    "campaign.log": {
+      "bytes": 289,
+      "sha256": "d0e0390d359ea07eab2c1135eab6b24df68bcfbafadce1066e7a5d2949a374a6"
+    },
+    "cli-smoke.log": {
+      "bytes": 157,
+      "sha256": "872f9f85be5e43ec8887826798e6f14e9cd80af8709cf3550c431f0dc65064eb"
+    },
+    "custody-add.log": {
+      "bytes": 536,
+      "sha256": "c435e16f1fe9b2ebea04a45782c5b2447cce25c8c0449891e4b292998c0f6b15"
+    },
+    "custody-commit.log": {
+      "bytes": 259,
+      "sha256": "6d211a3db8f2fe9bc95143d0f6dca8b6749f21b517a52dc92b65d958f1dea82b"
+    },
+    "findings-summary.log": {
+      "bytes": 6668,
+      "sha256": "23dcddf9b9c63038f5cf4b9a9019f33497e2bdcfcd249dc4913ac1552f1242b0"
+    },
+    "fmt-apply.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "foundation026.log": {
+      "bytes": 32672,
+      "sha256": "2fcbb6a38375c4c4321d43c65f48f94864719d0053941ebacc43a8d2dbf7c38f"
+    },
+    "independent-baseline-corrected.log": {
+      "bytes": 253,
+      "sha256": "cc50925968c71834ebc24b3ef0ac119c2481030e65d799f9afbe4d2a81192491"
+    },
+    "independent-baseline.log": {
+      "bytes": 548,
+      "sha256": "4b9586e00a47a6121500df18b5baa9154375cb0efc1d5407528d93a48e46bcc4"
+    },
+    "independent-campaign.log": {
+      "bytes": 2548,
+      "sha256": "9a4b34a0ccaf376eaefc9e18356709d1b92576f7a17002c1c5e87a403049c505"
+    },
+    "memory-release-workflow.log": {
+      "bytes": 82,
+      "sha256": "196331637f233f786a61ca97a3b3777436dec4d748100d9da1fbb0bc26a1beb5"
+    },
+    "observer-contract-tests.log": {
+      "bytes": 1445,
+      "sha256": "ba218f7365b243ba3ba9928ee3b70e834446102dee5dd74bac3ddd1849554bdd"
+    },
+    "observer-memory-corrected.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "observer-memory.log": {
+      "bytes": 580,
+      "sha256": "89086c11d73b35dd25028902d1688f18bdc23319d81ef8addd0f7d5f544cf205"
+    },
+    "opportunity-audit-final.log": {
+      "bytes": 544,
+      "sha256": "1bcf126abac81a13bc5c1e4825b7528c696ac25c068950c6ca52a7b28a1c3122"
+    },
+    "opportunity-audit.log": {
+      "bytes": 544,
+      "sha256": "1bcf126abac81a13bc5c1e4825b7528c696ac25c068950c6ca52a7b28a1c3122"
+    },
+    "preserve027.log": {
+      "bytes": 2645,
+      "sha256": "3fcc7ce4e952ecc5278c635de1ad9cc0252111d32074aa777e8a6b0f15479e33"
+    },
+    "product-clippy-final.log": {
+      "bytes": 158,
+      "sha256": "5126c7dcc07738e52af1c4949ca9f82b589ba28f72e7bc6f6984c170bca514ca"
+    },
+    "product-clippy.log": {
+      "bytes": 2397,
+      "sha256": "f32a83789b2c5e727a4033d6dc0e70803aa4b6d680e99ce061f73da407442ca0"
+    },
+    "product-fmt-corrected.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "product-fmt-final.log": {
+      "bytes": 660,
+      "sha256": "658c6d304b1fdcb7b5850c5cc27bb86f3fc687be4b1e0685c7d02d0f8b78b1c3"
+    },
+    "product-fmt.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "product-tests.log": {
+      "bytes": 4190,
+      "sha256": "37b20a3a05fb05fa40192219ad4676eee5b80e24c1d40305306e0f2020f3536a"
+    },
+    "python-tests-corrected.log": {
+      "bytes": 109,
+      "sha256": "ed1474f516229ebf0c0517aef647eb18b3cf0624f61831e4e96ca57614d10e05"
+    },
+    "python-tests-final-closure.log": {
+      "bytes": 111,
+      "sha256": "a6d7b004c55c64c28f5fb6328c514acbeffc5584f2df0dac3609014af9f952cf"
+    },
+    "python-tests-final.log": {
+      "bytes": 109,
+      "sha256": "b516e33110ed0f6a271681a646711905db7e7b165297e9090d27b52a1b93c133"
+    },
+    "python-tests-legality.log": {
+      "bytes": 110,
+      "sha256": "65fc55de2e0ffa6ff906dc1c73165d9d39b3634be2100afb8903a87104eddca5"
+    },
+    "python-tests-opportunity.log": {
+      "bytes": 111,
+      "sha256": "cd6d03e99b68023756ff6d16b20611dadba9639042d650b92671e5f54851ce4d"
+    },
+    "python-tests-publication.log": {
+      "bytes": 109,
+      "sha256": "dc1785be12393cb284864cf43b396fc309b3df3d79903243ffa7e9f60e6224f1"
+    },
+    "python-tests-window-final.log": {
+      "bytes": 110,
+      "sha256": "a6229b2cfd8e18ef931807aa4cc7c08806afa6a13cce5f37c64519fadcdb93d0"
+    },
+    "python-tests.log": {
+      "bytes": 17321,
+      "sha256": "5d5f731b3ecd3ac6f6554d758143afb65b3fda1c79f3456493a83369ff1e595b"
+    },
+    "research-checks.json": {
+      "bytes": 453,
+      "sha256": "9cfb97c3963298514500bce7fdfffd845ebc33f08771b04425ee930ef10bf445"
+    },
+    "root-clippy.log": {
+      "bytes": 139,
+      "sha256": "6ae03d04978ece37bf308a9b3d19bc3e920e42ce12c0058d488235b2fb22df2b"
+    },
+    "root-fmt.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "root-tests.log": {
+      "bytes": 23609,
+      "sha256": "481db07e66d2d67e616ebdd1aed597a549fd0e33200514eb089a86c9e9e80af8"
+    },
+    "stage-a-add.log": {
+      "bytes": 542,
+      "sha256": "31cf608b9a13c50bbee2adf1c6ba9051e7b6a6a50ab6466c3140cf6e155e938d"
+    },
+    "stage-a-commit.log": {
+      "bytes": 1381,
+      "sha256": "c8306f8d983f5dc537ab4abf5f088bc4973d5d7364d252ae764b55ad4d3d3b3d"
+    },
+    "stage-b-add.log": {
+      "bytes": 2166,
+      "sha256": "ecb5539235a049a7092b0698f8932a8430470bb74fc4c49e722e1cebdd2098d1"
+    },
+    "stage-b-commit.log": {
+      "bytes": 7067,
+      "sha256": "1372b26877d14cdcfebe66fdca6544cfb88846648412c5e2ab5970da37d5d7e4"
+    },
+    "storage-benchmark.log": {
+      "bytes": 4727,
+      "sha256": "c66b94af22096017393949334be4d6d6cd8b92331480a1b32d83d01336233269"
+    },
+    "storage-lifecycle-tests.log": {
+      "bytes": 109,
+      "sha256": "1fda07693426b8b8cef08f4c073c980d06c99892ae5be72370dd9760bc4e8525"
+    },
+    "storage-safety-tests.log": {
+      "bytes": 129,
+      "sha256": "4f9cb61f32d07547c9e7764cb7d16a1732f7983aa36174db2f53a4f845405e01"
+    },
+    "summarize-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "usage-active.log": {
+      "bytes": 19151,
+      "sha256": "a23df3adfbce47d5fd28fb770168f110ab75ff732aef7fe44df145e7480c2aea"
+    },
+    "usage-final.log": {
+      "bytes": 15850,
+      "sha256": "7ac6856b703a65b6496407109a5a7db7998cae3c25bc362891f6f4308abd8a83"
+    },
+    "verify-delivery-closure.log": {
+      "bytes": 631,
+      "sha256": "56895a925f00cee062e3d214191dcd98c51b471765cd900b1cae7e0428ccb5fd"
+    },
+    "verify-delivery-final.log": {
+      "bytes": 631,
+      "sha256": "56895a925f00cee062e3d214191dcd98c51b471765cd900b1cae7e0428ccb5fd"
+    },
+    "verify-delivery.log": {
+      "bytes": 631,
+      "sha256": "56895a925f00cee062e3d214191dcd98c51b471765cd900b1cae7e0428ccb5fd"
+    }
+  }
+}
