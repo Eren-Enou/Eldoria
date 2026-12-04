@@ -1,0 +1,336 @@
+{
+  "schema": "settlement-v3-final-acceptance/v1",
+  "baseline": "51401b0b457366814738f1824f6d27bc98c85dc0",
+  "publication_stages": [
+    "f6bbbf5",
+    "65e7c96",
+    "1311844"
+  ],
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "runtime_readers_source_unchanged": true,
+  "operational_r1_unchanged": true,
+  "binary_sha256": "7dc393f7f3e6e0de3093da2f4ab0b18e0407fbd4d6eeec7d74a7d5bc681e2ce2",
+  "native_checks": {
+    "fmt": 0,
+    "locked_clippy_all_targets": 0,
+    "inherited_domain_tests": 12,
+    "new_fixed_state_privacy_test": 1,
+    "new_ecology_persistence_control_tests": 5,
+    "safe_splits": 65
+  },
+  "independent_development_checks": {
+    "python_tests": 5,
+    "corruption_categories": 16,
+    "schema_control_index_binding": true,
+    "development_fixtures": 6,
+    "fixture_horizon": 64,
+    "repeat_analysis_exact": true
+  },
+  "r1_qualification_sha256": "11b4dbf4bbd399c3f142ef0a83b64715fcd83bca257789198471cbe9cfc1883f",
+  "campaign": {
+    "worlds": 36,
+    "old_references": 6,
+    "finite_first_gate": 6,
+    "nonproducing_control_projections": 24,
+    "fresh_exact_replays": 36,
+    "reopened_continuations": 36,
+    "independent_middle_final_prefixes": 72,
+    "analysis_repeats": 36,
+    "indices_fully_verified": 36,
+    "per_actor_balances": 360,
+    "receipt_sha256": "ad7d20717f7005f3c691384acf59198596d069c5fae96ed20d498ed4496a7c24"
+  },
+  "custody": {
+    "schema": "settlement-v3-delivery-custody/v1",
+    "source": {
+      "schema": "settlement-v3-runtime-readers/v1",
+      "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+      "bindings_lf": {
+        "docs/development/settlement-v3/matrix.json": "6d6d5876f84ab3db276bcf35307ac484ae8d78e17a978adc4e444d49f2e68bf6",
+        "docs/development/settlement-v3/original-source.json": "a542b7bfb3f9f9d6d89d36846f490a92739f055f7657d89cad8e37f6325d1dbd",
+        "docs/development/settlement-v3-design.md": "231012dfeec96689c54a9539fd060b95862feaac165a7b95cbe4cfdf893f680e",
+        "products/settlement-renewal/build.rs": "9c1b42aa9832525e3c3ed8be49d9d88dc266b00d0754b9f7a64dbf6b40c6f22d",
+        "products/settlement-renewal/Cargo.lock": "3b5baa87d1c2373a02c30228c39a3f7f1763b0fb6195aeb0e9fd79051cc2fd05",
+        "products/settlement-renewal/Cargo.toml": "1acce072c6ebcb78c00d6c3d30d0617bdaf4109d1b485163da83f22ff1105016",
+        "products/settlement-renewal/generate.py": "dd490b9294bebec84059fb48bc9c87eae3b54caf9a7bdf01ef71c6f1d987305f",
+        "products/settlement-renewal/src/ecology.rs": "5425201db5b9104dcd79d8014452a3ec327aaa7e2ac0eb542fa7cc5c82ae7070",
+        "products/settlement-renewal/src/lib.rs": "50fb0b2ac7edc2482f2e1cd5805f061f4ac2bd68059c090d88fa1dcdb071a149",
+        "products/settlement-renewal/src/main.rs": "3b9941e13c79f4b29baa217aa2580c5fa18e5e2cb6ae9c2bcaa56980d6f76518",
+        "products/settlement-renewal/src/privacy_tests.rs": "648cdb59785f7412f7f8c66236f7e77c1de75c3bc177ba073124d62a5c21cc45",
+        "products/settlement-renewal/tests/renewal.rs": "401422942b37fff9145c2eadf2d37b7827514536dcd15a9185ff3d6c935661d4",
+        "tools/settlement-analysis/analysis.py": "fe19c0ad90f17b0f107fb9c037f2bd32a29bfb14d1c4144f8939ceb30dca6eda",
+        "tools/settlement-analysis/campaign.py": "1414eb8f53f9e31979e9b7b78b27054204e87a35f2b5e45acf7cdd8e20e9f24b",
+        "tools/settlement-analysis/history_index.py": "813a923b248d39518dd3a952dafbecbf03cc11ba3b57a975397d69094bef1028",
+        "tools/settlement-renewal/index_adapter.py": "3bc114b9be8b673d6f6ca193a15c75b0ba9770a6d0964afc138d19c957852e0b",
+        "tools/settlement-renewal/preflight.py": "0cefa22ea64593b5491bb2c777ac8ef5715b91b59aeb6521b0f26e83cda51bd3",
+        "tools/settlement-renewal/reader.py": "387bf4b90ab5c0394a962ac1e45b56689a0789960fbb8424175fd71dbe7438a4",
+        "tools/settlement-renewal/report.py": "ed1046b5125dd9cb136f18efc5fe5f53578ad267958ffc16d124ad37bd104cb6",
+        "tools/settlement-renewal/run_campaign.py": "df910edefbe88969ff0f5a9feb41701ef8fa9066b2096c40f13292c17cadf69c",
+        "tools/settlement-renewal/support.py": "722081ce36df3ecd9323ff8e2563a3c891727e61f9b03a587aac4ad9fc640a90",
+        "tools/settlement-renewal/test_reader.py": "653f22f1dc9185a46e7cd3a0abb847bc1a1d0caae315cf393ce4cc97187e82ca"
+      }
+    },
+    "accepted_worlds": 36,
+    "raw_gzip_checkpoint_hashes": 108,
+    "analysis_hashes": 36,
+    "index_hashes": 36,
+    "original_reference_checkpoint_hashes": 18,
+    "invalid_prior_complete_worlds_exact": 30,
+    "invalid_prior_checkpoint_prefixes_exact": 92,
+    "old_world_notebook_metadata_unchanged": 13680,
+    "protected_original_git_diff_empty": true,
+    "budgets": {
+      "scratch_bytes": 6633437185,
+      "retained_bytes": 228376019,
+      "build_bytes": 1920996260
+    },
+    "no_cleanup": true
+  },
+  "legacy_full_suite_reuse": {
+    "revision": "51401b0",
+    "root_fmt_clippy_tests217": true,
+    "full001_026_foundation": true,
+    "original027_preservation": true,
+    "fresh495_512_93_custody_review027_I1": true
+  },
+  "fresh_legacy_guard_log_sha256": "2e61d2af82924834097d04a99b926e7d6a7abf99ffcad95cc219100272968a3a",
+  "lifecycle": {
+    "tests": 6,
+    "exit": 0,
+    "new_workflow": "settlement-renewal",
+    "target": "target/settlement",
+    "repeated_all_workflow_target_regression": true,
+    "026_isolation_preserved": true
+  },
+  "interpretation_checks": {
+    "rows": 36,
+    "productive_actor_histories_lower_cumulative_hunger": 120,
+    "renewable_actor_histories": 60,
+    "renewable_terminal_hunger100": 21,
+    "no_general_cooperation_or_indefinite_sustainability_claim": true
+  },
+  "preserved_failure": {
+    "failed_command_native_exit": 1,
+    "failed_stderr_bytes": 0,
+    "failed_stdout_bytes": 0,
+    "midpoint_inspection_exit": 0,
+    "midpoint_sha256": "530683cee2dc1fd5833d78655c89e63940cf05470119f588abb258ab342b9bc5",
+    "no_scientific_run_resumed": true,
+    "failure_cause": "unresolved; no native diagnostic",
+    "source_unchanged": true
+  },
+  "operational_costs": {
+    "scope": "one sample/call per world; Windows process, load, validation, serialization and save costs included; not isolated ECS benchmark",
+    "native_calls": {
+      "init": {
+        "min_seconds": 0.018894500011811033,
+        "median_seconds": 0.026906399987637997,
+        "max_seconds": 0.04583660000935197
+      },
+      "run_to_split": {
+        "min_seconds": 0.25426440002047457,
+        "median_seconds": 0.48233900002378505,
+        "max_seconds": 0.778662800003076
+      },
+      "resume_to_final": {
+        "min_seconds": 0.5193563000066206,
+        "median_seconds": 0.9477288499911083,
+        "max_seconds": 2.025324599992018
+      },
+      "exact_fresh_replay": {
+        "min_seconds": 0.9735898000071757,
+        "median_seconds": 1.6186979000194697,
+        "max_seconds": 2.590327799989609
+      }
+    }
+  },
+  "budgets": {
+    "scratch_bytes": 6633453881,
+    "retained_bytes": 247949035,
+    "build_bytes": 1920996260
+  },
+  "storage_report": {
+    "file": "target/storage-cleanup/settlement-v3-usage-final.json",
+    "sha256": "caac4ffb2a35f6d1ee641a026bffc85611d8cd4d91f50b66d3a53e330198e028",
+    "total_bytes": 62328241178,
+    "disk_free_bytes": 122864418816,
+    "classification_bytes": {
+      "PRESERVE": 19027683836,
+      "UNKNOWN": 27853383203,
+      "REBUILDABLE": 15447171977,
+      "DISPOSABLE TEST OUTPUT": 2162,
+      "ACTIVE": 0
+    },
+    "warnings": [
+      "repository: 58.05 GiB exceeds 45 GiB",
+      "unknown: 25.94 GiB exceeds 15 GiB"
+    ]
+  },
+  "no_cleanup": true,
+  "logs": {
+    "build-current.log": {
+      "bytes": 63,
+      "sha256": "7edd24ba5b0d65ca846cd9a19bf3e1819d3f5da5261ffaf6873e2b4cf585a11b"
+    },
+    "build-freeze.log": {
+      "bytes": 165,
+      "sha256": "c4ffb5a2bedb6c9c761e895f78e4fd133acf3048b625964876bcbea687cdca40"
+    },
+    "build-native-final.log": {
+      "bytes": 165,
+      "sha256": "3c23fa5708e549c91fb8c2ffdc2daf3fbd006ba80576db0df3e76ff8dce0f8b0"
+    },
+    "build-preflight.log": {
+      "bytes": 165,
+      "sha256": "96f3796fc9dccd8bbe0526daecdfde82f50dbe0ea8d54232c427a66598b1ee88"
+    },
+    "build-sealed.log": {
+      "bytes": 165,
+      "sha256": "be999a9f6b115136d8ed6e67434244c87853ac1e9db2c396a0f2b8b8aef38e45"
+    },
+    "build.log": {
+      "bytes": 250,
+      "sha256": "c0c72881836af2c3ded36662999f52cd289041c693236e357914ca0752924b80"
+    },
+    "campaign-r1.log": {
+      "bytes": 1200,
+      "sha256": "577c55ea3e6ee080c30695db8f53b789fd8e10879cf4ae68f318a14ad90a6d3b"
+    },
+    "campaign.log": {
+      "bytes": 1815,
+      "sha256": "6142d7f73f69dad7584fba5288ba051011491616604e28e8623a650a0b4e9810"
+    },
+    "clippy-final.log": {
+      "bytes": 174,
+      "sha256": "6a63d18ecd3398b81e3bcd3a829136d6cb9a832dea6f39704881e7a0b65d688b"
+    },
+    "clippy-native-final.log": {
+      "bytes": 174,
+      "sha256": "caefd3932479f485c783d28b78ad97ff234d582a44afd688f03dc27d8bdc05c7"
+    },
+    "clippy-sealed.log": {
+      "bytes": 174,
+      "sha256": "c48b27c29e192886b9b18f9ba814390b886e0c8136f94fc5210dea9360d35ce0"
+    },
+    "clippy.log": {
+      "bytes": 259,
+      "sha256": "e3ba3c969666c7e1a20a7ba9f4ea33ab4b46efacfbe6bf9235cc2da9d6fb8921"
+    },
+    "delivery-custody.log": {
+      "bytes": 552,
+      "sha256": "ab75e5ba7065b09bc92860429c812ce5cf04fc6bad5be3495c60ad7406cb4b0a"
+    },
+    "design-add.log": {
+      "bytes": 553,
+      "sha256": "223de107a949c71f2c285b9faa2dc00a0bcf5467e181ffbd8cbfcf5a5055a607"
+    },
+    "design-commit.log": {
+      "bytes": 389,
+      "sha256": "bc8f6c766069dd8f5198bb9e20017bc897e86f02ab07be09506932a2d792023c"
+    },
+    "fmt-apply.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-check.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-native-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-sealed.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "freeze-add.log": {
+      "bytes": 2662,
+      "sha256": "a5f253efc54f650491123b6614bb414db2f2dcc2a09ee95c414f610b0b03be8e"
+    },
+    "freeze-commit.log": {
+      "bytes": 1510,
+      "sha256": "21b7a78bb6416007a4c0701ba0d9f778ffe88a99fbd7014382013c859b5d3571"
+    },
+    "interpretation-checks.log": {
+      "bytes": 167,
+      "sha256": "0ef063f77c1c3b498f23289f4806995cf665e7eae2a01cae302f906e9086bf37"
+    },
+    "legacy-custody-final.log": {
+      "bytes": 676,
+      "sha256": "2e61d2af82924834097d04a99b926e7d6a7abf99ffcad95cc219100272968a3a"
+    },
+    "legacy-custody.log": {
+      "bytes": 629,
+      "sha256": "510e583e43ad53b28449d47b98f1c64d2df9e6c6cb6693d52f9345eb4a526750"
+    },
+    "legacy-qualification.log": {
+      "bytes": 203,
+      "sha256": "172596fce34ef5e8487efc90d332211802ca203217c0b6ccc14300bdedf4b43a"
+    },
+    "life-network-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lifecycle-r1.log": {
+      "bytes": 109,
+      "sha256": "c84e11f5bad4350ff91661f6e6038e36b203f61195f9ce6b12a26657e553ba07"
+    },
+    "material-summary.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "preflight-v1.log": {
+      "bytes": 160,
+      "sha256": "4d94c60caea33218d2c5b54f45b83f52fa3e4c0587f68e87de551bd4c02b8115"
+    },
+    "preflight-v2.log": {
+      "bytes": 160,
+      "sha256": "4d94c60caea33218d2c5b54f45b83f52fa3e4c0587f68e87de551bd4c02b8115"
+    },
+    "preflight-v3.log": {
+      "bytes": 160,
+      "sha256": "4d94c60caea33218d2c5b54f45b83f52fa3e4c0587f68e87de551bd4c02b8115"
+    },
+    "r1-qualification.log": {
+      "bytes": 154,
+      "sha256": "30155e99545cb1fa695e127e117b25ea5e55d748336632e77a89561314187155"
+    },
+    "reader-tests-freeze.log": {
+      "bytes": 108,
+      "sha256": "3e8c25793fc698e140aae098d26c9b2191472819fbdbcb14f86d52fcc2319726"
+    },
+    "reader-tests-sealed.log": {
+      "bytes": 107,
+      "sha256": "40b3757d784b5835a193ddc60efbf1c7b7ba22eda8fdd3573299c65bda552b53"
+    },
+    "reader-tests.log": {
+      "bytes": 107,
+      "sha256": "7212e7f6da2f2928745312708746054b7972de4623663c75f4235918a0acee63"
+    },
+    "report-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests-corrected.log": {
+      "bytes": 2535,
+      "sha256": "298f34553f8c7287ebb8a3374b459c0055e97cd9617d8bb68380d4cbeb34814f"
+    },
+    "tests-native-final.log": {
+      "bytes": 2535,
+      "sha256": "8f79b1de5e05fdb4b40c6cb3f61ba8c03ecae504e2be7b0f6dba5dfac0107178"
+    },
+    "tests-sealed.log": {
+      "bytes": 2535,
+      "sha256": "e8d01f2e3d5e23f00d887c113005ebd9d86228722cb69cb52870bbf38b82bfbf"
+    },
+    "tests.log": {
+      "bytes": 5385,
+      "sha256": "0075cab6747d5a7f23634c19b1ee57e83d7f857da3a8cd2dfe4226871201789c"
+    },
+    "usage-final.log": {
+      "bytes": 15977,
+      "sha256": "aca2863d2d31f9ce25fc6b5306b4f04dfebddd8b8a145b881e22e8eb3ef3ae45"
+    }
+  }
+}

@@ -4,6 +4,23 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Settlement V3 finite renewal product
+
+[Physical design](development/settlement-v3-design.md),
+[results](development/settlement-v3-results.md),
+[validation](development/settlement-v3-acceptance.md) and
+[checkpoint](development/settlement-v3/checkpoint.md): separate
+`products/settlement-renewal/` owns finite biomass/water/energy conversion, explicit
+rules/runtime/checkpoint identity and selectable Finite control. Original policy
+and product remain unchanged. `tools/settlement-renewal/` owns the sealed independent
+reader/index adapter; `tools/settlement-renewal-r1/` owns the prospectively amended
+process-isolated campaign and post-run presentation/custody checks. Uses stable
+`target/settlement`, never per-world compilation roots. No001–027 change or028.
+All36 worlds pass exact replay/reopen and independent reconstruction. Renewable
+production313..340 sustains late harvesting; Limited eventually exhausts. All
+productive actor histories reduce cumulative hunger, yet21/60 Renewable actors
+end at hunger100. No indefinite cycle, equal benefit or general cooperation claim.
+
 ## Settlement V2 headless observation engineering
 
 [Observation](development/settlement-v2-observation.md),

@@ -1,0 +1,100 @@
+{
+  "config": {
+    "id": "P12-S42-Limited",
+    "population": 12,
+    "seed": 42,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Limited"
+  },
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "archives": {
+    "initial": {
+      "file": "P12-S42-Limited-initial.json.gz",
+      "raw_sha256": "6e9c58ff6708e58ce907b7908402c12d801e9b4846aefef36e16fce68e0d5540",
+      "gzip_sha256": "81b3889c383694004eebf853d1ebbb9e2e3fb16141330589f3a1fd29bd2403fc",
+      "raw_bytes": 2900,
+      "gzip_bytes": 810
+    },
+    "middle": {
+      "file": "P12-S42-Limited-middle.json.gz",
+      "raw_sha256": "89281ad4bf3f74cf4d7c1f342f6881cd8bcc7937ad744275c9e01e7ed70adbc4",
+      "gzip_sha256": "170b4755f21932b5826ced7d41edb059bf19c289736f7be98b459589e6be17fd",
+      "raw_bytes": 28245160,
+      "gzip_bytes": 1337537
+    },
+    "final": {
+      "file": "P12-S42-Limited-final.json.gz",
+      "raw_sha256": "f45abe9af9e8f277bf95b54f452e3f6426bbddad3a643689b70fbde119365c46",
+      "gzip_sha256": "68081f68ef2a43f6922f1aa0838ba14fa2c9ff1b2808c220c1233d94bd280a57",
+      "raw_bytes": 63887943,
+      "gzip_bytes": 3458161
+    }
+  },
+  "analysis_raw_sha256": "20a85293070ccd7a6ed12e9a20403691e31c968ad801cecfe0fd6669d828b714",
+  "analysis_gzip_sha256": "842212ab74dec78e2a490b5593a3ec47af2a38a8d0b6fd35f7a249efdc871238",
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 64979,
+    "terminal_prefix": "56882585ede402e926d4cebfb112bb54c594b048e792c73832da32e203d9fbfc",
+    "world": "879620db2f203428acd02950a89f2e87c891ae00a987aff4f7db25ddd993924e",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 38211584,
+  "index_sha256": "3e0417df763579823911b3d5799eb05aa953b61c946f6223be99e9d5a5003028",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S42-Limited\\initial.json",
+        "--environment",
+        "Limited",
+        "--population",
+        "12",
+        "--seed",
+        "42",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.04061389999696985
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S42-Limited\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S42-Limited\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.7048149000038393
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S42-Limited\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S42-Limited\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.5516359999892302
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S42-Limited\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.2935078000009526
+    }
+  ],
+  "process_isolated": true
+}

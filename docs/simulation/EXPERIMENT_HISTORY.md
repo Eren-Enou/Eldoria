@@ -1,5 +1,16 @@
 # World of Individuals experiment index
 
+Separate product engineering: [Settlement V3 design](../development/settlement-v3-design.md)
+and [validation](../development/settlement-v3-acceptance.md) add finite, explicitly
+costed environmental conversion in a new opt-in product host. Its preregistered
+36-world matrix retains original finite controls, unchanged decision algorithms
+and independent material/locality/persistence checks. The initial incomplete
+campaign is preserved; operational R1 repeats the full matrix in isolated workers.
+The [completed results](../development/settlement-v3-results.md) pass all36 worlds:
+313..340 Renewable output with late harvest, eventual Limited exhaustion, unequal
+individual outcomes and mixed transfers. Finite/negative histories remain exact.
+This changes no001–027 result, adoption status, protection or next-experiment gate.
+
 Separate product engineering: [Settlement V2](../development/settlement-v2-observation.md)
 observes12 registered8/12-person worlds through512/2048 ticks with unchanged laws,
 exact repeats/continuation, individual/direct relationship traces and derived

@@ -26,6 +26,7 @@ PACKAGES = {
     "workbench": ("tools/workbench/Cargo.toml", "tools/workbench/target"),
     "portable": ("tools/portable-runner/Cargo.toml", "tools/portable-runner/target"),
     "settlement": ("products/settlement/Cargo.toml", "target/settlement"),
+    "settlement-renewal": ("products/settlement-renewal/Cargo.toml", "target/settlement"),
     "observer": ("products/settlement-observer/Cargo.toml", "target/settlement-observer"),
 }
 VALIDATIONS = {

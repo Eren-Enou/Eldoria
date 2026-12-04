@@ -9,18 +9,25 @@ V2 implementation/evidence remains untouched. Old notes are not moved to new wor
 From repository root, after building the host and publishing the freeze:
 
 ```powershell
-python -B tools/settlement-renewal/run_campaign.py --output docs/development/settlement-v3/campaign --scratch target/settlement-v3/campaign
-python -B tools/settlement-renewal/report.py docs/development/settlement-v3/campaign --output NEW-FINDINGS.json
+python -B tools/settlement-renewal-r1/run.py campaign --output docs/development/settlement-v3/NEW-CAMPAIGN --scratch target/settlement-v3/NEW-SCRATCH
+python -B tools/settlement-renewal/report.py docs/development/settlement-v3/NEW-CAMPAIGN --output docs/development/settlement-v3/NEW-FINDINGS.json
 ```
 
-Output and scratch directories must be new. Reproductions use fresh paths but the
-same stable target/settlement build cache; no per-world Cargo target. The driver
+Output and scratch directories must be new, under docs/development/settlement-v3
+and target/settlement-v3 respectively. R1's aggregate budget monitor counts those
+supported trees; arbitrary output paths elsewhere are not covered. Reproductions
+reuse the same stable target/settlement cache; no per-world Cargo target. The driver
 checks published source,36 exact configurations, six archived original references,
 budget limits, all six finite control projections before other profiles, fresh-
 process native replay, reopened continuation, independent middle/final ledgers,
 repeated analysis, full canonical index verification and actor-page filtering.
 Raw original initial/middle/final worlds are retained compressed. Fresh replay
 does not create duplicate checkpoint exports. No cleanup is performed.
+
+The original runner and incomplete campaign remain frozen historical evidence.
+Use the prospectively published process-isolated R1 runner for a complete matrix;
+see docs/development/settlement-v3/operational-r1.md. Aggregate budgets include
+failed prefixes. A completed subset never substitutes for the full36-world gate.
 
 Every analysis has initial/terminal individuals, event/decision IDs, memory eviction,
 directed encounters/trust changes and actual later score terms from V2. `ecology`

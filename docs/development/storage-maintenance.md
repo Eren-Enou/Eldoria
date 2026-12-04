@@ -113,6 +113,7 @@ inspect them if the command fails. A failed or interrupted run remains preserved
 | persistent / persistent-material | Their existing nested prototype `target` |
 | workbench / portable | Their existing nested tool `target` |
 | settlement / observer | `target/settlement`, `target/settlement-observer` |
+| settlement-renewal | `target/settlement` (distinct package/binary, no per-world target) |
 
 The complete executable map is `lifecycle.py::PACKAGES` / `VALIDATIONS`. Build,
 check and test use `--locked -j 1`, explicit manifests and targets. Debug and release

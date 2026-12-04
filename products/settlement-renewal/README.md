@@ -13,6 +13,11 @@ target/settlement/release/eldoria-settlement-renewal.exe resume MIDDLE.json --ti
 target/settlement/release/eldoria-settlement-renewal.exe replay FINAL.json
 ```
 
+The storage front door also provides the identical stable build recipe:
+`python -B tools/storage-maintenance/lifecycle.py plan --workflow settlement-renewal --action build`.
+Use `run` instead of `plan` to execute with retained wrapper logs. It never cleans
+worlds or evidence. Identical development workflows reuse target/settlement.
+
 All parent directories must exist and filenames must be fresh. `Finite`, `Renewable`,
 `Limited`, `Exhausted`, `NoEnergy`, `NoWater` are explicit init-only profiles. Full
 physical design and input budgets: docs/development/settlement-v3-design.md.
@@ -34,6 +39,11 @@ the actual controller also ignores receipt numbers. Do not normalize scientific
 history IDs or claim full views across different histories are byte-identical.
 
 The source freeze/registered matrix govern scientific runs through
-tools/settlement-renewal/run_campaign.py. Use that workflow after publication,
+tools/settlement-renewal-r1/run.py campaign. Use that workflow after publication,
 not ad hoc seed searches or outcome-driven changes. Validation fixtures are labeled
 separately. Failed fixtures and prefixes remain under target/settlement-v3.
+
+The initial campaign is invalid as a complete matrix and retained. Operational R1
+repeats all36 worlds with identical native laws/readers and a fresh Python worker
+per world. See docs/development/settlement-v3/operational-r1.md. Worker exit releases
+analysis memory before the next world; it never resumes a failed prefix.

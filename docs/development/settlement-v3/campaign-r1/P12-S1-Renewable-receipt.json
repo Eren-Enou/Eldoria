@@ -1,0 +1,100 @@
+{
+  "config": {
+    "id": "P12-S1-Renewable",
+    "population": 12,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable"
+  },
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "archives": {
+    "initial": {
+      "file": "P12-S1-Renewable-initial.json.gz",
+      "raw_sha256": "8dda48e6af3c405b599f0aa60e8d07c65b1e17a1e1c87b720e7130f76b3d533f",
+      "gzip_sha256": "b9f327a5d7534687f93b417ee4a8e887fc6b8c058e539cc82592f4a042146eba",
+      "raw_bytes": 2907,
+      "gzip_bytes": 820
+    },
+    "middle": {
+      "file": "P12-S1-Renewable-middle.json.gz",
+      "raw_sha256": "01a90e51205565f5f53eae48a529dda8f8b85e1acc27a16913e8176533e55166",
+      "gzip_sha256": "ee06d3b07e319c4841d67f1c75b2dc4c749b031444d2870355df466af8b9c191",
+      "raw_bytes": 23891343,
+      "gzip_bytes": 821815
+    },
+    "final": {
+      "file": "P12-S1-Renewable-final.json.gz",
+      "raw_sha256": "135130ffe847e4780cc115e0dc8a84875788f197c2584b1243454f1216f9cc76",
+      "gzip_sha256": "69b2e6013b1443671054cb3c3dc21c41711f4b6744877129d1d99f8fbbec6bb2",
+      "raw_bytes": 52331543,
+      "gzip_bytes": 2192312
+    }
+  },
+  "analysis_raw_sha256": "3b00c37dd62b1486d4dca2a2a69b347c4d348e78d46f8da591fc80566ea3ff0b",
+  "analysis_gzip_sha256": "6262997208754c18af0f9367db4879dae5b4da19954625f1fc318f98c9eaa135",
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 46762,
+    "terminal_prefix": "f5193775ebaf5434cfb6911535df3f9865e82facb45035e93f1f6312897cd5eb",
+    "world": "e76439bb48105ba24e85b83cbb034d2b9fbdb4810086bb46bb982f0811686f9a",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 28344320,
+  "index_sha256": "6ae65807e08842888721b5ab4c903e1758d2e19400b32e987e7fa1559d5cae64",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S1-Renewable\\initial.json",
+        "--environment",
+        "Renewable",
+        "--population",
+        "12",
+        "--seed",
+        "1",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.028984300006413832
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S1-Renewable\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S1-Renewable\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.590680399996927
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S1-Renewable\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S1-Renewable\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.1245225000020582
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v3\\campaign-r1\\P12-S1-Renewable\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.1200666000077035
+    }
+  ],
+  "process_isolated": true
+}

@@ -1,0 +1,5515 @@
+{
+  "schema": "settlement-v3-material-summary/v1",
+  "scope": "post-run descriptive presentation; no new treatment or inferential threshold",
+  "definitions": "End-boundary stock omits instantaneous within-boundary production/harvest. Permanent exhaustion means the observed suffix through this finite horizon only. Free boundary samples are not willingness, discovery or guaranteed admissions. Food remains fungible; bounds do not identify particular consumed units.",
+  "worlds": [
+    {
+      "id": "P8-S1-Finite",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 339,
+      "permanent_source_exhaustion_boundary": 340,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 340,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 306,
+          "free_boundary_samples": 1743,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5151,
+            "tick": 409
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 539,
+          "last_meal": {
+            "record": 4432,
+            "tick": 359
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 546,
+          "free_boundary_samples": 1503,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5246,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5248,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 4,
+          "committed_boundary_samples": 570,
+          "free_boundary_samples": 1479,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5147,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 568,
+          "free_boundary_samples": 1481,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 5372,
+            "tick": 420
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 2,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 6034,
+            "tick": 454
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 564,
+          "free_boundary_samples": 1485,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 4881,
+            "tick": 390
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S7-Finite",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 399,
+      "permanent_source_exhaustion_boundary": 400,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 400,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6400,
+            "tick": 489
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 5652,
+            "tick": 449
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 5369,
+            "tick": 433
+          }
+        },
+        "1052": {
+          "meals": 14,
+          "gathered_units": 14,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 307,
+          "free_boundary_samples": 1742,
+          "first_64_high_hunger_boundary": 659,
+          "last_meal": {
+            "record": 6168,
+            "tick": 477
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 556,
+          "free_boundary_samples": 1493,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5527,
+            "tick": 441
+          }
+        },
+        "1086": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 548,
+          "free_boundary_samples": 1501,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4950,
+            "tick": 405
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 296,
+          "free_boundary_samples": 1753,
+          "first_64_high_hunger_boundary": 667,
+          "last_meal": {
+            "record": 6333,
+            "tick": 485
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 6,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5062,
+            "tick": 412
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S42-Finite",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 371,
+      "permanent_source_exhaustion_boundary": 372,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 372,
+        "all_food_exhaustion": 500,
+        "no_meals64": 564,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 663,
+          "last_meal": {
+            "record": 6316,
+            "tick": 481
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 5654,
+            "tick": 445
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 566,
+          "free_boundary_samples": 1483,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 5254,
+            "tick": 422
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 305,
+          "free_boundary_samples": 1744,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 5733,
+            "tick": 449
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 552,
+          "free_boundary_samples": 1497,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4971,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 14,
+          "food_given": 4,
+          "food_received": 2,
+          "committed_boundary_samples": 561,
+          "free_boundary_samples": 1488,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5033,
+            "tick": 409
+          }
+        },
+        "1103": {
+          "meals": 14,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 302,
+          "free_boundary_samples": 1747,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6671,
+            "tick": 500
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4969,
+            "tick": 405
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S1-Finite",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 335,
+      "permanent_source_exhaustion_boundary": 336,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 336,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 80
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 433,
+          "free_boundary_samples": 1616,
+          "first_64_high_hunger_boundary": 551,
+          "last_meal": {
+            "record": 6732,
+            "tick": 369
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 8,
+          "food_received": 6,
+          "committed_boundary_samples": 924,
+          "free_boundary_samples": 1125,
+          "first_64_high_hunger_boundary": 579,
+          "last_meal": {
+            "record": 7454,
+            "tick": 397
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 6,
+          "committed_boundary_samples": 914,
+          "free_boundary_samples": 1135,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7889,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 441,
+          "free_boundary_samples": 1608,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7891,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 926,
+          "free_boundary_samples": 1123,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7763,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8234,
+            "tick": 423
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7897,
+            "tick": 413
+          }
+        },
+        "1120": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 930,
+          "free_boundary_samples": 1119,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 8121,
+            "tick": 420
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 917,
+          "free_boundary_samples": 1132,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7767,
+            "tick": 409
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 435,
+          "free_boundary_samples": 1614,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8604,
+            "tick": 433
+          }
+        },
+        "1171": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7636,
+            "tick": 405
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 9356,
+            "tick": 454
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S7-Finite",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 355,
+      "permanent_source_exhaustion_boundary": 356,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 356,
+        "all_food_exhaustion": 449,
+        "no_meals64": 513,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 418,
+          "free_boundary_samples": 1631,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 9029,
+            "tick": 449
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 932,
+          "free_boundary_samples": 1117,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8039,
+            "tick": 421
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 8,
+          "food_received": 8,
+          "committed_boundary_samples": 943,
+          "free_boundary_samples": 1106,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8490,
+            "tick": 434
+          }
+        },
+        "1052": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 434,
+          "free_boundary_samples": 1615,
+          "first_64_high_hunger_boundary": 619,
+          "last_meal": {
+            "record": 8645,
+            "tick": 439
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 922,
+          "free_boundary_samples": 1127,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7562,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 6,
+          "food_received": 7,
+          "committed_boundary_samples": 898,
+          "free_boundary_samples": 1151,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8913,
+            "tick": 446
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8883,
+            "tick": 445
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7590,
+            "tick": 406
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 575,
+          "last_meal": {
+            "record": 7246,
+            "tick": 393
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 7979,
+            "tick": 419
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 910,
+          "free_boundary_samples": 1139,
+          "first_64_high_hunger_boundary": 611,
+          "last_meal": {
+            "record": 8314,
+            "tick": 429
+          }
+        },
+        "1188": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8062,
+            "tick": 422
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S42-Finite",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 365,
+      "permanent_source_exhaustion_boundary": 366,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 366,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 419,
+          "free_boundary_samples": 1630,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8280,
+            "tick": 441
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8282,
+            "tick": 441
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 7748,
+            "tick": 421
+          }
+        },
+        "1052": {
+          "meals": 11,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 428,
+          "free_boundary_samples": 1621,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7486,
+            "tick": 409
+          }
+        },
+        "1069": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 899,
+          "free_boundary_samples": 1150,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8419,
+            "tick": 445
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7504,
+            "tick": 410
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 425,
+          "free_boundary_samples": 1624,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8276,
+            "tick": 441
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 905,
+          "free_boundary_samples": 1144,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7358,
+            "tick": 405
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 909,
+          "free_boundary_samples": 1140,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8423,
+            "tick": 445
+          }
+        },
+        "1154": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 0,
+          "food_received": 1,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 10047,
+            "tick": 489
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 907,
+          "free_boundary_samples": 1142,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8413,
+            "tick": 445
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 904,
+          "free_boundary_samples": 1145,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8454,
+            "tick": 446
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S1-Renewable",
+      "extracted_units": 394,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        21
+      ],
+      "first_production": 17,
+      "last_production": 2045,
+      "last_positive_source_end_boundary": 2048,
+      "permanent_source_exhaustion_boundary": null,
+      "late_free_actor_positive_site_samples": 510,
+      "first_64_tick_absences": {
+        "source_exhaustion": null,
+        "all_food_exhaustion": null,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 216,
+          "free_boundary_samples": 1833,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24539,
+            "tick": 2009
+          }
+        },
+        "1018": {
+          "meals": 53,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 166,
+          "free_boundary_samples": 1883,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24877,
+            "tick": 2037
+          }
+        },
+        "1035": {
+          "meals": 52,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 163,
+          "free_boundary_samples": 1886,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24591,
+            "tick": 2013
+          }
+        },
+        "1052": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 222,
+          "free_boundary_samples": 1827,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24593,
+            "tick": 2013
+          }
+        },
+        "1069": {
+          "meals": 51,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 216,
+          "free_boundary_samples": 1833,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24537,
+            "tick": 2009
+          }
+        },
+        "1086": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 218,
+          "free_boundary_samples": 1831,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24646,
+            "tick": 2017
+          }
+        },
+        "1103": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 217,
+          "free_boundary_samples": 1832,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24589,
+            "tick": 2013
+          }
+        },
+        "1120": {
+          "meals": 18,
+          "gathered_units": 17,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 74,
+          "free_boundary_samples": 1975,
+          "first_64_high_hunger_boundary": 839,
+          "last_meal": {
+            "record": 8146,
+            "tick": 657
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S1-Limited",
+      "extracted_units": 120,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": 17,
+      "last_production": 198,
+      "last_positive_source_end_boundary": 539,
+      "permanent_source_exhaustion_boundary": 540,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 540,
+        "all_food_exhaustion": 649,
+        "no_meals64": 713,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 18,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 2,
+          "committed_boundary_samples": 297,
+          "free_boundary_samples": 1752,
+          "first_64_high_hunger_boundary": 831,
+          "last_meal": {
+            "record": 8578,
+            "tick": 649
+          }
+        },
+        "1018": {
+          "meals": 16,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 4,
+          "committed_boundary_samples": 523,
+          "free_boundary_samples": 1526,
+          "first_64_high_hunger_boundary": 759,
+          "last_meal": {
+            "record": 7424,
+            "tick": 586
+          }
+        },
+        "1035": {
+          "meals": 16,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 507,
+          "free_boundary_samples": 1542,
+          "first_64_high_hunger_boundary": 755,
+          "last_meal": {
+            "record": 7191,
+            "tick": 573
+          }
+        },
+        "1052": {
+          "meals": 17,
+          "gathered_units": 18,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 302,
+          "free_boundary_samples": 1747,
+          "first_64_high_hunger_boundary": 795,
+          "last_meal": {
+            "record": 7908,
+            "tick": 613
+          }
+        },
+        "1069": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 534,
+          "free_boundary_samples": 1515,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 5531,
+            "tick": 449
+          }
+        },
+        "1086": {
+          "meals": 16,
+          "gathered_units": 18,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 526,
+          "free_boundary_samples": 1523,
+          "first_64_high_hunger_boundary": 759,
+          "last_meal": {
+            "record": 7253,
+            "tick": 577
+          }
+        },
+        "1103": {
+          "meals": 17,
+          "gathered_units": 16,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 298,
+          "free_boundary_samples": 1751,
+          "first_64_high_hunger_boundary": 795,
+          "last_meal": {
+            "record": 7957,
+            "tick": 616
+          }
+        },
+        "1120": {
+          "meals": 14,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 532,
+          "free_boundary_samples": 1517,
+          "first_64_high_hunger_boundary": 687,
+          "last_meal": {
+            "record": 7474,
+            "tick": 589
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S1-Exhausted",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 339,
+      "permanent_source_exhaustion_boundary": 340,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 340,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 306,
+          "free_boundary_samples": 1743,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5151,
+            "tick": 409
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 539,
+          "last_meal": {
+            "record": 4432,
+            "tick": 359
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 546,
+          "free_boundary_samples": 1503,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5246,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5248,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 4,
+          "committed_boundary_samples": 570,
+          "free_boundary_samples": 1479,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5147,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 568,
+          "free_boundary_samples": 1481,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 5372,
+            "tick": 420
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 2,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 6034,
+            "tick": 454
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 564,
+          "free_boundary_samples": 1485,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 4881,
+            "tick": 390
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S1-NoEnergy",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 339,
+      "permanent_source_exhaustion_boundary": 340,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 340,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 306,
+          "free_boundary_samples": 1743,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5151,
+            "tick": 409
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 539,
+          "last_meal": {
+            "record": 4432,
+            "tick": 359
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 546,
+          "free_boundary_samples": 1503,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5246,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5248,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 4,
+          "committed_boundary_samples": 570,
+          "free_boundary_samples": 1479,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5147,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 568,
+          "free_boundary_samples": 1481,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 5372,
+            "tick": 420
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 2,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 6034,
+            "tick": 454
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 564,
+          "free_boundary_samples": 1485,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 4881,
+            "tick": 390
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S1-NoWater",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 339,
+      "permanent_source_exhaustion_boundary": 340,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 340,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 306,
+          "free_boundary_samples": 1743,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5151,
+            "tick": 409
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 539,
+          "last_meal": {
+            "record": 4432,
+            "tick": 359
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 546,
+          "free_boundary_samples": 1503,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5246,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5248,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 4,
+          "committed_boundary_samples": 570,
+          "free_boundary_samples": 1479,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5147,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 568,
+          "free_boundary_samples": 1481,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 5372,
+            "tick": 420
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 2,
+          "committed_boundary_samples": 309,
+          "free_boundary_samples": 1740,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 6034,
+            "tick": 454
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 564,
+          "free_boundary_samples": 1485,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 4881,
+            "tick": 390
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S7-Renewable",
+      "extracted_units": 392,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        19
+      ],
+      "first_production": 17,
+      "last_production": 2045,
+      "last_positive_source_end_boundary": 2048,
+      "permanent_source_exhaustion_boundary": null,
+      "late_free_actor_positive_site_samples": 510,
+      "first_64_tick_absences": {
+        "source_exhaustion": null,
+        "all_food_exhaustion": null,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 51,
+          "gathered_units": 52,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 196,
+          "free_boundary_samples": 1853,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24407,
+            "tick": 2009
+          }
+        },
+        "1018": {
+          "meals": 52,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 221,
+          "free_boundary_samples": 1828,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24543,
+            "tick": 2021
+          }
+        },
+        "1035": {
+          "meals": 53,
+          "gathered_units": 56,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 221,
+          "free_boundary_samples": 1828,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24690,
+            "tick": 2033
+          }
+        },
+        "1052": {
+          "meals": 53,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 189,
+          "free_boundary_samples": 1860,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24734,
+            "tick": 2037
+          }
+        },
+        "1069": {
+          "meals": 19,
+          "gathered_units": 17,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 75,
+          "free_boundary_samples": 1974,
+          "first_64_high_hunger_boundary": 907,
+          "last_meal": {
+            "record": 8867,
+            "tick": 725
+          }
+        },
+        "1086": {
+          "meals": 52,
+          "gathered_units": 52,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 208,
+          "free_boundary_samples": 1841,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24833,
+            "tick": 2045
+          }
+        },
+        "1103": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 218,
+          "free_boundary_samples": 1831,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24829,
+            "tick": 2045
+          }
+        },
+        "1120": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 213,
+          "free_boundary_samples": 1836,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 24831,
+            "tick": 2045
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S7-Limited",
+      "extracted_units": 120,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": 17,
+      "last_production": 221,
+      "last_positive_source_end_boundary": 595,
+      "permanent_source_exhaustion_boundary": 596,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 596,
+        "all_food_exhaustion": 693,
+        "no_meals64": 757,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 18,
+          "gathered_units": 16,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 277,
+          "free_boundary_samples": 1772,
+          "first_64_high_hunger_boundary": 875,
+          "last_meal": {
+            "record": 9051,
+            "tick": 693
+          }
+        },
+        "1018": {
+          "meals": 14,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 525,
+          "free_boundary_samples": 1524,
+          "first_64_high_hunger_boundary": 707,
+          "last_meal": {
+            "record": 7626,
+            "tick": 612
+          }
+        },
+        "1035": {
+          "meals": 18,
+          "gathered_units": 20,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 517,
+          "free_boundary_samples": 1532,
+          "first_64_high_hunger_boundary": 815,
+          "last_meal": {
+            "record": 7941,
+            "tick": 633
+          }
+        },
+        "1052": {
+          "meals": 19,
+          "gathered_units": 18,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 296,
+          "free_boundary_samples": 1753,
+          "first_64_high_hunger_boundary": 859,
+          "last_meal": {
+            "record": 8742,
+            "tick": 677
+          }
+        },
+        "1069": {
+          "meals": 14,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 519,
+          "free_boundary_samples": 1530,
+          "first_64_high_hunger_boundary": 739,
+          "last_meal": {
+            "record": 8108,
+            "tick": 642
+          }
+        },
+        "1086": {
+          "meals": 17,
+          "gathered_units": 15,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 508,
+          "free_boundary_samples": 1541,
+          "first_64_high_hunger_boundary": 827,
+          "last_meal": {
+            "record": 8162,
+            "tick": 645
+          }
+        },
+        "1103": {
+          "meals": 17,
+          "gathered_units": 16,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 286,
+          "free_boundary_samples": 1763,
+          "first_64_high_hunger_boundary": 827,
+          "last_meal": {
+            "record": 8164,
+            "tick": 645
+          }
+        },
+        "1120": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 514,
+          "free_boundary_samples": 1535,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 5386,
+            "tick": 445
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S7-Exhausted",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 399,
+      "permanent_source_exhaustion_boundary": 400,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 400,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6400,
+            "tick": 489
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 5652,
+            "tick": 449
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 5369,
+            "tick": 433
+          }
+        },
+        "1052": {
+          "meals": 14,
+          "gathered_units": 14,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 307,
+          "free_boundary_samples": 1742,
+          "first_64_high_hunger_boundary": 659,
+          "last_meal": {
+            "record": 6168,
+            "tick": 477
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 556,
+          "free_boundary_samples": 1493,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5527,
+            "tick": 441
+          }
+        },
+        "1086": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 548,
+          "free_boundary_samples": 1501,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4950,
+            "tick": 405
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 296,
+          "free_boundary_samples": 1753,
+          "first_64_high_hunger_boundary": 667,
+          "last_meal": {
+            "record": 6333,
+            "tick": 485
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 6,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5062,
+            "tick": 412
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S7-NoEnergy",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 399,
+      "permanent_source_exhaustion_boundary": 400,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 400,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6400,
+            "tick": 489
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 5652,
+            "tick": 449
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 5369,
+            "tick": 433
+          }
+        },
+        "1052": {
+          "meals": 14,
+          "gathered_units": 14,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 307,
+          "free_boundary_samples": 1742,
+          "first_64_high_hunger_boundary": 659,
+          "last_meal": {
+            "record": 6168,
+            "tick": 477
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 556,
+          "free_boundary_samples": 1493,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5527,
+            "tick": 441
+          }
+        },
+        "1086": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 548,
+          "free_boundary_samples": 1501,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4950,
+            "tick": 405
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 296,
+          "free_boundary_samples": 1753,
+          "first_64_high_hunger_boundary": 667,
+          "last_meal": {
+            "record": 6333,
+            "tick": 485
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 6,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5062,
+            "tick": 412
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S7-NoWater",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 399,
+      "permanent_source_exhaustion_boundary": 400,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 400,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6400,
+            "tick": 489
+          }
+        },
+        "1018": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 560,
+          "free_boundary_samples": 1489,
+          "first_64_high_hunger_boundary": 571,
+          "last_meal": {
+            "record": 5652,
+            "tick": 449
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 5369,
+            "tick": 433
+          }
+        },
+        "1052": {
+          "meals": 14,
+          "gathered_units": 14,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 307,
+          "free_boundary_samples": 1742,
+          "first_64_high_hunger_boundary": 659,
+          "last_meal": {
+            "record": 6168,
+            "tick": 477
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 556,
+          "free_boundary_samples": 1493,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 5527,
+            "tick": 441
+          }
+        },
+        "1086": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 548,
+          "free_boundary_samples": 1501,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4950,
+            "tick": 405
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 296,
+          "free_boundary_samples": 1753,
+          "first_64_high_hunger_boundary": 667,
+          "last_meal": {
+            "record": 6333,
+            "tick": 485
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 6,
+          "committed_boundary_samples": 559,
+          "free_boundary_samples": 1490,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5062,
+            "tick": 412
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S42-Renewable",
+      "extracted_units": 358,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        43
+      ],
+      "first_production": 17,
+      "last_production": 2045,
+      "last_positive_source_end_boundary": 2048,
+      "permanent_source_exhaustion_boundary": null,
+      "late_free_actor_positive_site_samples": 510,
+      "first_64_tick_absences": {
+        "source_exhaustion": null,
+        "all_food_exhaustion": null,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 52,
+          "gathered_units": 52,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 203,
+          "free_boundary_samples": 1846,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 25454,
+            "tick": 2041
+          }
+        },
+        "1018": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 182,
+          "free_boundary_samples": 1867,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 25456,
+            "tick": 2041
+          }
+        },
+        "1035": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 217,
+          "free_boundary_samples": 1832,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 25201,
+            "tick": 2021
+          }
+        },
+        "1052": {
+          "meals": 51,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 224,
+          "free_boundary_samples": 1825,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 25051,
+            "tick": 2009
+          }
+        },
+        "1069": {
+          "meals": 19,
+          "gathered_units": 17,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 178,
+          "free_boundary_samples": 1871,
+          "first_64_high_hunger_boundary": 907,
+          "last_meal": {
+            "record": 8876,
+            "tick": 725
+          }
+        },
+        "1086": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 217,
+          "free_boundary_samples": 1832,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 25053,
+            "tick": 2009
+          }
+        },
+        "1103": {
+          "meals": 53,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 217,
+          "free_boundary_samples": 1832,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 25452,
+            "tick": 2041
+          }
+        },
+        "1120": {
+          "meals": 19,
+          "gathered_units": 18,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 181,
+          "free_boundary_samples": 1868,
+          "first_64_high_hunger_boundary": 907,
+          "last_meal": {
+            "record": 8878,
+            "tick": 725
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S42-Limited",
+      "extracted_units": 120,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": 17,
+      "last_production": 197,
+      "last_positive_source_end_boundary": 566,
+      "permanent_source_exhaustion_boundary": 567,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 567,
+        "all_food_exhaustion": 681,
+        "no_meals64": 745,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 17,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 278,
+          "free_boundary_samples": 1771,
+          "first_64_high_hunger_boundary": 823,
+          "last_meal": {
+            "record": 8251,
+            "tick": 641
+          }
+        },
+        "1018": {
+          "meals": 15,
+          "gathered_units": 12,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 521,
+          "free_boundary_samples": 1528,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 7183,
+            "tick": 580
+          }
+        },
+        "1035": {
+          "meals": 16,
+          "gathered_units": 18,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 521,
+          "free_boundary_samples": 1528,
+          "first_64_high_hunger_boundary": 763,
+          "last_meal": {
+            "record": 7206,
+            "tick": 581
+          }
+        },
+        "1052": {
+          "meals": 17,
+          "gathered_units": 17,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 292,
+          "free_boundary_samples": 1757,
+          "first_64_high_hunger_boundary": 831,
+          "last_meal": {
+            "record": 8410,
+            "tick": 649
+          }
+        },
+        "1069": {
+          "meals": 14,
+          "gathered_units": 11,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 520,
+          "free_boundary_samples": 1529,
+          "first_64_high_hunger_boundary": 715,
+          "last_meal": {
+            "record": 7562,
+            "tick": 602
+          }
+        },
+        "1086": {
+          "meals": 16,
+          "gathered_units": 18,
+          "food_given": 3,
+          "food_received": 1,
+          "committed_boundary_samples": 527,
+          "free_boundary_samples": 1522,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 7017,
+            "tick": 569
+          }
+        },
+        "1103": {
+          "meals": 19,
+          "gathered_units": 17,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 863,
+          "last_meal": {
+            "record": 9004,
+            "tick": 681
+          }
+        },
+        "1120": {
+          "meals": 15,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 5,
+          "committed_boundary_samples": 524,
+          "free_boundary_samples": 1525,
+          "first_64_high_hunger_boundary": 763,
+          "last_meal": {
+            "record": 7544,
+            "tick": 601
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S42-Exhausted",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 371,
+      "permanent_source_exhaustion_boundary": 372,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 372,
+        "all_food_exhaustion": 500,
+        "no_meals64": 564,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 663,
+          "last_meal": {
+            "record": 6316,
+            "tick": 481
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 5654,
+            "tick": 445
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 566,
+          "free_boundary_samples": 1483,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 5254,
+            "tick": 422
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 305,
+          "free_boundary_samples": 1744,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 5733,
+            "tick": 449
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 552,
+          "free_boundary_samples": 1497,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4971,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 14,
+          "food_given": 4,
+          "food_received": 2,
+          "committed_boundary_samples": 561,
+          "free_boundary_samples": 1488,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5033,
+            "tick": 409
+          }
+        },
+        "1103": {
+          "meals": 14,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 302,
+          "free_boundary_samples": 1747,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6671,
+            "tick": 500
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4969,
+            "tick": 405
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S42-NoEnergy",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 371,
+      "permanent_source_exhaustion_boundary": 372,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 372,
+        "all_food_exhaustion": 500,
+        "no_meals64": 564,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 663,
+          "last_meal": {
+            "record": 6316,
+            "tick": 481
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 5654,
+            "tick": 445
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 566,
+          "free_boundary_samples": 1483,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 5254,
+            "tick": 422
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 305,
+          "free_boundary_samples": 1744,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 5733,
+            "tick": 449
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 552,
+          "free_boundary_samples": 1497,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4971,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 14,
+          "food_given": 4,
+          "food_received": 2,
+          "committed_boundary_samples": 561,
+          "free_boundary_samples": 1488,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5033,
+            "tick": 409
+          }
+        },
+        "1103": {
+          "meals": 14,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 302,
+          "free_boundary_samples": 1747,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6671,
+            "tick": 500
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4969,
+            "tick": 405
+          }
+        }
+      }
+    },
+    {
+      "id": "P8-S42-NoWater",
+      "extracted_units": 88,
+      "initial_source_units": 88,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 371,
+      "permanent_source_exhaustion_boundary": 372,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 372,
+        "all_food_exhaustion": 500,
+        "no_meals64": 564,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 56,
+      "per_actor": {
+        "1001": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 291,
+          "free_boundary_samples": 1758,
+          "first_64_high_hunger_boundary": 663,
+          "last_meal": {
+            "record": 6316,
+            "tick": 481
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 5654,
+            "tick": 445
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 566,
+          "free_boundary_samples": 1483,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 5254,
+            "tick": 422
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 305,
+          "free_boundary_samples": 1744,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 5733,
+            "tick": 449
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 8,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 552,
+          "free_boundary_samples": 1497,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4971,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 14,
+          "food_given": 4,
+          "food_received": 2,
+          "committed_boundary_samples": 561,
+          "free_boundary_samples": 1488,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 5033,
+            "tick": 409
+          }
+        },
+        "1103": {
+          "meals": 14,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 302,
+          "free_boundary_samples": 1747,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 6671,
+            "tick": 500
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 554,
+          "free_boundary_samples": 1495,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 4969,
+            "tick": 405
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S1-Renewable",
+      "extracted_units": 452,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        20
+      ],
+      "first_production": 17,
+      "last_production": 2045,
+      "last_positive_source_end_boundary": 2048,
+      "permanent_source_exhaustion_boundary": null,
+      "late_free_actor_positive_site_samples": 510,
+      "first_64_tick_absences": {
+        "source_exhaustion": 940,
+        "all_food_exhaustion": null,
+        "no_meals64": null,
+        "no_transfers64": 80
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 52,
+          "gathered_units": 51,
+          "food_given": 0,
+          "food_received": 2,
+          "committed_boundary_samples": 209,
+          "free_boundary_samples": 1840,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 45746,
+            "tick": 2009
+          }
+        },
+        "1018": {
+          "meals": 27,
+          "gathered_units": 27,
+          "food_given": 3,
+          "food_received": 1,
+          "committed_boundary_samples": 512,
+          "free_boundary_samples": 1537,
+          "first_64_high_hunger_boundary": 1187,
+          "last_meal": {
+            "record": 19492,
+            "tick": 1023
+          }
+        },
+        "1035": {
+          "meals": 27,
+          "gathered_units": 27,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 486,
+          "free_boundary_samples": 1563,
+          "first_64_high_hunger_boundary": 1195,
+          "last_meal": {
+            "record": 19232,
+            "tick": 1013
+          }
+        },
+        "1052": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 231,
+          "free_boundary_samples": 1818,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 45845,
+            "tick": 2013
+          }
+        },
+        "1069": {
+          "meals": 19,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 4,
+          "committed_boundary_samples": 544,
+          "free_boundary_samples": 1505,
+          "first_64_high_hunger_boundary": 791,
+          "last_meal": {
+            "record": 19819,
+            "tick": 1036
+          }
+        },
+        "1086": {
+          "meals": 27,
+          "gathered_units": 29,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 512,
+          "free_boundary_samples": 1537,
+          "first_64_high_hunger_boundary": 1199,
+          "last_meal": {
+            "record": 19340,
+            "tick": 1017
+          }
+        },
+        "1103": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 231,
+          "free_boundary_samples": 1818,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 45849,
+            "tick": 2013
+          }
+        },
+        "1120": {
+          "meals": 18,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 2,
+          "committed_boundary_samples": 537,
+          "free_boundary_samples": 1512,
+          "first_64_high_hunger_boundary": 799,
+          "last_meal": {
+            "record": 18185,
+            "tick": 964
+          }
+        },
+        "1137": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 210,
+          "free_boundary_samples": 1839,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 45748,
+            "tick": 2009
+          }
+        },
+        "1154": {
+          "meals": 52,
+          "gathered_units": 54,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 218,
+          "free_boundary_samples": 1831,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46385,
+            "tick": 2033
+          }
+        },
+        "1171": {
+          "meals": 16,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 532,
+          "free_boundary_samples": 1517,
+          "first_64_high_hunger_boundary": 787,
+          "last_meal": {
+            "record": 11107,
+            "tick": 605
+          }
+        },
+        "1188": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 222,
+          "free_boundary_samples": 1827,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 45851,
+            "tick": 2013
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S1-Limited",
+      "extracted_units": 180,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": 17,
+      "last_production": 293,
+      "last_positive_source_end_boundary": 499,
+      "permanent_source_exhaustion_boundary": 500,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 500,
+        "all_food_exhaustion": 633,
+        "no_meals64": 697,
+        "no_transfers64": 80
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 16,
+          "gathered_units": 13,
+          "food_given": 1,
+          "food_received": 3,
+          "committed_boundary_samples": 407,
+          "free_boundary_samples": 1642,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 10767,
+            "tick": 569
+          }
+        },
+        "1018": {
+          "meals": 16,
+          "gathered_units": 15,
+          "food_given": 7,
+          "food_received": 6,
+          "committed_boundary_samples": 864,
+          "free_boundary_samples": 1185,
+          "first_64_high_hunger_boundary": 739,
+          "last_meal": {
+            "record": 10483,
+            "tick": 559
+          }
+        },
+        "1035": {
+          "meals": 16,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 825,
+          "free_boundary_samples": 1224,
+          "first_64_high_hunger_boundary": 755,
+          "last_meal": {
+            "record": 10898,
+            "tick": 573
+          }
+        },
+        "1052": {
+          "meals": 16,
+          "gathered_units": 17,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 413,
+          "free_boundary_samples": 1636,
+          "first_64_high_hunger_boundary": 755,
+          "last_meal": {
+            "record": 10927,
+            "tick": 574
+          }
+        },
+        "1069": {
+          "meals": 15,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 8,
+          "committed_boundary_samples": 861,
+          "free_boundary_samples": 1188,
+          "first_64_high_hunger_boundary": 759,
+          "last_meal": {
+            "record": 11136,
+            "tick": 580
+          }
+        },
+        "1086": {
+          "meals": 15,
+          "gathered_units": 17,
+          "food_given": 4,
+          "food_received": 2,
+          "committed_boundary_samples": 865,
+          "free_boundary_samples": 1184,
+          "first_64_high_hunger_boundary": 719,
+          "last_meal": {
+            "record": 9958,
+            "tick": 537
+          }
+        },
+        "1103": {
+          "meals": 16,
+          "gathered_units": 15,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 408,
+          "free_boundary_samples": 1641,
+          "first_64_high_hunger_boundary": 755,
+          "last_meal": {
+            "record": 10894,
+            "tick": 573
+          }
+        },
+        "1120": {
+          "meals": 15,
+          "gathered_units": 14,
+          "food_given": 6,
+          "food_received": 6,
+          "committed_boundary_samples": 865,
+          "free_boundary_samples": 1184,
+          "first_64_high_hunger_boundary": 719,
+          "last_meal": {
+            "record": 10000,
+            "tick": 539
+          }
+        },
+        "1137": {
+          "meals": 16,
+          "gathered_units": 15,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 857,
+          "free_boundary_samples": 1192,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 10765,
+            "tick": 569
+          }
+        },
+        "1154": {
+          "meals": 17,
+          "gathered_units": 15,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 407,
+          "free_boundary_samples": 1642,
+          "first_64_high_hunger_boundary": 815,
+          "last_meal": {
+            "record": 13063,
+            "tick": 633
+          }
+        },
+        "1171": {
+          "meals": 15,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 8,
+          "committed_boundary_samples": 858,
+          "free_boundary_samples": 1191,
+          "first_64_high_hunger_boundary": 747,
+          "last_meal": {
+            "record": 10642,
+            "tick": 565
+          }
+        },
+        "1188": {
+          "meals": 17,
+          "gathered_units": 17,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 848,
+          "free_boundary_samples": 1201,
+          "first_64_high_hunger_boundary": 795,
+          "last_meal": {
+            "record": 12312,
+            "tick": 613
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S1-Exhausted",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 335,
+      "permanent_source_exhaustion_boundary": 336,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 336,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 80
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 433,
+          "free_boundary_samples": 1616,
+          "first_64_high_hunger_boundary": 551,
+          "last_meal": {
+            "record": 6732,
+            "tick": 369
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 8,
+          "food_received": 6,
+          "committed_boundary_samples": 924,
+          "free_boundary_samples": 1125,
+          "first_64_high_hunger_boundary": 579,
+          "last_meal": {
+            "record": 7454,
+            "tick": 397
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 6,
+          "committed_boundary_samples": 914,
+          "free_boundary_samples": 1135,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7889,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 441,
+          "free_boundary_samples": 1608,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7891,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 926,
+          "free_boundary_samples": 1123,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7763,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8234,
+            "tick": 423
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7897,
+            "tick": 413
+          }
+        },
+        "1120": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 930,
+          "free_boundary_samples": 1119,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 8121,
+            "tick": 420
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 917,
+          "free_boundary_samples": 1132,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7767,
+            "tick": 409
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 435,
+          "free_boundary_samples": 1614,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8604,
+            "tick": 433
+          }
+        },
+        "1171": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7636,
+            "tick": 405
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 9356,
+            "tick": 454
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S1-NoEnergy",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 335,
+      "permanent_source_exhaustion_boundary": 336,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 336,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 80
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 433,
+          "free_boundary_samples": 1616,
+          "first_64_high_hunger_boundary": 551,
+          "last_meal": {
+            "record": 6732,
+            "tick": 369
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 8,
+          "food_received": 6,
+          "committed_boundary_samples": 924,
+          "free_boundary_samples": 1125,
+          "first_64_high_hunger_boundary": 579,
+          "last_meal": {
+            "record": 7454,
+            "tick": 397
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 6,
+          "committed_boundary_samples": 914,
+          "free_boundary_samples": 1135,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7889,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 441,
+          "free_boundary_samples": 1608,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7891,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 926,
+          "free_boundary_samples": 1123,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7763,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8234,
+            "tick": 423
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7897,
+            "tick": 413
+          }
+        },
+        "1120": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 930,
+          "free_boundary_samples": 1119,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 8121,
+            "tick": 420
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 917,
+          "free_boundary_samples": 1132,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7767,
+            "tick": 409
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 435,
+          "free_boundary_samples": 1614,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8604,
+            "tick": 433
+          }
+        },
+        "1171": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7636,
+            "tick": 405
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 9356,
+            "tick": 454
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S1-NoWater",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 335,
+      "permanent_source_exhaustion_boundary": 336,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 336,
+        "all_food_exhaustion": 454,
+        "no_meals64": 518,
+        "no_transfers64": 80
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 433,
+          "free_boundary_samples": 1616,
+          "first_64_high_hunger_boundary": 551,
+          "last_meal": {
+            "record": 6732,
+            "tick": 369
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 8,
+          "food_received": 6,
+          "committed_boundary_samples": 924,
+          "free_boundary_samples": 1125,
+          "first_64_high_hunger_boundary": 579,
+          "last_meal": {
+            "record": 7454,
+            "tick": 397
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 6,
+          "committed_boundary_samples": 914,
+          "free_boundary_samples": 1135,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7889,
+            "tick": 413
+          }
+        },
+        "1052": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 441,
+          "free_boundary_samples": 1608,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7891,
+            "tick": 413
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 926,
+          "free_boundary_samples": 1123,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7763,
+            "tick": 409
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8234,
+            "tick": 423
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 595,
+          "last_meal": {
+            "record": 7897,
+            "tick": 413
+          }
+        },
+        "1120": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 930,
+          "free_boundary_samples": 1119,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 8121,
+            "tick": 420
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 917,
+          "free_boundary_samples": 1132,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7767,
+            "tick": 409
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 435,
+          "free_boundary_samples": 1614,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8604,
+            "tick": 433
+          }
+        },
+        "1171": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7636,
+            "tick": 405
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 635,
+          "last_meal": {
+            "record": 9356,
+            "tick": 454
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S7-Renewable",
+      "extracted_units": 466,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        6
+      ],
+      "first_production": 17,
+      "last_production": 2045,
+      "last_positive_source_end_boundary": 2048,
+      "permanent_source_exhaustion_boundary": null,
+      "late_free_actor_positive_site_samples": 510,
+      "first_64_tick_absences": {
+        "source_exhaustion": 1276,
+        "all_food_exhaustion": null,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 50,
+          "gathered_units": 49,
+          "food_given": 27,
+          "food_received": 27,
+          "committed_boundary_samples": 351,
+          "free_boundary_samples": 1698,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 43144,
+            "tick": 1990
+          }
+        },
+        "1018": {
+          "meals": 18,
+          "gathered_units": 18,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 460,
+          "free_boundary_samples": 1589,
+          "first_64_high_hunger_boundary": 803,
+          "last_meal": {
+            "record": 27392,
+            "tick": 1365
+          }
+        },
+        "1035": {
+          "meals": 36,
+          "gathered_units": 38,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 367,
+          "free_boundary_samples": 1682,
+          "first_64_high_hunger_boundary": 1535,
+          "last_meal": {
+            "record": 27108,
+            "tick": 1353
+          }
+        },
+        "1052": {
+          "meals": 53,
+          "gathered_units": 51,
+          "food_given": 21,
+          "food_received": 23,
+          "committed_boundary_samples": 354,
+          "free_boundary_samples": 1695,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 44454,
+            "tick": 2038
+          }
+        },
+        "1069": {
+          "meals": 18,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 452,
+          "free_boundary_samples": 1597,
+          "first_64_high_hunger_boundary": 827,
+          "last_meal": {
+            "record": 27627,
+            "tick": 1376
+          }
+        },
+        "1086": {
+          "meals": 52,
+          "gathered_units": 52,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 173,
+          "free_boundary_samples": 1876,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 44646,
+            "tick": 2045
+          }
+        },
+        "1103": {
+          "meals": 51,
+          "gathered_units": 52,
+          "food_given": 27,
+          "food_received": 24,
+          "committed_boundary_samples": 371,
+          "free_boundary_samples": 1678,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 44114,
+            "tick": 2025
+          }
+        },
+        "1120": {
+          "meals": 17,
+          "gathered_units": 15,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 451,
+          "free_boundary_samples": 1598,
+          "first_64_high_hunger_boundary": 831,
+          "last_meal": {
+            "record": 12025,
+            "tick": 649
+          }
+        },
+        "1137": {
+          "meals": 53,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 233,
+          "free_boundary_samples": 1816,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 44330,
+            "tick": 2033
+          }
+        },
+        "1154": {
+          "meals": 52,
+          "gathered_units": 51,
+          "food_given": 24,
+          "food_received": 25,
+          "committed_boundary_samples": 371,
+          "free_boundary_samples": 1678,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 44563,
+            "tick": 2042
+          }
+        },
+        "1171": {
+          "meals": 18,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 451,
+          "free_boundary_samples": 1598,
+          "first_64_high_hunger_boundary": 851,
+          "last_meal": {
+            "record": 12456,
+            "tick": 670
+          }
+        },
+        "1188": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 221,
+          "free_boundary_samples": 1828,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 44003,
+            "tick": 2021
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S7-Limited",
+      "extracted_units": 180,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": 17,
+      "last_production": 293,
+      "last_positive_source_end_boundary": 527,
+      "permanent_source_exhaustion_boundary": 528,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 528,
+        "all_food_exhaustion": 641,
+        "no_meals64": 705,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 16,
+          "gathered_units": 14,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 394,
+          "free_boundary_samples": 1655,
+          "first_64_high_hunger_boundary": 791,
+          "last_meal": {
+            "record": 12097,
+            "tick": 609
+          }
+        },
+        "1018": {
+          "meals": 16,
+          "gathered_units": 14,
+          "food_given": 3,
+          "food_received": 5,
+          "committed_boundary_samples": 866,
+          "free_boundary_samples": 1183,
+          "first_64_high_hunger_boundary": 771,
+          "last_meal": {
+            "record": 11358,
+            "tick": 589
+          }
+        },
+        "1035": {
+          "meals": 16,
+          "gathered_units": 18,
+          "food_given": 4,
+          "food_received": 2,
+          "committed_boundary_samples": 855,
+          "free_boundary_samples": 1194,
+          "first_64_high_hunger_boundary": 735,
+          "last_meal": {
+            "record": 10282,
+            "tick": 553
+          }
+        },
+        "1052": {
+          "meals": 18,
+          "gathered_units": 17,
+          "food_given": 4,
+          "food_received": 4,
+          "committed_boundary_samples": 416,
+          "free_boundary_samples": 1633,
+          "first_64_high_hunger_boundary": 823,
+          "last_meal": {
+            "record": 13249,
+            "tick": 641
+          }
+        },
+        "1069": {
+          "meals": 15,
+          "gathered_units": 12,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 862,
+          "free_boundary_samples": 1187,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 10742,
+            "tick": 570
+          }
+        },
+        "1086": {
+          "meals": 15,
+          "gathered_units": 14,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 825,
+          "free_boundary_samples": 1224,
+          "first_64_high_hunger_boundary": 747,
+          "last_meal": {
+            "record": 10605,
+            "tick": 565
+          }
+        },
+        "1103": {
+          "meals": 16,
+          "gathered_units": 15,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 406,
+          "free_boundary_samples": 1643,
+          "first_64_high_hunger_boundary": 787,
+          "last_meal": {
+            "record": 11971,
+            "tick": 606
+          }
+        },
+        "1120": {
+          "meals": 15,
+          "gathered_units": 13,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 858,
+          "free_boundary_samples": 1191,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 10779,
+            "tick": 571
+          }
+        },
+        "1137": {
+          "meals": 16,
+          "gathered_units": 16,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 847,
+          "free_boundary_samples": 1202,
+          "first_64_high_hunger_boundary": 735,
+          "last_meal": {
+            "record": 10284,
+            "tick": 553
+          }
+        },
+        "1154": {
+          "meals": 17,
+          "gathered_units": 17,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 415,
+          "free_boundary_samples": 1634,
+          "first_64_high_hunger_boundary": 799,
+          "last_meal": {
+            "record": 12374,
+            "tick": 617
+          }
+        },
+        "1171": {
+          "meals": 16,
+          "gathered_units": 13,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 852,
+          "free_boundary_samples": 1197,
+          "first_64_high_hunger_boundary": 771,
+          "last_meal": {
+            "record": 11388,
+            "tick": 590
+          }
+        },
+        "1188": {
+          "meals": 16,
+          "gathered_units": 17,
+          "food_given": 5,
+          "food_received": 4,
+          "committed_boundary_samples": 863,
+          "free_boundary_samples": 1186,
+          "first_64_high_hunger_boundary": 767,
+          "last_meal": {
+            "record": 11290,
+            "tick": 587
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S7-Exhausted",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 355,
+      "permanent_source_exhaustion_boundary": 356,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 356,
+        "all_food_exhaustion": 449,
+        "no_meals64": 513,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 418,
+          "free_boundary_samples": 1631,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 9029,
+            "tick": 449
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 932,
+          "free_boundary_samples": 1117,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8039,
+            "tick": 421
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 8,
+          "food_received": 8,
+          "committed_boundary_samples": 943,
+          "free_boundary_samples": 1106,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8490,
+            "tick": 434
+          }
+        },
+        "1052": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 434,
+          "free_boundary_samples": 1615,
+          "first_64_high_hunger_boundary": 619,
+          "last_meal": {
+            "record": 8645,
+            "tick": 439
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 922,
+          "free_boundary_samples": 1127,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7562,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 6,
+          "food_received": 7,
+          "committed_boundary_samples": 898,
+          "free_boundary_samples": 1151,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8913,
+            "tick": 446
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8883,
+            "tick": 445
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7590,
+            "tick": 406
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 575,
+          "last_meal": {
+            "record": 7246,
+            "tick": 393
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 7979,
+            "tick": 419
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 910,
+          "free_boundary_samples": 1139,
+          "first_64_high_hunger_boundary": 611,
+          "last_meal": {
+            "record": 8314,
+            "tick": 429
+          }
+        },
+        "1188": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8062,
+            "tick": 422
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S7-NoEnergy",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 355,
+      "permanent_source_exhaustion_boundary": 356,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 356,
+        "all_food_exhaustion": 449,
+        "no_meals64": 513,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 418,
+          "free_boundary_samples": 1631,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 9029,
+            "tick": 449
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 932,
+          "free_boundary_samples": 1117,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8039,
+            "tick": 421
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 8,
+          "food_received": 8,
+          "committed_boundary_samples": 943,
+          "free_boundary_samples": 1106,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8490,
+            "tick": 434
+          }
+        },
+        "1052": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 434,
+          "free_boundary_samples": 1615,
+          "first_64_high_hunger_boundary": 619,
+          "last_meal": {
+            "record": 8645,
+            "tick": 439
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 922,
+          "free_boundary_samples": 1127,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7562,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 6,
+          "food_received": 7,
+          "committed_boundary_samples": 898,
+          "free_boundary_samples": 1151,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8913,
+            "tick": 446
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8883,
+            "tick": 445
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7590,
+            "tick": 406
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 575,
+          "last_meal": {
+            "record": 7246,
+            "tick": 393
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 7979,
+            "tick": 419
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 910,
+          "free_boundary_samples": 1139,
+          "first_64_high_hunger_boundary": 611,
+          "last_meal": {
+            "record": 8314,
+            "tick": 429
+          }
+        },
+        "1188": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8062,
+            "tick": 422
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S7-NoWater",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 355,
+      "permanent_source_exhaustion_boundary": 356,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 356,
+        "all_food_exhaustion": 449,
+        "no_meals64": 513,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 3,
+          "committed_boundary_samples": 418,
+          "free_boundary_samples": 1631,
+          "first_64_high_hunger_boundary": 631,
+          "last_meal": {
+            "record": 9029,
+            "tick": 449
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 932,
+          "free_boundary_samples": 1117,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8039,
+            "tick": 421
+          }
+        },
+        "1035": {
+          "meals": 13,
+          "gathered_units": 13,
+          "food_given": 8,
+          "food_received": 8,
+          "committed_boundary_samples": 943,
+          "free_boundary_samples": 1106,
+          "first_64_high_hunger_boundary": 615,
+          "last_meal": {
+            "record": 8490,
+            "tick": 434
+          }
+        },
+        "1052": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 434,
+          "free_boundary_samples": 1615,
+          "first_64_high_hunger_boundary": 619,
+          "last_meal": {
+            "record": 8645,
+            "tick": 439
+          }
+        },
+        "1069": {
+          "meals": 11,
+          "gathered_units": 10,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 922,
+          "free_boundary_samples": 1127,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7562,
+            "tick": 405
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 6,
+          "food_received": 7,
+          "committed_boundary_samples": 898,
+          "free_boundary_samples": 1151,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8913,
+            "tick": 446
+          }
+        },
+        "1103": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8883,
+            "tick": 445
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 9,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 912,
+          "free_boundary_samples": 1137,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7590,
+            "tick": 406
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 12,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 921,
+          "free_boundary_samples": 1128,
+          "first_64_high_hunger_boundary": 575,
+          "last_meal": {
+            "record": 7246,
+            "tick": 393
+          }
+        },
+        "1154": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 438,
+          "free_boundary_samples": 1611,
+          "first_64_high_hunger_boundary": 599,
+          "last_meal": {
+            "record": 7979,
+            "tick": 419
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 2,
+          "food_received": 2,
+          "committed_boundary_samples": 910,
+          "free_boundary_samples": 1139,
+          "first_64_high_hunger_boundary": 611,
+          "last_meal": {
+            "record": 8314,
+            "tick": 429
+          }
+        },
+        "1188": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 8062,
+            "tick": 422
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S42-Renewable",
+      "extracted_units": 452,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        20
+      ],
+      "first_production": 17,
+      "last_production": 2045,
+      "last_positive_source_end_boundary": 2048,
+      "permanent_source_exhaustion_boundary": null,
+      "late_free_actor_positive_site_samples": 510,
+      "first_64_tick_absences": {
+        "source_exhaustion": 890,
+        "all_food_exhaustion": null,
+        "no_meals64": null,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 52,
+          "gathered_units": 52,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 197,
+          "free_boundary_samples": 1852,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46852,
+            "tick": 2041
+          }
+        },
+        "1018": {
+          "meals": 20,
+          "gathered_units": 16,
+          "food_given": 2,
+          "food_received": 4,
+          "committed_boundary_samples": 536,
+          "free_boundary_samples": 1513,
+          "first_64_high_hunger_boundary": 823,
+          "last_meal": {
+            "record": 17697,
+            "tick": 949
+          }
+        },
+        "1035": {
+          "meals": 52,
+          "gathered_units": 55,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 219,
+          "free_boundary_samples": 1830,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46324,
+            "tick": 2021
+          }
+        },
+        "1052": {
+          "meals": 51,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 239,
+          "free_boundary_samples": 1810,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46004,
+            "tick": 2009
+          }
+        },
+        "1069": {
+          "meals": 24,
+          "gathered_units": 23,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 528,
+          "free_boundary_samples": 1521,
+          "first_64_high_hunger_boundary": 1107,
+          "last_meal": {
+            "record": 17052,
+            "tick": 925
+          }
+        },
+        "1086": {
+          "meals": 25,
+          "gathered_units": 26,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 545,
+          "free_boundary_samples": 1504,
+          "first_64_high_hunger_boundary": 1111,
+          "last_meal": {
+            "record": 17249,
+            "tick": 932
+          }
+        },
+        "1103": {
+          "meals": 53,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 217,
+          "free_boundary_samples": 1832,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46854,
+            "tick": 2041
+          }
+        },
+        "1120": {
+          "meals": 20,
+          "gathered_units": 16,
+          "food_given": 1,
+          "food_received": 4,
+          "committed_boundary_samples": 519,
+          "free_boundary_samples": 1530,
+          "first_64_high_hunger_boundary": 867,
+          "last_meal": {
+            "record": 17392,
+            "tick": 937
+          }
+        },
+        "1137": {
+          "meals": 24,
+          "gathered_units": 25,
+          "food_given": 2,
+          "food_received": 0,
+          "committed_boundary_samples": 533,
+          "free_boundary_samples": 1516,
+          "first_64_high_hunger_boundary": 1107,
+          "last_meal": {
+            "record": 17054,
+            "tick": 925
+          }
+        },
+        "1154": {
+          "meals": 51,
+          "gathered_units": 54,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 228,
+          "free_boundary_samples": 1821,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46008,
+            "tick": 2009
+          }
+        },
+        "1171": {
+          "meals": 52,
+          "gathered_units": 53,
+          "food_given": 0,
+          "food_received": 0,
+          "committed_boundary_samples": 212,
+          "free_boundary_samples": 1837,
+          "first_64_high_hunger_boundary": null,
+          "last_meal": {
+            "record": 46850,
+            "tick": 2041
+          }
+        },
+        "1188": {
+          "meals": 25,
+          "gathered_units": 24,
+          "food_given": 2,
+          "food_received": 1,
+          "committed_boundary_samples": 531,
+          "free_boundary_samples": 1518,
+          "first_64_high_hunger_boundary": 1107,
+          "last_meal": {
+            "record": 17050,
+            "tick": 925
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S42-Limited",
+      "extracted_units": 180,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": 17,
+      "last_production": 293,
+      "last_positive_source_end_boundary": 531,
+      "permanent_source_exhaustion_boundary": 532,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 532,
+        "all_food_exhaustion": 649,
+        "no_meals64": 713,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 17,
+          "gathered_units": 14,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 400,
+          "free_boundary_samples": 1649,
+          "first_64_high_hunger_boundary": 827,
+          "last_meal": {
+            "record": 13082,
+            "tick": 645
+          }
+        },
+        "1018": {
+          "meals": 16,
+          "gathered_units": 13,
+          "food_given": 8,
+          "food_received": 9,
+          "committed_boundary_samples": 857,
+          "free_boundary_samples": 1192,
+          "first_64_high_hunger_boundary": 783,
+          "last_meal": {
+            "record": 11552,
+            "tick": 603
+          }
+        },
+        "1035": {
+          "meals": 16,
+          "gathered_units": 17,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 859,
+          "free_boundary_samples": 1190,
+          "first_64_high_hunger_boundary": 763,
+          "last_meal": {
+            "record": 10901,
+            "tick": 582
+          }
+        },
+        "1052": {
+          "meals": 16,
+          "gathered_units": 17,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 410,
+          "free_boundary_samples": 1639,
+          "first_64_high_hunger_boundary": 791,
+          "last_meal": {
+            "record": 11791,
+            "tick": 609
+          }
+        },
+        "1069": {
+          "meals": 15,
+          "gathered_units": 12,
+          "food_given": 6,
+          "food_received": 7,
+          "committed_boundary_samples": 840,
+          "free_boundary_samples": 1209,
+          "first_64_high_hunger_boundary": 751,
+          "last_meal": {
+            "record": 10541,
+            "tick": 570
+          }
+        },
+        "1086": {
+          "meals": 16,
+          "gathered_units": 17,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 860,
+          "free_boundary_samples": 1189,
+          "first_64_high_hunger_boundary": 759,
+          "last_meal": {
+            "record": 10763,
+            "tick": 577
+          }
+        },
+        "1103": {
+          "meals": 17,
+          "gathered_units": 16,
+          "food_given": 3,
+          "food_received": 2,
+          "committed_boundary_samples": 404,
+          "free_boundary_samples": 1645,
+          "first_64_high_hunger_boundary": 783,
+          "last_meal": {
+            "record": 11486,
+            "tick": 601
+          }
+        },
+        "1120": {
+          "meals": 15,
+          "gathered_units": 14,
+          "food_given": 8,
+          "food_received": 8,
+          "committed_boundary_samples": 838,
+          "free_boundary_samples": 1211,
+          "first_64_high_hunger_boundary": 747,
+          "last_meal": {
+            "record": 10398,
+            "tick": 565
+          }
+        },
+        "1137": {
+          "meals": 16,
+          "gathered_units": 16,
+          "food_given": 4,
+          "food_received": 3,
+          "committed_boundary_samples": 852,
+          "free_boundary_samples": 1197,
+          "first_64_high_hunger_boundary": 787,
+          "last_meal": {
+            "record": 11668,
+            "tick": 606
+          }
+        },
+        "1154": {
+          "meals": 17,
+          "gathered_units": 16,
+          "food_given": 0,
+          "food_received": 1,
+          "committed_boundary_samples": 407,
+          "free_boundary_samples": 1642,
+          "first_64_high_hunger_boundary": 831,
+          "last_meal": {
+            "record": 13240,
+            "tick": 649
+          }
+        },
+        "1171": {
+          "meals": 16,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 8,
+          "committed_boundary_samples": 853,
+          "free_boundary_samples": 1196,
+          "first_64_high_hunger_boundary": 783,
+          "last_meal": {
+            "record": 11490,
+            "tick": 601
+          }
+        },
+        "1188": {
+          "meals": 16,
+          "gathered_units": 15,
+          "food_given": 5,
+          "food_received": 4,
+          "committed_boundary_samples": 851,
+          "free_boundary_samples": 1198,
+          "first_64_high_hunger_boundary": 747,
+          "last_meal": {
+            "record": 10402,
+            "tick": 565
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S42-Exhausted",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 365,
+      "permanent_source_exhaustion_boundary": 366,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 366,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 419,
+          "free_boundary_samples": 1630,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8280,
+            "tick": 441
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8282,
+            "tick": 441
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 7748,
+            "tick": 421
+          }
+        },
+        "1052": {
+          "meals": 11,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 428,
+          "free_boundary_samples": 1621,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7486,
+            "tick": 409
+          }
+        },
+        "1069": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 899,
+          "free_boundary_samples": 1150,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8419,
+            "tick": 445
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7504,
+            "tick": 410
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 425,
+          "free_boundary_samples": 1624,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8276,
+            "tick": 441
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 905,
+          "free_boundary_samples": 1144,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7358,
+            "tick": 405
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 909,
+          "free_boundary_samples": 1140,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8423,
+            "tick": 445
+          }
+        },
+        "1154": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 0,
+          "food_received": 1,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 10047,
+            "tick": 489
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 907,
+          "free_boundary_samples": 1142,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8413,
+            "tick": 445
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 904,
+          "free_boundary_samples": 1145,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8454,
+            "tick": 446
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S42-NoEnergy",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 365,
+      "permanent_source_exhaustion_boundary": 366,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 366,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 419,
+          "free_boundary_samples": 1630,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8280,
+            "tick": 441
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8282,
+            "tick": 441
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 7748,
+            "tick": 421
+          }
+        },
+        "1052": {
+          "meals": 11,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 428,
+          "free_boundary_samples": 1621,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7486,
+            "tick": 409
+          }
+        },
+        "1069": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 899,
+          "free_boundary_samples": 1150,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8419,
+            "tick": 445
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7504,
+            "tick": 410
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 425,
+          "free_boundary_samples": 1624,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8276,
+            "tick": 441
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 905,
+          "free_boundary_samples": 1144,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7358,
+            "tick": 405
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 909,
+          "free_boundary_samples": 1140,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8423,
+            "tick": 445
+          }
+        },
+        "1154": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 0,
+          "food_received": 1,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 10047,
+            "tick": 489
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 907,
+          "free_boundary_samples": 1142,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8413,
+            "tick": 445
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 904,
+          "free_boundary_samples": 1145,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8454,
+            "tick": 446
+          }
+        }
+      }
+    },
+    {
+      "id": "P12-S42-NoWater",
+      "extracted_units": 132,
+      "initial_source_units": 132,
+      "unharvested_produced_bounds": [
+        0,
+        0
+      ],
+      "first_production": null,
+      "last_production": null,
+      "last_positive_source_end_boundary": 365,
+      "permanent_source_exhaustion_boundary": 366,
+      "late_free_actor_positive_site_samples": 0,
+      "first_64_tick_absences": {
+        "source_exhaustion": 366,
+        "all_food_exhaustion": 489,
+        "no_meals64": 553,
+        "no_transfers64": 64
+      },
+      "directed_relationship_pairs": 132,
+      "per_actor": {
+        "1001": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 419,
+          "free_boundary_samples": 1630,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8280,
+            "tick": 441
+          }
+        },
+        "1018": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 5,
+          "food_received": 5,
+          "committed_boundary_samples": 920,
+          "free_boundary_samples": 1129,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8282,
+            "tick": 441
+          }
+        },
+        "1035": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 603,
+          "last_meal": {
+            "record": 7748,
+            "tick": 421
+          }
+        },
+        "1052": {
+          "meals": 11,
+          "gathered_units": 12,
+          "food_given": 1,
+          "food_received": 0,
+          "committed_boundary_samples": 428,
+          "free_boundary_samples": 1621,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7486,
+            "tick": 409
+          }
+        },
+        "1069": {
+          "meals": 12,
+          "gathered_units": 9,
+          "food_given": 5,
+          "food_received": 6,
+          "committed_boundary_samples": 899,
+          "free_boundary_samples": 1150,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8419,
+            "tick": 445
+          }
+        },
+        "1086": {
+          "meals": 12,
+          "gathered_units": 13,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 923,
+          "free_boundary_samples": 1126,
+          "first_64_high_hunger_boundary": 591,
+          "last_meal": {
+            "record": 7504,
+            "tick": 410
+          }
+        },
+        "1103": {
+          "meals": 13,
+          "gathered_units": 11,
+          "food_given": 1,
+          "food_received": 1,
+          "committed_boundary_samples": 425,
+          "free_boundary_samples": 1624,
+          "first_64_high_hunger_boundary": 623,
+          "last_meal": {
+            "record": 8276,
+            "tick": 441
+          }
+        },
+        "1120": {
+          "meals": 11,
+          "gathered_units": 11,
+          "food_given": 6,
+          "food_received": 5,
+          "committed_boundary_samples": 905,
+          "free_boundary_samples": 1144,
+          "first_64_high_hunger_boundary": 587,
+          "last_meal": {
+            "record": 7358,
+            "tick": 405
+          }
+        },
+        "1137": {
+          "meals": 12,
+          "gathered_units": 11,
+          "food_given": 3,
+          "food_received": 3,
+          "committed_boundary_samples": 909,
+          "free_boundary_samples": 1140,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8423,
+            "tick": 445
+          }
+        },
+        "1154": {
+          "meals": 13,
+          "gathered_units": 12,
+          "food_given": 0,
+          "food_received": 1,
+          "committed_boundary_samples": 427,
+          "free_boundary_samples": 1622,
+          "first_64_high_hunger_boundary": 671,
+          "last_meal": {
+            "record": 10047,
+            "tick": 489
+          }
+        },
+        "1171": {
+          "meals": 12,
+          "gathered_units": 10,
+          "food_given": 4,
+          "food_received": 5,
+          "committed_boundary_samples": 907,
+          "free_boundary_samples": 1142,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8413,
+            "tick": 445
+          }
+        },
+        "1188": {
+          "meals": 13,
+          "gathered_units": 10,
+          "food_given": 3,
+          "food_received": 4,
+          "committed_boundary_samples": 904,
+          "free_boundary_samples": 1145,
+          "first_64_high_hunger_boundary": 627,
+          "last_meal": {
+            "record": 8454,
+            "tick": 446
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1931 @@
+{
+  "schema": "settlement-v3-artifacts/v1",
+  "scope": "complete V3 source, design, both campaigns, findings, closure and navigation/support bindings; excludes self and ignored local scratch",
+  "files": {
+    ".gitattributes": {
+      "mode": "lf",
+      "bytes": 1168,
+      "sha256": "b3acf41b932ae053014be7077cea44a44921e9e2e4796fb59ed49e42732b04a3"
+    },
+    "docs/architecture-map.md": {
+      "mode": "lf",
+      "bytes": 39428,
+      "sha256": "f123d0ac882cd2017e595d3fbdb81b691d8f77ff6dc44fc09d81e9d33caff52c"
+    },
+    "docs/development/settlement-v3-acceptance.md": {
+      "mode": "lf",
+      "bytes": 8318,
+      "sha256": "0438dbba6b0fcfb18c241d2bf3835008ca1e2ff5b6721bb6c145a8132466eaab"
+    },
+    "docs/development/settlement-v3-design.md": {
+      "mode": "lf",
+      "bytes": 10467,
+      "sha256": "231012dfeec96689c54a9539fd060b95862feaac165a7b95cbe4cfdf893f680e"
+    },
+    "docs/development/settlement-v3-results.md": {
+      "mode": "lf",
+      "bytes": 10210,
+      "sha256": "864ebb4faf9dc66fe495b7421c86aa505f7c3d9fdb8cde1fd5edc0607a7ea1a1"
+    },
+    "docs/development/settlement-v3-storage.md": {
+      "mode": "lf",
+      "bytes": 3895,
+      "sha256": "fda5aec2f1cb9e87fa2e479709788fc48614ec896a8987ac236bd4fd0c829e08"
+    },
+    "docs/development/settlement-v3/.gitattributes": {
+      "mode": "raw",
+      "bytes": 24,
+      "sha256": "ebb8e17dccc3f598161c2826db3f2f1d247dfd07ca8d6b7b2a0e2fbe55c9a73e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587128,
+      "sha256": "fd0b3f1ac0c7abe8a0551f2bdaa2014748aed647745e0d07891de9b717bed6fb"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707036,
+      "sha256": "b1b8c0523bf35ad6e841a86743c7ccd6d1f15bfc6ab5ffa0790e0cfc2e2b3ef9"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 828,
+      "sha256": "a50f1bd2619fba411280ae4657a815bbd3e7436c742449d94f5335ffd3c04f1e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596814,
+      "sha256": "8bd2310ead2dbcdb6a0baea0e50f3f82599851defdf5598435fb3cc291f6c72a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3265,
+      "sha256": "13945884253dd31154c04979c3a1188273f0b5f84c0a545aff82fa3a552d9f71"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587122,
+      "sha256": "c97da32e57cb9ba0ac408076e621c8b07ad2b24cb074cece54a8c0fea7bab683"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707018,
+      "sha256": "32a27e6419bcd017a3eaaf638565d2b558c500155ca7c1c6f686a12fbdcd5de8"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 818,
+      "sha256": "a1247f0b6acb54c4c43ae66f7d2fbe1dc8d2616721b14cca309a0f8f49f82966"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596797,
+      "sha256": "b93561b45251c0432a8d182a7dc6ec801981237acf704d8336f1399c3a293430"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3230,
+      "sha256": "115bed0e96c3d4df96c820217ee611b4fed211909a9996bf3a579376101a588e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 544829,
+      "sha256": "0302c9708b4a60831398ea67f9491b6691f111e1fac8dab21b2fe2eee77e012e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3545399,
+      "sha256": "51682ad9a783f6ae884d103b6e43da4afb77bcf6802160655ece3485072fe74b"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 823,
+      "sha256": "79b1d47b15bc2b5ee5a33f50c41d1a46f414166e6a885861aeb3a7209d5c428a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1407053,
+      "sha256": "4ab183b74d7b783de931563f67ad2e7034c2fdd262c223c486ca405ab9062713"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3240,
+      "sha256": "214948ec560b1c10e473addf42d55b6984c95c7db7603b8455594d381739d12b"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587128,
+      "sha256": "f904636d238b93daa66be2817d6eb6436b5efa660f76f58f03fd6ddd97fdd9c2"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707031,
+      "sha256": "352bcc7a859eff4e11a23248ef4c87c6d8328244183a38d01d1ba1f05de06b98"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 824,
+      "sha256": "ce25557d05f704a9f30ad93796e50ff608d25f46737734589932c16954b1340e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596811,
+      "sha256": "38dcea284f54c2c9d543df3e227733662f791cfa6a093be01acc311c10676a9a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3254,
+      "sha256": "b7fad095a10e9518830df811b0f21729a45213eb4d0f99eb0d7b141bee0ad225"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587129,
+      "sha256": "4a504ca8af7a31497dcd3572c2645011c32c0c0a057571b878f5afa4ef38e91d"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707032,
+      "sha256": "46267a1286e8bb337844be75e6a657501ea536fdcbb17ad2a49535c8eccf1f92"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 828,
+      "sha256": "43652ef3bb54e69055491626a2c2c507aee801560976c4b98cc93399ab52f5ba"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596809,
+      "sha256": "77ff4435bda79811ef3157ff6cc80a7284551f790f33dbbfb94bfe42d861cce6"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3239,
+      "sha256": "7ee0daab44f747fd2bbc5222ccc36c7bed055aeec1364175c7a80471425ef8ec"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 287331,
+      "sha256": "6262997208754c18af0f9367db4879dae5b4da19954625f1fc318f98c9eaa135"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 2192312,
+      "sha256": "69b2e6013b1443671054cb3c3dc21c41711f4b6744877129d1d99f8fbbec6bb2"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 820,
+      "sha256": "b9f327a5d7534687f93b417ee4a8e887fc6b8c058e539cc82592f4a042146eba"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 821815,
+      "sha256": "ee06d3b07e319c4841d67f1c75b2dc4c749b031444d2870355df466af8b9c191"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S1-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3264,
+      "sha256": "9ab54d806608c0ebef3716f69d93d6128da5e702e07f20e09d50545614c42999"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 575598,
+      "sha256": "f50fe4bf509384fdbebf73a2f65725ec4c7f3a65f5c492541ec19bdfd6de4637"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3609814,
+      "sha256": "ef90776966dcf0b25112edf6a0c17e4c17133ebf8e6d4c863f0bbaf1a68a441a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 811,
+      "sha256": "03d3b85fa8db35b8499e3d934ee1152851d4e266f0e140ef3af58558c447bf4b"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1526767,
+      "sha256": "3ca94620f2db298c2b287b386160eaeec82dff15e6482a5ad6b40fb61678760a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3278,
+      "sha256": "545abac1d7fe2e27f9d3910fee570748cf63478e4cd8d025304c42796553d26d"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 575591,
+      "sha256": "cddf9691893bea0e27bd2a7ceb3cd70fb226c38d868c318b124688f8b3a7e345"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3609808,
+      "sha256": "85ad7982a99101d77ae1fead648f2d29688de3e3b5d1a15321d3b3c3d0bbf207"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 804,
+      "sha256": "4c9fe80720d16342e8227398efc78eb4d77723e11b1d1af1b561b194855da899"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1526752,
+      "sha256": "801f54896c0090d7f8ddf628a38e14f2b6f3022e6b5963d23cd771752b0e4fa1"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3239,
+      "sha256": "e019cae261c9217d21219041582c9a1f4f90e114155f7205ef3d89a3ea814b24"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 536429,
+      "sha256": "842212ab74dec78e2a490b5593a3ec47af2a38a8d0b6fd35f7a249efdc871238"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3458161,
+      "sha256": "68081f68ef2a43f6922f1aa0838ba14fa2c9ff1b2808c220c1233d94bd280a57"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 810,
+      "sha256": "81b3889c383694004eebf853d1ebbb9e2e3fb16141330589f3a1fd29bd2403fc"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1337537,
+      "sha256": "170b4755f21932b5826ced7d41edb059bf19c289736f7be98b459589e6be17fd"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3253,
+      "sha256": "3a7e16e0c03ed695e6c642ba6e64aa9ade48689e515c0ace0ccd6def9134ad88"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 575597,
+      "sha256": "647a7318131c70e2490b7455c99bc81dd824056ed426d899bcc852b3e62bd98e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3609813,
+      "sha256": "d6729987f2d7d97486421abf15024ebe30e2bcc7a34fb1b954cffeedf4c8df24"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 809,
+      "sha256": "0c2b2ea99e8024409207ee761ff1d99c0db6380448b6df20fb1c5cfcc5d163c5"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1526762,
+      "sha256": "82adf94561b0e549d625a05461cbc06f6fdc0bbcd3fb6c0b98aa591b581c454f"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3262,
+      "sha256": "dabbc10194ac2142e7c8ad3d3466424ef645d4574a6efe6923c24c68c89696c2"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 575598,
+      "sha256": "34ea91b9fa4dbdb37031d5ac187ee2ca6cf29eb089d8e659663d3d1b32538674"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3609813,
+      "sha256": "914fc5f6d6bf8fd32a43416011a62127f330e0b68a6c293c3a0b6120a6722f7d"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 811,
+      "sha256": "9670e8b050dc4aac88209bb707fa76eecc960ba5be701d76e8381af3f69a2e88"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1526767,
+      "sha256": "02e7008bc3529b0be03dc0b7aced0cff14f4de4a78cd4df508e08ec97e8c63c1"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3251,
+      "sha256": "f657b75cfbb1dc2e72ee17182a9760a1e3980f5432d8e23a007bf8f9ac3291c4"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 288328,
+      "sha256": "c81ed6c3bbd3373dd40022afc63d2614a5239308351360cc73307a8553cea332"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 2168178,
+      "sha256": "853954965d3c230d2f21888290e6d0bc54dfa61ba62e919363d8d6d03a56562d"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 808,
+      "sha256": "ec916dd43a3dfbee6e2c44263c8129f533c8dc12327824fdc3066473e679c317"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 778097,
+      "sha256": "07a7994de901e7cfe2678f2aef41dfb23b2443e77c478fc22272cb81dbf28805"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S42-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3276,
+      "sha256": "381b07730890e3b3d31587784628bb7161bb2c625aecfb1a7222154325755d84"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584586,
+      "sha256": "645b745f05118d188103b0f68ce1e9467c3652604828a0ad013a84d26c53e2bd"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765581,
+      "sha256": "90e2d656972c894a62a347c795793efe159f8eba486beebd5e0261738a70f568"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 819,
+      "sha256": "490826fc1d7e5880c09303d2dcd20574bbb9a20d4eb297ff144d2cc5b644ed51"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615306,
+      "sha256": "cd2ace33c0475e37e5a0e6d589c322409296718810c133e2db8bc9657d3e1b3a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3264,
+      "sha256": "25f5f778e5f4254b2de6f901a72f0356cfdc69a3a5a015ea5d4b969172f27c85"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584581,
+      "sha256": "c66c435b305153b1586404eb4bc9471a7b8eb63bcda57f6d7f1f55d05ab6fc95"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765573,
+      "sha256": "0e58642b137c7661f11ca5fae8521550e75f9b52eaab60d57edabe8dce792bd2"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 812,
+      "sha256": "6caf9abbd0fe9f1c463830de1f835a7b7bd6505ea88250fdf4ecdbefb89275db"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615294,
+      "sha256": "91247601f1a386a0648cbbeee49e7fbfb3305b19f87e2a28fa39e95f22fc78d3"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3231,
+      "sha256": "3dce7e69ec3c389dc0d963e71aa5d723eb0d2da7c489f1cff81e7e60a6b8aeca"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 542912,
+      "sha256": "2bfab1c5992faec85d6ef7a6a189dad8474c5b52c1fe7b51f7dc2ec0aec2d3f0"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3550890,
+      "sha256": "0a4cb58423a4ac0cb830e700f77eeae15f72c1ebe7358f92a68ef652a3e23bbc"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 813,
+      "sha256": "9d90555777a49689b8cbb55dbbbf70828f32ef65723ed705a62cb0ee0075179a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1405316,
+      "sha256": "80d3e74ca2619fb9c5bb3ba0cce67100c96eafab198648674ce401e674a7cde9"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3241,
+      "sha256": "4e33b7cbb8b3058df8d6724a86898ad07094ce0bb5face75e7119428ed06f3c9"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584584,
+      "sha256": "acf1f18d69d0c18d36482feea2ba59642875231b5fd17aeabdbc9f8b328c56e5"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765569,
+      "sha256": "8ff71ed6473c6d003b702ac3c6e48c820771052e9e3b6cee5324cfdf684091a4"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 819,
+      "sha256": "b32a28159016186e719e1c02e3bcde379d683bf1693bf889c03766f39aa7bd09"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615303,
+      "sha256": "779fe371d23a1d15e20f837bf78b6a4ed5efe8ab41fb2a0256c4d77449bcb644"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3253,
+      "sha256": "93c16db4c55f99c20f9e55edd12a56a4bb84c2d29c84370ee1c85b979a663e7e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584587,
+      "sha256": "d6315d2224f3c33d3c58a761e17c7c5fe5bc402f6ffa4d46e92d89b114ae3aa0"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765574,
+      "sha256": "9ce2037c688db14eb32514337fc23c26e2db88071401e8a31257886e96d9e000"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 818,
+      "sha256": "97060f6e3f661da758f650034bdca5e6e45650bedf935780db40a4494fce19c1"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615306,
+      "sha256": "a57fb9974d33f0f8f579701ea1bb78be65953c79fd052c2e93aff68eb8a2a7f3"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3240,
+      "sha256": "52200f465ad3b6c28ab76ecec5458c9f1fd4edf2fc3d1ad1d21ba78387211224"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 265287,
+      "sha256": "07d1a5da7c21c594f936044be2c5dc32453dd7eb94026d3a69527e956fe7babf"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 2219358,
+      "sha256": "eeeba28f5fd5be4a69db600191fee28343eecde086c691f53d71c6468f9d6f70"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 817,
+      "sha256": "78102826d642f19f558e39af5a46e0613ddc62ca947fbcd73dbed1eb5b687fde"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 888767,
+      "sha256": "b465dcb576c59ff76ae5e64bef9aa5a62ab48e16d19fc8c571da6a455cc22a52"
+    },
+    "docs/development/settlement-v3/campaign-r1/P12-S7-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3264,
+      "sha256": "c57633f19e81afd6b5b5dea3de246400d3734f2121bd457b083e59613a7c29a0"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254620,
+      "sha256": "0556b5f33ee81b0ef2901b098af3292870f2d6069b7f34d01ed8782f3eedab48"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217503,
+      "sha256": "0f9b8840056c0cfda26cf13dfa1f037715242e9c19eab36806bb8119eb30c6ea"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 751,
+      "sha256": "2e641ee8196490c4a58b25f21a51adadf644ce262679d5595d324870a088539a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551865,
+      "sha256": "1ac1314ce28803afffc043c3aafbf79da8e2712c49f2589abd43d06f1689890a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3253,
+      "sha256": "8af4a3aeeddeef5d28ce187df2e12444d6350cdff13a664213ecd8112074406c"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254614,
+      "sha256": "98f5ec0387988cd878749f0c5f965524377d0003d61b810427ad8f75e0920285"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217487,
+      "sha256": "197d87c42641213eab57a020fc2228e354f4ef61b298b137a402d0ac9ab2a8f9"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 745,
+      "sha256": "1b97682c666a5e7f816bb6cbf730fe4a3cc0f75b0ddfc97ad616457dd0ea0454"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551845,
+      "sha256": "93b6b3eb49f92f68f1dce2976733525a8bd6f01f761d383d319bf356bbf2408a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3216,
+      "sha256": "c309db373bf13f6ed8d4012c780ee861deec0ce929813e54ec9a479ca0546492"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 241270,
+      "sha256": "189b24f5a51dbd9ed36e9b58d3a0a4ba4f097264ed38e421b909a9a26a831754"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1154835,
+      "sha256": "e2f2830b49b554da708d3c29032a59fe717bd0ad6573543e2a841e377957cb1a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 747,
+      "sha256": "9720c7af609b7f21703f6fa6829a11d2123cf32844cd7074cafe8e85df75fdd2"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 491766,
+      "sha256": "7ffc51a89df3c3be974582c40ef7bd1127f0c6bbf53f1057b19bbed53cdea993"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3227,
+      "sha256": "1b8b9ce080a1c3e3a688f6386284da281e500944340126de92a83b661d3ba934"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254620,
+      "sha256": "d83410780c84e6555000e91f61b8eb0f6f8a9020001c0ed46cfaa2aaded3a9e0"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217499,
+      "sha256": "ff631cc53c549135704983b6ac01f099c911d049f0ee6fffb3685c148f1676bf"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 748,
+      "sha256": "37681197da5c8e286aeffc081df115f07f6e1a55871fd655538152cf8b7bb3fc"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551856,
+      "sha256": "57a7050e3dbba7853d00198a311b875439aeac1459a0d19d5839f3fcec4b6ff4"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3240,
+      "sha256": "faf2ee5446116d03ffa9d5be57b6b63701a5ba5df36ccd4a3e2f4d457560a1ed"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254621,
+      "sha256": "ad61d3b41582d514702d393278b78eb7a92f9f8e99e23cc07b6483d607e20faa"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217499,
+      "sha256": "3e37358adb902e0021c37d73e7ea7d20f67cee700789c9b62de650e378ac5714"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 749,
+      "sha256": "9d5a8df5b169ef61c4d7b313328a1d449eb99a71352d13724daf7ad323c4dc87"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551862,
+      "sha256": "a2031d522169f13296631c6ce4bfa13ec7b02e4001294eb624af766df84eafec"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3230,
+      "sha256": "62ac98cfcf6270381e1282f44281423a9d70e4586127b4a82f67e782fd8e39ea"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 112586,
+      "sha256": "9675794236ab4bca7eb22fba4c8bc715eb2aa2cffc74cec19750552cc9fa8669"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 685044,
+      "sha256": "8ab1ebb7475f85fe5116e22fdaea0b13d40ef00065c9355c7a7d088276949043"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 749,
+      "sha256": "3a39124ac8c64dc514e0aa50b4bfa04ea650d6d9cb06e04f3436640b50564b40"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 347093,
+      "sha256": "82baa6c11ef2382d6a39b8f4f387baf7255ee3cc8292318f4402152e3dbf10a4"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S1-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3253,
+      "sha256": "36dfe8674c5e6476acf60b62000b5ca38923229df3dd8cadf9786b8499798d7f"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250358,
+      "sha256": "91dda7af9ab3b0fc908ca5f4aa70a61097fd04a8189c77e2b938121c1becabed"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172739,
+      "sha256": "9e5f8762a3aea93f18d6f8b255a40662a8f339d97315ad0aea99abe8597072c5"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 740,
+      "sha256": "68a1d80a810dd4a9d4ae6c0d3253a5d4404b59a0ea5f04463ff977b3d1759208"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524356,
+      "sha256": "f819f553b443eb1fbeb51809113afed4d6afdcd04b251a8d462071115d03b90a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3265,
+      "sha256": "9104d5165639ab2f14ab5c82c2810cf29ceaa1a1fcb86ff887facd8667c1d9dd"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250352,
+      "sha256": "378459deb84014ef999a78480dfe999d72455e396505c0b2304372e3852be370"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172727,
+      "sha256": "013c8a7c20682f488802704201100557697108290999332ebfbc7945c1033c72"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 731,
+      "sha256": "4a9dbe6f5811316bdef6ce8c7c71aa9adee6898623d95cf64e5fa8ffc49c6e87"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524339,
+      "sha256": "b45f85fed8f5eb2757c2e911871f8f2f7ed65eba9fcc507e54ab17d099b54d64"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3230,
+      "sha256": "835b8eb8162fa9fa9ff201cdee2fa9b87f59fbc00fc2324a80916a2b83417c8c"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 238657,
+      "sha256": "eddeebb20c3f8de67b9ab89fd16bb4e03c0a53239310cb30129eaad76d3a36d4"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1134048,
+      "sha256": "d8aa4c5d04ab1bdc84afdd2e4ec9ce7a36a27d039db9b91c7a5223956a6cacce"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 736,
+      "sha256": "adb0fe9c99c6cc03e6e0f7d29879aeb4573d5b9962fa1cf6800020c1b3412bf8"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 480246,
+      "sha256": "620f7ab5a87e6f3a232c2dda525b9e50098893afa1f090a286e73bd824aa8c43"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3240,
+      "sha256": "78568b5b42b0ad7a4d79fd4681da92a107037841effe10f7cf3a7de4e30d6dd0"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250357,
+      "sha256": "18a65ed76a0081b84bca9771c9a4ea0fd6c8d8a60b0834889f01cfa3fb3bfdd1"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172736,
+      "sha256": "7dfa098ef80a257dec274ce42b1b6e96aeafc311fa0f155b4dd0fd29ad989941"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 739,
+      "sha256": "184d525624b4d1b0f10f2594a7e8430a1b79da39f93a4f6c95ea755cfea63080"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524348,
+      "sha256": "168d65caf2b9a8839b4e2206a3ec084698046378c1528e8db1afac96e987fc28"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3252,
+      "sha256": "0b5df4250b58b16f6bdce2250114d58bc0f2ff93d46b1dbcdc0d7887cab24d68"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250358,
+      "sha256": "777f82e6b84875896baa6da1b286ddf8bfdb1da2d3d184581f0cffd3b7663b95"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172736,
+      "sha256": "59591388d4326e5bb36679e82231e8a5b84c5ed93ca951a2fb2c4c589b4e65fc"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 737,
+      "sha256": "15144cf651b0d2a68bca5198ea6dd4934925485e5b384ff1c18b652c36cb8ae0"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524351,
+      "sha256": "e073a269e3a9157ff290c9eac39fdd75ff7370201259149f2322dcb4db71e682"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3240,
+      "sha256": "d81f0707aaae0f5552ec2d4e3bf7ddcc98c3a34c13e3e40f750bf871a0f525c1"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 118185,
+      "sha256": "76ac57149b0b464d4e24beeecd932003ca0652b48a2ab9468fb028325f98bffe"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 713734,
+      "sha256": "7c957ca4b7c195a22f27e6d2ff1ea95c34434ffe1481e1d748d5f1e03aa3f043"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 737,
+      "sha256": "456947d79db0020ed02923f590f64da6a4f670147588aeae77ca77620c0892bc"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 348388,
+      "sha256": "339cb390c68a8483f8d83d0c576da41259aedb52ccff3ef06f8d1f51c4c0054e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S42-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3264,
+      "sha256": "c25fe5d0e145fe47a7ba644cd0ff3df44772ca02697bd1e443920b5f080961d4"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249316,
+      "sha256": "82841ef644386ad92d31425793ab5afac54f4cf0af4120abad86aa6eb9d24c1f"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143413,
+      "sha256": "2c516786f491e6df7c2a33d8ea75a009f1909472fd1cb3cc6cabec3159826c3f"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 747,
+      "sha256": "fc661aa8cd1aedf2700f69d488b246602400e9903438c373e3a6028d4c7ea59c"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512381,
+      "sha256": "502e63a238639bd0ea258241bfb3dbc4a2f937fe0f9f288d65dca2182c3f2761"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3253,
+      "sha256": "f023a0dcdbaf7fedab42c4eec0f20a46b9f7e7638cb9f7386774df966cf232f7"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249311,
+      "sha256": "be9f0df2f4d159538240e0194b1a9feb1a193987ba0f207f23381100d7e4133b"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143408,
+      "sha256": "1d0172bc7a1fd8330fdc363aeea09c3a68eeef42d2c67c65708ac375d49c5f8b"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 742,
+      "sha256": "6553632b698a04f69171c57158a8e424b301b2240f954c7111b560faa89aa9c3"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512371,
+      "sha256": "f6bd8232cd58e2860b32fddc6e8ed00f5c778071d8c430e69c1a43e9ebb7403d"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3217,
+      "sha256": "19933a28ef42f1b51958e05ccc00c14f25500ee9371419edcdbda6815995acce"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 235580,
+      "sha256": "8eff53711376e44c4a13190daecd171edc0964292e68f5fd714e47a4003e2488"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1098115,
+      "sha256": "2a90428416190a478b2fb637933850898c9961cc2232755e9c03085e7cc740dd"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 744,
+      "sha256": "e65ca043439a6e1df4596d1d4f1b1d2a2ed97fe58327cdd5d5aa78523b317c36"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 465420,
+      "sha256": "cc7b9e5dc296b65a71d5750ed45017d3f26032565ee9ada2eaa894a3e1de262a"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3230,
+      "sha256": "ef788047b04d7cd549d7eaf0dae00395171b8b900fe7bbe541fd3a1be6a2224c"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249315,
+      "sha256": "0055b0a6273ba9563b972390bdee04e713fa5a995b5c6042e73675e0fb8ae477"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143410,
+      "sha256": "63be1a21d1c65d7871181589d7a211d00bd877d18ef268b6a1389ccc171a52d6"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 743,
+      "sha256": "3839bdfc88e8d8ced3573549408539c5ef970f7956098b63664a74fb390e9592"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512384,
+      "sha256": "ee24eea60d6b1e9dc410fbf4056ddb481283a8355f025ab9f206c0ab509492f3"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3241,
+      "sha256": "73b04195f18b468f852cff107c427082b680bac49f76a462d8e68a5e99431b20"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249318,
+      "sha256": "b044153c5139d586d8d3f225495396578ee9f9d587dd721ed7af560dbeaa9f1b"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143413,
+      "sha256": "056d2fd26897605c8f4da0eefd1219e7d4182e0b23103dc2ec9549ee301a043f"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 748,
+      "sha256": "f26170bcbe90d79143721cee35a2e74bf5a3b4fd634271a1187975313711fd70"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512386,
+      "sha256": "1e592dc8fb7553a7d201ac178eddd65baa88286d5faef5de4cb5f1c4893d8cb6"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3230,
+      "sha256": "7d00961fa2fe7e4cb80136bc134e1cb570fe68e252988d0b683ce7d28bf7dead"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 107397,
+      "sha256": "fdd9a0fea17b63de779f58fc3cd8866a093a1cd2e61f21aa331e975d8ff29729"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 673530,
+      "sha256": "4c14fbc0d34bab2c76c2705d64cf82a1731f9a9478efe3baf80718cc70ce268e"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 743,
+      "sha256": "c656b7047f7aa9b6c4b1efb83dc1f694bfea8530d9d649643b78915cfc96c105"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 336082,
+      "sha256": "2260d9bebb4cf09a4897007b78b73b78abcae644bd58aff1198e3007ca5e6847"
+    },
+    "docs/development/settlement-v3/campaign-r1/P8-S7-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3252,
+      "sha256": "bdcc26e8213ec8545d7535f444a97425e7bfe4eb8988782d9aa059e223bc4c02"
+    },
+    "docs/development/settlement-v3/campaign-r1/receipt.json": {
+      "mode": "raw",
+      "bytes": 135041,
+      "sha256": "ad7d20717f7005f3c691384acf59198596d069c5fae96ed20d498ed4496a7c24"
+    },
+    "docs/development/settlement-v3/campaign-r1/registration.json": {
+      "mode": "raw",
+      "bytes": 413,
+      "sha256": "04e24c22a912bac1c42ed079af53f95c14bb44ed2bf0efd65c26a4d5ffc7e58b"
+    },
+    "docs/development/settlement-v3/campaign/FAILED.json": {
+      "mode": "raw",
+      "bytes": 156,
+      "sha256": "f725c85bde30e84f81ca8be6c31cc59ab21e38d59a4a887e8827007bdd059cd8"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587128,
+      "sha256": "fd0b3f1ac0c7abe8a0551f2bdaa2014748aed647745e0d07891de9b717bed6fb"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707036,
+      "sha256": "b1b8c0523bf35ad6e841a86743c7ccd6d1f15bfc6ab5ffa0790e0cfc2e2b3ef9"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 828,
+      "sha256": "a50f1bd2619fba411280ae4657a815bbd3e7436c742449d94f5335ffd3c04f1e"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596814,
+      "sha256": "8bd2310ead2dbcdb6a0baea0e50f3f82599851defdf5598435fb3cc291f6c72a"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3055,
+      "sha256": "0c28f0b35f0c5cf0573789223cd068af2fd8b7eebd7013ad970b33e7af52d54f"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587122,
+      "sha256": "c97da32e57cb9ba0ac408076e621c8b07ad2b24cb074cece54a8c0fea7bab683"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707018,
+      "sha256": "32a27e6419bcd017a3eaaf638565d2b558c500155ca7c1c6f686a12fbdcd5de8"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 818,
+      "sha256": "a1247f0b6acb54c4c43ae66f7d2fbe1dc8d2616721b14cca309a0f8f49f82966"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596797,
+      "sha256": "b93561b45251c0432a8d182a7dc6ec801981237acf704d8336f1399c3a293430"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3021,
+      "sha256": "b6267e1c9bff3c845a2fda2565169c9d5f939ac17dac59ce2a8f39a48358b695"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 544829,
+      "sha256": "0302c9708b4a60831398ea67f9491b6691f111e1fac8dab21b2fe2eee77e012e"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3545399,
+      "sha256": "51682ad9a783f6ae884d103b6e43da4afb77bcf6802160655ece3485072fe74b"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 823,
+      "sha256": "79b1d47b15bc2b5ee5a33f50c41d1a46f414166e6a885861aeb3a7209d5c428a"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1407053,
+      "sha256": "4ab183b74d7b783de931563f67ad2e7034c2fdd262c223c486ca405ab9062713"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3031,
+      "sha256": "37bc2bbfe5efbe9a6f8b04d181c73d146abb18624c490f8be5319ef8d9a7df8c"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587128,
+      "sha256": "f904636d238b93daa66be2817d6eb6436b5efa660f76f58f03fd6ddd97fdd9c2"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707031,
+      "sha256": "352bcc7a859eff4e11a23248ef4c87c6d8328244183a38d01d1ba1f05de06b98"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 824,
+      "sha256": "ce25557d05f704a9f30ad93796e50ff608d25f46737734589932c16954b1340e"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596811,
+      "sha256": "38dcea284f54c2c9d543df3e227733662f791cfa6a093be01acc311c10676a9a"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3043,
+      "sha256": "6854b764a94cb0da97e9f6809283c23c348e9414317f6fd3fdef576adea83bf0"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 587129,
+      "sha256": "4a504ca8af7a31497dcd3572c2645011c32c0c0a057571b878f5afa4ef38e91d"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3707032,
+      "sha256": "46267a1286e8bb337844be75e6a657501ea536fdcbb17ad2a49535c8eccf1f92"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 828,
+      "sha256": "43652ef3bb54e69055491626a2c2c507aee801560976c4b98cc93399ab52f5ba"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1596809,
+      "sha256": "77ff4435bda79811ef3157ff6cc80a7284551f790f33dbbfb94bfe42d861cce6"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3033,
+      "sha256": "2157a5e1501ca407e46eee11f5717452ea06969fc8a5d6a22f9d30535465c030"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 287331,
+      "sha256": "6262997208754c18af0f9367db4879dae5b4da19954625f1fc318f98c9eaa135"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 2192312,
+      "sha256": "69b2e6013b1443671054cb3c3dc21c41711f4b6744877129d1d99f8fbbec6bb2"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 820,
+      "sha256": "b9f327a5d7534687f93b417ee4a8e887fc6b8c058e539cc82592f4a042146eba"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 821815,
+      "sha256": "ee06d3b07e319c4841d67f1c75b2dc4c749b031444d2870355df466af8b9c191"
+    },
+    "docs/development/settlement-v3/campaign/P12-S1-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3055,
+      "sha256": "9e3fe9092700218c7195f1184c349a0e79ea6fcbb27391da081a1cd5bf763514"
+    },
+    "docs/development/settlement-v3/campaign/P12-S42-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 575591,
+      "sha256": "cddf9691893bea0e27bd2a7ceb3cd70fb226c38d868c318b124688f8b3a7e345"
+    },
+    "docs/development/settlement-v3/campaign/P12-S42-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3609808,
+      "sha256": "85ad7982a99101d77ae1fead648f2d29688de3e3b5d1a15321d3b3c3d0bbf207"
+    },
+    "docs/development/settlement-v3/campaign/P12-S42-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 804,
+      "sha256": "4c9fe80720d16342e8227398efc78eb4d77723e11b1d1af1b561b194855da899"
+    },
+    "docs/development/settlement-v3/campaign/P12-S42-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1526752,
+      "sha256": "801f54896c0090d7f8ddf628a38e14f2b6f3022e6b5963d23cd771752b0e4fa1"
+    },
+    "docs/development/settlement-v3/campaign/P12-S42-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3033,
+      "sha256": "758c9e26539c3d92d3497688056e124f9ec5cf3f0c5841572aab439ef4938068"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584586,
+      "sha256": "645b745f05118d188103b0f68ce1e9467c3652604828a0ad013a84d26c53e2bd"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765581,
+      "sha256": "90e2d656972c894a62a347c795793efe159f8eba486beebd5e0261738a70f568"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 819,
+      "sha256": "490826fc1d7e5880c09303d2dcd20574bbb9a20d4eb297ff144d2cc5b644ed51"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615306,
+      "sha256": "cd2ace33c0475e37e5a0e6d589c322409296718810c133e2db8bc9657d3e1b3a"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3055,
+      "sha256": "10c5f7b2a4bd6c79f2c8b887f9aadadf83f07a90e84d0aad8eb92b995a05d91d"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584581,
+      "sha256": "c66c435b305153b1586404eb4bc9471a7b8eb63bcda57f6d7f1f55d05ab6fc95"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765573,
+      "sha256": "0e58642b137c7661f11ca5fae8521550e75f9b52eaab60d57edabe8dce792bd2"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 812,
+      "sha256": "6caf9abbd0fe9f1c463830de1f835a7b7bd6505ea88250fdf4ecdbefb89275db"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615294,
+      "sha256": "91247601f1a386a0648cbbeee49e7fbfb3305b19f87e2a28fa39e95f22fc78d3"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3021,
+      "sha256": "96ee63853e20530a75ba9327489f7c7506d62efb92e8c9a1dedf14618e844e85"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 542912,
+      "sha256": "2bfab1c5992faec85d6ef7a6a189dad8474c5b52c1fe7b51f7dc2ec0aec2d3f0"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3550890,
+      "sha256": "0a4cb58423a4ac0cb830e700f77eeae15f72c1ebe7358f92a68ef652a3e23bbc"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 813,
+      "sha256": "9d90555777a49689b8cbb55dbbbf70828f32ef65723ed705a62cb0ee0075179a"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1405316,
+      "sha256": "80d3e74ca2619fb9c5bb3ba0cce67100c96eafab198648674ce401e674a7cde9"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3033,
+      "sha256": "173c37953c6b6997b44706593865dbe1fed691a14b96197526bcd9bc13eb8c27"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 584584,
+      "sha256": "acf1f18d69d0c18d36482feea2ba59642875231b5fd17aeabdbc9f8b328c56e5"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 3765569,
+      "sha256": "8ff71ed6473c6d003b702ac3c6e48c820771052e9e3b6cee5324cfdf684091a4"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 819,
+      "sha256": "b32a28159016186e719e1c02e3bcde379d683bf1693bf889c03766f39aa7bd09"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615303,
+      "sha256": "779fe371d23a1d15e20f837bf78b6a4ed5efe8ab41fb2a0256c4d77449bcb644"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3043,
+      "sha256": "9e2903c3fa1c1c9fcc3bf467bb18608210d49b72965caad6ab39e8de2ce62c5f"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 818,
+      "sha256": "97060f6e3f661da758f650034bdca5e6e45650bedf935780db40a4494fce19c1"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 1615306,
+      "sha256": "a57fb9974d33f0f8f579701ea1bb78be65953c79fd052c2e93aff68eb8a2a7f3"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 265287,
+      "sha256": "07d1a5da7c21c594f936044be2c5dc32453dd7eb94026d3a69527e956fe7babf"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 2219358,
+      "sha256": "eeeba28f5fd5be4a69db600191fee28343eecde086c691f53d71c6468f9d6f70"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 817,
+      "sha256": "78102826d642f19f558e39af5a46e0613ddc62ca947fbcd73dbed1eb5b687fde"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 888767,
+      "sha256": "b465dcb576c59ff76ae5e64bef9aa5a62ab48e16d19fc8c571da6a455cc22a52"
+    },
+    "docs/development/settlement-v3/campaign/P12-S7-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3055,
+      "sha256": "6e7fedf2bee7a002d5abc89732119d37ebec0ea484e1c16f83ec42598878b9d2"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254620,
+      "sha256": "0556b5f33ee81b0ef2901b098af3292870f2d6069b7f34d01ed8782f3eedab48"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217503,
+      "sha256": "0f9b8840056c0cfda26cf13dfa1f037715242e9c19eab36806bb8119eb30c6ea"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 751,
+      "sha256": "2e641ee8196490c4a58b25f21a51adadf644ce262679d5595d324870a088539a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551865,
+      "sha256": "1ac1314ce28803afffc043c3aafbf79da8e2712c49f2589abd43d06f1689890a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3044,
+      "sha256": "87850812691f4a69b90f84da1b3cfbf005296e9908c370efd72e8c984c8f2f48"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254614,
+      "sha256": "98f5ec0387988cd878749f0c5f965524377d0003d61b810427ad8f75e0920285"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217487,
+      "sha256": "197d87c42641213eab57a020fc2228e354f4ef61b298b137a402d0ac9ab2a8f9"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 745,
+      "sha256": "1b97682c666a5e7f816bb6cbf730fe4a3cc0f75b0ddfc97ad616457dd0ea0454"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551845,
+      "sha256": "93b6b3eb49f92f68f1dce2976733525a8bd6f01f761d383d319bf356bbf2408a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3009,
+      "sha256": "abc57451b1e02b78d6cda168e93e4a0edde44017e002f81085fb12d7dd403f5d"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 241270,
+      "sha256": "189b24f5a51dbd9ed36e9b58d3a0a4ba4f097264ed38e421b909a9a26a831754"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1154835,
+      "sha256": "e2f2830b49b554da708d3c29032a59fe717bd0ad6573543e2a841e377957cb1a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 747,
+      "sha256": "9720c7af609b7f21703f6fa6829a11d2123cf32844cd7074cafe8e85df75fdd2"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 491766,
+      "sha256": "7ffc51a89df3c3be974582c40ef7bd1127f0c6bbf53f1057b19bbed53cdea993"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3020,
+      "sha256": "7032a21c02c946bfec111aadcdee8a3c51a1d259b4235c2b838f030c1f4339e5"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254620,
+      "sha256": "d83410780c84e6555000e91f61b8eb0f6f8a9020001c0ed46cfaa2aaded3a9e0"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217499,
+      "sha256": "ff631cc53c549135704983b6ac01f099c911d049f0ee6fffb3685c148f1676bf"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 748,
+      "sha256": "37681197da5c8e286aeffc081df115f07f6e1a55871fd655538152cf8b7bb3fc"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551856,
+      "sha256": "57a7050e3dbba7853d00198a311b875439aeac1459a0d19d5839f3fcec4b6ff4"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3031,
+      "sha256": "57841662a33e8735c263a84fa170156506e2d0ef9ed9c4d25879bea2f5e0c64c"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 254621,
+      "sha256": "ad61d3b41582d514702d393278b78eb7a92f9f8e99e23cc07b6483d607e20faa"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1217499,
+      "sha256": "3e37358adb902e0021c37d73e7ea7d20f67cee700789c9b62de650e378ac5714"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 749,
+      "sha256": "9d5a8df5b169ef61c4d7b313328a1d449eb99a71352d13724daf7ad323c4dc87"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 551862,
+      "sha256": "a2031d522169f13296631c6ce4bfa13ec7b02e4001294eb624af766df84eafec"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3022,
+      "sha256": "7b78295d9b798b349308cd683de10f5bb5160782510b0080e39d062d6ef3e509"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 112586,
+      "sha256": "9675794236ab4bca7eb22fba4c8bc715eb2aa2cffc74cec19750552cc9fa8669"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 685044,
+      "sha256": "8ab1ebb7475f85fe5116e22fdaea0b13d40ef00065c9355c7a7d088276949043"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 749,
+      "sha256": "3a39124ac8c64dc514e0aa50b4bfa04ea650d6d9cb06e04f3436640b50564b40"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 347093,
+      "sha256": "82baa6c11ef2382d6a39b8f4f387baf7255ee3cc8292318f4402152e3dbf10a4"
+    },
+    "docs/development/settlement-v3/campaign/P8-S1-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3040,
+      "sha256": "2756bbfc2e4986865bdc6ea5af99d7b95a6c3fd58c4d654661098a51fea16857"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250358,
+      "sha256": "91dda7af9ab3b0fc908ca5f4aa70a61097fd04a8189c77e2b938121c1becabed"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172739,
+      "sha256": "9e5f8762a3aea93f18d6f8b255a40662a8f339d97315ad0aea99abe8597072c5"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 740,
+      "sha256": "68a1d80a810dd4a9d4ae6c0d3253a5d4404b59a0ea5f04463ff977b3d1759208"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524356,
+      "sha256": "f819f553b443eb1fbeb51809113afed4d6afdcd04b251a8d462071115d03b90a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3054,
+      "sha256": "db57247646370635c46057f4d88cb85960d5795cdd67fbb42cdf40542ee96304"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250352,
+      "sha256": "378459deb84014ef999a78480dfe999d72455e396505c0b2304372e3852be370"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172727,
+      "sha256": "013c8a7c20682f488802704201100557697108290999332ebfbc7945c1033c72"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 731,
+      "sha256": "4a9dbe6f5811316bdef6ce8c7c71aa9adee6898623d95cf64e5fa8ffc49c6e87"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524339,
+      "sha256": "b45f85fed8f5eb2757c2e911871f8f2f7ed65eba9fcc507e54ab17d099b54d64"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3022,
+      "sha256": "f16232d3e086af147b0ea4163554be363903fed404a5cc679a6a5043d54bcc26"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 238657,
+      "sha256": "eddeebb20c3f8de67b9ab89fd16bb4e03c0a53239310cb30129eaad76d3a36d4"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1134048,
+      "sha256": "d8aa4c5d04ab1bdc84afdd2e4ec9ce7a36a27d039db9b91c7a5223956a6cacce"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 736,
+      "sha256": "adb0fe9c99c6cc03e6e0f7d29879aeb4573d5b9962fa1cf6800020c1b3412bf8"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 480246,
+      "sha256": "620f7ab5a87e6f3a232c2dda525b9e50098893afa1f090a286e73bd824aa8c43"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3031,
+      "sha256": "efff44fe553330a3f215f98f85a8844c2d76724da74f63b193c7943fea470853"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250357,
+      "sha256": "18a65ed76a0081b84bca9771c9a4ea0fd6c8d8a60b0834889f01cfa3fb3bfdd1"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172736,
+      "sha256": "7dfa098ef80a257dec274ce42b1b6e96aeafc311fa0f155b4dd0fd29ad989941"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 739,
+      "sha256": "184d525624b4d1b0f10f2594a7e8430a1b79da39f93a4f6c95ea755cfea63080"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524348,
+      "sha256": "168d65caf2b9a8839b4e2206a3ec084698046378c1528e8db1afac96e987fc28"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3042,
+      "sha256": "ce2304b79804ebb40a85a05e1d514599abe2b7019d2924753014a6e83a18e3d8"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 250358,
+      "sha256": "777f82e6b84875896baa6da1b286ddf8bfdb1da2d3d184581f0cffd3b7663b95"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1172736,
+      "sha256": "59591388d4326e5bb36679e82231e8a5b84c5ed93ca951a2fb2c4c589b4e65fc"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 737,
+      "sha256": "15144cf651b0d2a68bca5198ea6dd4934925485e5b384ff1c18b652c36cb8ae0"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 524351,
+      "sha256": "e073a269e3a9157ff290c9eac39fdd75ff7370201259149f2322dcb4db71e682"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3031,
+      "sha256": "878794037dad4b216816a044bde5f1e2d8c5882bb58a49156c41a7289730676a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 118185,
+      "sha256": "76ac57149b0b464d4e24beeecd932003ca0652b48a2ab9468fb028325f98bffe"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 713734,
+      "sha256": "7c957ca4b7c195a22f27e6d2ff1ea95c34434ffe1481e1d748d5f1e03aa3f043"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 737,
+      "sha256": "456947d79db0020ed02923f590f64da6a4f670147588aeae77ca77620c0892bc"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 348388,
+      "sha256": "339cb390c68a8483f8d83d0c576da41259aedb52ccff3ef06f8d1f51c4c0054e"
+    },
+    "docs/development/settlement-v3/campaign/P8-S42-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3055,
+      "sha256": "938b79e3b0f647d93132a82c0ab86dd0a3fd34083862ff31df7fd32fbc0a66b7"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Exhausted-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249316,
+      "sha256": "82841ef644386ad92d31425793ab5afac54f4cf0af4120abad86aa6eb9d24c1f"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Exhausted-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143413,
+      "sha256": "2c516786f491e6df7c2a33d8ea75a009f1909472fd1cb3cc6cabec3159826c3f"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Exhausted-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 747,
+      "sha256": "fc661aa8cd1aedf2700f69d488b246602400e9903438c373e3a6028d4c7ea59c"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Exhausted-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512381,
+      "sha256": "502e63a238639bd0ea258241bfb3dbc4a2f937fe0f9f288d65dca2182c3f2761"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Exhausted-receipt.json": {
+      "mode": "raw",
+      "bytes": 3046,
+      "sha256": "fcf895e4cf858fceb8c79c5d9be73a3dab68f7e2b930880abfbf76b32e0a10c9"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Finite-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249311,
+      "sha256": "be9f0df2f4d159538240e0194b1a9feb1a193987ba0f207f23381100d7e4133b"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Finite-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143408,
+      "sha256": "1d0172bc7a1fd8330fdc363aeea09c3a68eeef42d2c67c65708ac375d49c5f8b"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Finite-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 742,
+      "sha256": "6553632b698a04f69171c57158a8e424b301b2240f954c7111b560faa89aa9c3"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Finite-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512371,
+      "sha256": "f6bd8232cd58e2860b32fddc6e8ed00f5c778071d8c430e69c1a43e9ebb7403d"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Finite-receipt.json": {
+      "mode": "raw",
+      "bytes": 3007,
+      "sha256": "42c275afaba75d34011fc5bd4e923a1f871456b4da3aa7bee7f651b89986ec64"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Limited-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 235580,
+      "sha256": "8eff53711376e44c4a13190daecd171edc0964292e68f5fd714e47a4003e2488"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Limited-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1098115,
+      "sha256": "2a90428416190a478b2fb637933850898c9961cc2232755e9c03085e7cc740dd"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Limited-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 744,
+      "sha256": "e65ca043439a6e1df4596d1d4f1b1d2a2ed97fe58327cdd5d5aa78523b317c36"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Limited-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 465420,
+      "sha256": "cc7b9e5dc296b65a71d5750ed45017d3f26032565ee9ada2eaa894a3e1de262a"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Limited-receipt.json": {
+      "mode": "raw",
+      "bytes": 3020,
+      "sha256": "9b6247c6d3a6af273290a2749460b3f510614deb8d44e2fac32360df9fb5b4b9"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoEnergy-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249315,
+      "sha256": "0055b0a6273ba9563b972390bdee04e713fa5a995b5c6042e73675e0fb8ae477"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoEnergy-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143410,
+      "sha256": "63be1a21d1c65d7871181589d7a211d00bd877d18ef268b6a1389ccc171a52d6"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoEnergy-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 743,
+      "sha256": "3839bdfc88e8d8ced3573549408539c5ef970f7956098b63664a74fb390e9592"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoEnergy-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512384,
+      "sha256": "ee24eea60d6b1e9dc410fbf4056ddb481283a8355f025ab9f206c0ab509492f3"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoEnergy-receipt.json": {
+      "mode": "raw",
+      "bytes": 3032,
+      "sha256": "54e3912c6b745b6e359f962f1f8bf85659030fde2ea9f466cd0cbefe2a040783"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoWater-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 249318,
+      "sha256": "b044153c5139d586d8d3f225495396578ee9f9d587dd721ed7af560dbeaa9f1b"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoWater-final.json.gz": {
+      "mode": "raw",
+      "bytes": 1143413,
+      "sha256": "056d2fd26897605c8f4da0eefd1219e7d4182e0b23103dc2ec9549ee301a043f"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoWater-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 748,
+      "sha256": "f26170bcbe90d79143721cee35a2e74bf5a3b4fd634271a1187975313711fd70"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoWater-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 512386,
+      "sha256": "1e592dc8fb7553a7d201ac178eddd65baa88286d5faef5de4cb5f1c4893d8cb6"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-NoWater-receipt.json": {
+      "mode": "raw",
+      "bytes": 3019,
+      "sha256": "e9078b59328044370b7425c8b27832813244433e2244a1447842b633715e74aa"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Renewable-analysis.json.gz": {
+      "mode": "raw",
+      "bytes": 107397,
+      "sha256": "fdd9a0fea17b63de779f58fc3cd8866a093a1cd2e61f21aa331e975d8ff29729"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Renewable-final.json.gz": {
+      "mode": "raw",
+      "bytes": 673530,
+      "sha256": "4c14fbc0d34bab2c76c2705d64cf82a1731f9a9478efe3baf80718cc70ce268e"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Renewable-initial.json.gz": {
+      "mode": "raw",
+      "bytes": 743,
+      "sha256": "c656b7047f7aa9b6c4b1efb83dc1f694bfea8530d9d649643b78915cfc96c105"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Renewable-middle.json.gz": {
+      "mode": "raw",
+      "bytes": 336082,
+      "sha256": "2260d9bebb4cf09a4897007b78b73b78abcae644bd58aff1198e3007ca5e6847"
+    },
+    "docs/development/settlement-v3/campaign/P8-S7-Renewable-receipt.json": {
+      "mode": "raw",
+      "bytes": 3044,
+      "sha256": "84dcc0473a030e8447a4353fe0dfa392fc1d613cf67f5e3f5d7887c7f2a81391"
+    },
+    "docs/development/settlement-v3/campaign/registration.json": {
+      "mode": "raw",
+      "bytes": 323,
+      "sha256": "0b703303deaf632723e6866c286bc7abeaa0e50781ce14ef58b79e1a1b53a015"
+    },
+    "docs/development/settlement-v3/checkpoint.md": {
+      "mode": "lf",
+      "bytes": 3771,
+      "sha256": "7301edae8b96c9b03ca42e75273fe05d3f4d05be316dd7d2e6bf4f19df4a453c"
+    },
+    "docs/development/settlement-v3/delivery-custody.json": {
+      "mode": "raw",
+      "bytes": 3299,
+      "sha256": "a17211a7311d0ff39e36d32afe7951d412e2c4b210aa3e61fc97812d06e330f6"
+    },
+    "docs/development/settlement-v3/findings.json": {
+      "mode": "raw",
+      "bytes": 386469,
+      "sha256": "2e20362824e3dfac39df76b996fbf7e35e2174eb0d5da1a4db201ec5f4de793a"
+    },
+    "docs/development/settlement-v3/life-network.json": {
+      "mode": "raw",
+      "bytes": 19028260,
+      "sha256": "c00006e526f15823898e1de90a5ab93b1fd186f0f54557515e1660c719ad0726"
+    },
+    "docs/development/settlement-v3/material-summary.json": {
+      "mode": "raw",
+      "bytes": 154272,
+      "sha256": "60a69a43ca4ee1e3523fba9464bd0462e07fb861e9b763d12cafef74518b7831"
+    },
+    "docs/development/settlement-v3/matrix.json": {
+      "mode": "raw",
+      "bytes": 14069,
+      "sha256": "6d6d5876f84ab3db276bcf35307ac484ae8d78e17a978adc4e444d49f2e68bf6"
+    },
+    "docs/development/settlement-v3/operational-r1.md": {
+      "mode": "lf",
+      "bytes": 2910,
+      "sha256": "adceb97e7117ef6da8479d1ea898e7cd439be74a4ed7e70ca9db7a7af62165b4"
+    },
+    "docs/development/settlement-v3/original-source.json": {
+      "mode": "raw",
+      "bytes": 984,
+      "sha256": "a542b7bfb3f9f9d6d89d36846f490a92739f055f7657d89cad8e37f6325d1dbd"
+    },
+    "docs/development/settlement-v3/qualification.json": {
+      "mode": "raw",
+      "bytes": 1332,
+      "sha256": "c622c87f5f8003da5067f9958d508722f7b8f60bed7d485a5e42aff532eba083"
+    },
+    "docs/development/settlement-v3/r1-freeze.json": {
+      "mode": "raw",
+      "bytes": 665,
+      "sha256": "26ffb2bd18357f29b15e526297415d0098d7e3b213b17e8b5396ba1f7681a9fc"
+    },
+    "docs/development/settlement-v3/r1-qualification.json": {
+      "mode": "raw",
+      "bytes": 3766,
+      "sha256": "11b4dbf4bbd399c3f142ef0a83b64715fcd83bca257789198471cbe9cfc1883f"
+    },
+    "docs/development/settlement-v3/runtime-freeze.json": {
+      "mode": "raw",
+      "bytes": 2698,
+      "sha256": "a7433a0c865c5b9ff5c6d4b3dfede7ca28c693776a6491232131b4faed731bb6"
+    },
+    "docs/development/settlement-v3/transport.json": {
+      "mode": "raw",
+      "bytes": 3136,
+      "sha256": "a0655282ce946ad585ed57c0eb61a6049cfe20223d972d47b78c61d663e1a907"
+    },
+    "docs/development/settlement-v3/verification.json": {
+      "mode": "raw",
+      "bytes": 13185,
+      "sha256": "d66d8f2782fecae3108c08a85b0184d0b986346eb434ffb1c0ed4272b8e141c1"
+    },
+    "docs/development/storage-maintenance.md": {
+      "mode": "lf",
+      "bytes": 23885,
+      "sha256": "69dac6f859f00399799ba61242ee50d7ba8deb2f72a52cc536b4d4a8c3c123c2"
+    },
+    "docs/simulation/EXPERIMENT_HISTORY.md": {
+      "mode": "lf",
+      "bytes": 39128,
+      "sha256": "7314c49ed6ff979240f1cc9359334831c041053c0877b567fbb9c9cec5780b51"
+    },
+    "products/settlement-renewal/Cargo.lock": {
+      "mode": "lf",
+      "bytes": 25687,
+      "sha256": "3b5baa87d1c2373a02c30228c39a3f7f1763b0fb6195aeb0e9fd79051cc2fd05"
+    },
+    "products/settlement-renewal/Cargo.toml": {
+      "mode": "lf",
+      "bytes": 341,
+      "sha256": "1acce072c6ebcb78c00d6c3d30d0617bdaf4109d1b485163da83f22ff1105016"
+    },
+    "products/settlement-renewal/README.md": {
+      "mode": "lf",
+      "bytes": 3239,
+      "sha256": "efdfe32a670ebd0e8e4017874b20c6f74fe7ccc1e527dafec139a8ba7ef8f461"
+    },
+    "products/settlement-renewal/build.rs": {
+      "mode": "lf",
+      "bytes": 748,
+      "sha256": "9c1b42aa9832525e3c3ed8be49d9d88dc266b00d0754b9f7a64dbf6b40c6f22d"
+    },
+    "products/settlement-renewal/generate.py": {
+      "mode": "lf",
+      "bytes": 4288,
+      "sha256": "dd490b9294bebec84059fb48bc9c87eae3b54caf9a7bdf01ef71c6f1d987305f"
+    },
+    "products/settlement-renewal/src/ecology.rs": {
+      "mode": "lf",
+      "bytes": 9754,
+      "sha256": "5425201db5b9104dcd79d8014452a3ec327aaa7e2ac0eb542fa7cc5c82ae7070"
+    },
+    "products/settlement-renewal/src/lib.rs": {
+      "mode": "lf",
+      "bytes": 132,
+      "sha256": "50fb0b2ac7edc2482f2e1cd5805f061f4ac2bd68059c090d88fa1dcdb071a149"
+    },
+    "products/settlement-renewal/src/main.rs": {
+      "mode": "lf",
+      "bytes": 5574,
+      "sha256": "3b9941e13c79f4b29baa217aa2580c5fa18e5e2cb6ae9c2bcaa56980d6f76518"
+    },
+    "products/settlement-renewal/src/privacy_tests.rs": {
+      "mode": "lf",
+      "bytes": 765,
+      "sha256": "648cdb59785f7412f7f8c66236f7e77c1de75c3bc177ba073124d62a5c21cc45"
+    },
+    "products/settlement-renewal/tests/renewal.rs": {
+      "mode": "lf",
+      "bytes": 5747,
+      "sha256": "401422942b37fff9145c2eadf2d37b7827514536dcd15a9185ff3d6c935661d4"
+    },
+    "tools/settlement-renewal-r1/life_network.py": {
+      "mode": "lf",
+      "bytes": 2009,
+      "sha256": "13157a08c84b5a7238edf5d92531681b953d29574eac5dd06033497185bfbb98"
+    },
+    "tools/settlement-renewal-r1/material_summary.py": {
+      "mode": "lf",
+      "bytes": 3256,
+      "sha256": "49abd827c22767ee6e8214d460f819b806fc74e4e8a12dfac0b3706154c9290e"
+    },
+    "tools/settlement-renewal-r1/qualify.py": {
+      "mode": "lf",
+      "bytes": 1736,
+      "sha256": "9fc23d316ee48f6cac39e25b8c637b2092d2f2f947cd6cd389bae545de1a8c6b"
+    },
+    "tools/settlement-renewal-r1/run.py": {
+      "mode": "lf",
+      "bytes": 8694,
+      "sha256": "7e6ddac78f820d966825c83f5500257868738dea7d8b51b812618111cf0a8059"
+    },
+    "tools/settlement-renewal-r1/verify_delivery.py": {
+      "mode": "lf",
+      "bytes": 4579,
+      "sha256": "c96ff9dcbcbc5611513fe8749584b27fd4c11c73c83f1772d581c8f8bec2344d"
+    },
+    "tools/settlement-renewal/README.md": {
+      "mode": "lf",
+      "bytes": 3827,
+      "sha256": "6544ad35c2b90f5e36db7d3dbd6ab7af31089e0c58a2b2e33fc20c0d45252495"
+    },
+    "tools/settlement-renewal/index_adapter.py": {
+      "mode": "lf",
+      "bytes": 981,
+      "sha256": "3bc114b9be8b673d6f6ca193a15c75b0ba9770a6d0964afc138d19c957852e0b"
+    },
+    "tools/settlement-renewal/preflight.py": {
+      "mode": "lf",
+      "bytes": 2150,
+      "sha256": "0cefa22ea64593b5491bb2c777ac8ef5715b91b59aeb6521b0f26e83cda51bd3"
+    },
+    "tools/settlement-renewal/reader.py": {
+      "mode": "lf",
+      "bytes": 5899,
+      "sha256": "387bf4b90ab5c0394a962ac1e45b56689a0789960fbb8424175fd71dbe7438a4"
+    },
+    "tools/settlement-renewal/report.py": {
+      "mode": "lf",
+      "bytes": 6747,
+      "sha256": "ed1046b5125dd9cb136f18efc5fe5f53578ad267958ffc16d124ad37bd104cb6"
+    },
+    "tools/settlement-renewal/run_campaign.py": {
+      "mode": "lf",
+      "bytes": 7561,
+      "sha256": "df910edefbe88969ff0f5a9feb41701ef8fa9066b2096c40f13292c17cadf69c"
+    },
+    "tools/settlement-renewal/support.py": {
+      "mode": "lf",
+      "bytes": 2569,
+      "sha256": "722081ce36df3ecd9323ff8e2563a3c891727e61f9b03a587aac4ad9fc640a90"
+    },
+    "tools/settlement-renewal/test_reader.py": {
+      "mode": "lf",
+      "bytes": 5807,
+      "sha256": "653f22f1dc9185a46e7cd3a0abb847bc1a1d0caae315cf393ce4cc97187e82ca"
+    },
+    "tools/storage-maintenance/lifecycle.json": {
+      "mode": "raw",
+      "bytes": 193,
+      "sha256": "68b6ca958213df31dab5574f213fa082d88f8eaf2be8d2796e829e120fa0aa3f"
+    },
+    "tools/storage-maintenance/lifecycle.py": {
+      "mode": "lf",
+      "bytes": 11486,
+      "sha256": "bfcc0fda8828bff788b5cc57aac78f5152e4d5b5a608c579028b4f5a72f890cb"
+    },
+    "tools/storage-maintenance/test_lifecycle.py": {
+      "mode": "lf",
+      "bytes": 5894,
+      "sha256": "9de557cfe90de2cc76e2eb0bf9e510fabcbf5f471efb8c1f272b86c6d1cc1f60"
+    }
+  }
+}
