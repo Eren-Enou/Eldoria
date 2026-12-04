@@ -1,0 +1,34 @@
+{
+  "schema": "settlement-v3-qualification/v1",
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "binary_sha256": "7dc393f7f3e6e0de3093da2f4ab0b18e0407fbd4d6eeec7d74a7d5bc681e2ce2",
+  "design_revision": "f6bbbf5",
+  "native_checks": {
+    "fmt": 0,
+    "locked_clippy_all_targets": 0,
+    "inherited_domain_tests": 12,
+    "new_fixed_state_privacy_test": 1,
+    "new_ecology_persistence_control_tests": 5,
+    "safe_splits": 65
+  },
+  "independent_checks": {
+    "python_tests": 5,
+    "corruption_categories": 16,
+    "schema_control_index_binding": true,
+    "development_fixtures": 6,
+    "fixture_horizon": 64,
+    "repeat_analysis_exact": true
+  },
+  "original_legacy_replay_references": 6,
+  "original_source_unchanged": true,
+  "legacy_full_suite_reuse": {
+    "revision": "51401b0",
+    "root_fmt_clippy_tests217": true,
+    "full001_026_foundation": true,
+    "original027_preservation": true,
+    "fresh495_512_93_custody_review027_I1": true
+  },
+  "development_failure": "Initial cross-history full-view twin differed only in opaque receipt IDs due new global records. Fixed-state hidden-environment full-view equality passes; cross-history controller choices unchanged before food production. Actual IDs never normalized.",
+  "main_campaign_worlds_so_far": 0,
+  "source_bindings": 22
+}

@@ -1,0 +1,52 @@
+{
+  "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+  "bindings": {
+    "products/settlement/build.rs": "90791d2a925b9893b05008a63def6a83c2a87b71159ea01e4eb514ce55145e03",
+    "products/settlement/Cargo.lock": "5bb99225f4393adc5c7c2953e94c78639446d8b5bae569ec8613a6c21643c21f",
+    "products/settlement/Cargo.toml": "0676c1182434d700f3b4a8e10f1c487957161b05a28e43973834c2758e2b7626",
+    "products/settlement/src/lib.rs": "e6754e70004248115450643d681beb8d04f8367f0d956ac15a136a0641b198a9",
+    "products/settlement/src/main.rs": "fce878340dab210f74287c067be827ac424f6071eb8e04a0ffdffb86dce5bece",
+    "products/settlement/src/model.rs": "85c91f0457f39b6022e9f3514b035327ffaf436d569a42e7555c29020693b688",
+    "products/settlement/src/observer.rs": "e8f48099bacac53fe6c5df3b8b5b7b345504814a54bae6941827d737cf854cb6",
+    "products/settlement/src/policy.rs": "179614e51c11d4d54f907238b5a49e329fb617be5268b66284cb1f532ebc72cd",
+    "products/settlement/src/runtime.rs": "84f1b382a2079337286676ebeb638c5db2ff80215ff6d2ad3f5b471aed89b9ad",
+    "products/settlement/src/storage.rs": "0e0164a0ea73229ced8b09cf36e94c025d6deca1bc5b648202f1792519414079",
+    "products/settlement-renewal/build.rs": "9c1b42aa9832525e3c3ed8be49d9d88dc266b00d0754b9f7a64dbf6b40c6f22d",
+    "products/settlement-renewal/Cargo.lock": "3b5baa87d1c2373a02c30228c39a3f7f1763b0fb6195aeb0e9fd79051cc2fd05",
+    "products/settlement-renewal/Cargo.toml": "1acce072c6ebcb78c00d6c3d30d0617bdaf4109d1b485163da83f22ff1105016",
+    "products/settlement-renewal/generate.py": "dd490b9294bebec84059fb48bc9c87eae3b54caf9a7bdf01ef71c6f1d987305f",
+    "products/settlement-renewal/src/ecology.rs": "5425201db5b9104dcd79d8014452a3ec327aaa7e2ac0eb542fa7cc5c82ae7070",
+    "products/settlement-renewal/src/lib.rs": "50fb0b2ac7edc2482f2e1cd5805f061f4ac2bd68059c090d88fa1dcdb071a149",
+    "products/settlement-renewal/src/main.rs": "3b9941e13c79f4b29baa217aa2580c5fa18e5e2cb6ae9c2bcaa56980d6f76518"
+  },
+  "transports": [
+    {
+      "module": "model",
+      "substitutions": 3,
+      "reverse_exact": true,
+      "base_lf_sha256": "85c91f0457f39b6022e9f3514b035327ffaf436d569a42e7555c29020693b688",
+      "generated_lf_sha256": "65cbbb649fe51763d25156f6ec6c94ac9d570e8c88ffa8b725e9b3b7fba03005"
+    },
+    {
+      "module": "runtime",
+      "substitutions": 5,
+      "reverse_exact": true,
+      "base_lf_sha256": "84f1b382a2079337286676ebeb638c5db2ff80215ff6d2ad3f5b471aed89b9ad",
+      "generated_lf_sha256": "3e1ee3ea2fa48d6e5be1e0fb0e727cee73ab096a48ac56653f51d9079c9acd56"
+    },
+    {
+      "module": "storage",
+      "substitutions": 1,
+      "reverse_exact": true,
+      "base_lf_sha256": "0e0164a0ea73229ced8b09cf36e94c025d6deca1bc5b648202f1792519414079",
+      "generated_lf_sha256": "7383d2350a6a6146ca379294f66b2688d6e78b4c0450ddd4ded70c3cafea15c1"
+    },
+    {
+      "module": "observer",
+      "substitutions": 4,
+      "reverse_exact": true,
+      "base_lf_sha256": "e8f48099bacac53fe6c5df3b8b5b7b345504814a54bae6941827d737cf854cb6",
+      "generated_lf_sha256": "d979e5b56bbe2ace11684cda3af2ed77da04c4975f49c68207a86b2c9cef0ff8"
+    }
+  ]
+}

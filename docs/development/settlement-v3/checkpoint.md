@@ -1,17 +1,37 @@
 # Active Settlement V3 checkpoint
 
-Objective: authorized attachment16aeefd8. Baseline51401b0, clean start. Design and
-exact finite matrix precede any renewal implementation. Original product runtime
-80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a stays unchanged.
+Authorized attachment16aeefd8. Baseline51401b0; design/matrix f6bbbf5 published
+before implementation. Original product/research/V2 analyzer sources untouched.
+Original runtime80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a.
 
-Chosen architecture: sibling settlement-renewal, original policy by path, counted
-source-preserving native transport, explicit new schema/rules/runtime and Finite
-control; no silent checkpoint migration. Finite biomass/water/energy conversion,
-duration12, capacity original stock, one in-flight/site. Six profiles,36 new worlds
-plus6 immutable original references,8/12 people,seeds1/7/42,horizon2048.
+Native sibling products/settlement-renewal and tools/settlement-renewal are ready
+for source publication. Runtime0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459.
+22 native/reader/driver/design/matrix bindings in runtime-freeze.json; counted
+reversible native transport13 substitutions; unchanged policy by path. V2 complete
+reader5 substitutions, reverse-exact; index explicit new namespace/mode world key.
 
-Next: publish design/matrix; implement source-bound native ecology and independent
-reader; qualify exact control/private-state/physical/persistence/corruption gates;
-publish freeze before main worlds. No results yet. No actor algorithm change or028.
-Scratch8GiB,retained1GiB,stable product cache8GiB,free20GiB. Original/protected
-source untouched; prior full legacy checks reused only with fresh identities.
+Qualified: fmt/locked all-target Clippy;18 Rust tests (12 inherited+1 fixed-state
+privacy+5 physics/continuation/control tests),65 safe splits;6 development fixtures
+at64 ticks;5 Python tests/16 corruption categories; six original2048 reference
+replays exact; fresh001-026/027 custody/I1 guards pass. Reuse full legacy suites
+at51401b0 at unchanged relevant revisions. Source-control/nonproducing controls
+must project exactly to original v1. No main2048 V3 worlds have run yet.
+
+First development twin test compared different histories and failed on global
+receipt number shifts. Corrected test uses identical captured state with altered
+hidden ecology and asserts complete OwnedView equality; controller choices also
+match across modes before physical production. IDs never normalized in evidence.
+Failure logs retained under target/settlement-v3/logs; earlier preflights retained.
+
+Next: commit/push source freeze/qualification, then execute run_campaign.py with
+--output docs/development/settlement-v3/campaign --scratch target/settlement-v3/campaign.
+Guard requires published HEAD/freeze. All six Finite2048 controls run first and
+must equal sealed V2 references before remaining30 profiles.36 new +6 originals.
+All initial/mid/final originals compressed, no duplicate replay export; native
+fresh-process replay, middle/final independent reconstruction, repeat analysis,
+index/actor privacy and budgets mandatory. Stop/preserve FAILED prefix, no resume.
+
+Scratch8GiB,retained1GiB,stable target/settlement8GiB,free20GiB. No targets per case,
+no automatic cleanup;026 v1/C1 isolated caches preserved. No law retuning after
+source publication. Report all results/nulls/harms and qualify finite conversion
+versus indefinite ecological/social sustainability. Do not begin028/adopt027.
