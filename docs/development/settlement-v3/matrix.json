@@ -1,0 +1,500 @@
+{
+  "schema": "settlement-v3-matrix/v1",
+  "baseline": "51401b0b457366814738f1824f6d27bc98c85dc0",
+  "original_runtime": "80a54fc216ef8417d9564da77bc8dc2d82a7b199ac3ee784db5b3070c023237a",
+  "original_references": [
+    {
+      "id": "P8-S1-H2048",
+      "config": {
+        "id": "P8-S1-H2048",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "checkpoints": {
+        "initial": {
+          "file": "docs/development/settlement-v2/campaign/P8-S1-H2048-initial.json.gz",
+          "raw_sha256": "f54fe66f6e59d4df2f72f1121b22dfd427f4f37534a673299dbd4b6c6aca0e40",
+          "gzip_sha256": "e61f15a80c6d70bf2954344652e4d9441986a4f922b3532e6568b14c7e3dc57c",
+          "raw_bytes": 2001,
+          "gzip_bytes": 676
+        },
+        "middle": {
+          "file": "docs/development/settlement-v2/campaign/P8-S1-H2048-middle.json.gz",
+          "raw_sha256": "dab09a150112ac8deb0f7d5b6a4ec6812851af57e47a14b5a299e559c60fbe0f",
+          "gzip_sha256": "4a878f0bcf609dc0721cb418b422f7669a2151092d0e1c63e099d07849e74905",
+          "raw_bytes": 18298985,
+          "gzip_bytes": 551767
+        },
+        "final": {
+          "file": "docs/development/settlement-v2/campaign/P8-S1-H2048-final.json.gz",
+          "raw_sha256": "9a16c7db943ccb4e2af262911e7d2614832f9827efdba67c1767d1ac08718a58",
+          "gzip_sha256": "acf619aa6fb9851409ce2230973925f6f8d626d579dcbdc3baea2514285af35d",
+          "raw_bytes": 38941626,
+          "gzip_bytes": 1217407
+        }
+      }
+    },
+    {
+      "id": "P8-S7-H2048",
+      "config": {
+        "id": "P8-S7-H2048",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "checkpoints": {
+        "initial": {
+          "file": "docs/development/settlement-v2/campaign/P8-S7-H2048-initial.json.gz",
+          "raw_sha256": "3253c9bfa573e182d1f47a917b58ee053c9b1be326b1fcd75fe3eed60d15d665",
+          "gzip_sha256": "54174f3a2e1df71aad19f397cd018fc4526876911e0b87a93c3303987b2fba6c",
+          "raw_bytes": 2001,
+          "gzip_bytes": 672
+        },
+        "middle": {
+          "file": "docs/development/settlement-v2/campaign/P8-S7-H2048-middle.json.gz",
+          "raw_sha256": "376936226af6ef330c548c4722120230d369920a3e332a0270e246625fe6e4d4",
+          "gzip_sha256": "81f9f0c1faf633c8b0cb743b00add8b5a479fcbf28b11e0f2f6760d3c81080ba",
+          "raw_bytes": 17278248,
+          "gzip_bytes": 512289
+        },
+        "final": {
+          "file": "docs/development/settlement-v2/campaign/P8-S7-H2048-final.json.gz",
+          "raw_sha256": "a9f2d7749ccb80d23dc76fa54e6f74b9a964d4b80e368ac739d27ea914301ba4",
+          "gzip_sha256": "b109266c085c546581116a54cc26008b390203829c5c748f95b23c4d526aaad5",
+          "raw_bytes": 37679830,
+          "gzip_bytes": 1143340
+        }
+      }
+    },
+    {
+      "id": "P8-S42-H2048",
+      "config": {
+        "id": "P8-S42-H2048",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "checkpoints": {
+        "initial": {
+          "file": "docs/development/settlement-v2/campaign/P8-S42-H2048-initial.json.gz",
+          "raw_sha256": "3625aef94f760f921bfd702e60a87434b6a6ee507eede12431ec2f811d57e25f",
+          "gzip_sha256": "cd6f723448e3803aacfc30ca6eff5628a20c66292cabbbed4080a0601c51e359",
+          "raw_bytes": 2002,
+          "gzip_bytes": 663
+        },
+        "middle": {
+          "file": "docs/development/settlement-v2/campaign/P8-S42-H2048-middle.json.gz",
+          "raw_sha256": "ddd2bafa7f34fadbf2f5918da456c5725de732bf7c89919d69e7057a63cba9f0",
+          "gzip_sha256": "6dec7f1c242956d8324da73f6d54f8b15eee66c6f776af0085b85ce9a4c2cd27",
+          "raw_bytes": 17676649,
+          "gzip_bytes": 524248
+        },
+        "final": {
+          "file": "docs/development/settlement-v2/campaign/P8-S42-H2048-final.json.gz",
+          "raw_sha256": "da7973dcc49a44a9cc98797bc828cd8031271394a66728b928d60b708e9f6f4c",
+          "gzip_sha256": "5fa15dce209d0822d0de3775f98a257c94ef90ded99d59b10e58be2acb0a61ce",
+          "raw_bytes": 38191699,
+          "gzip_bytes": 1172644
+        }
+      }
+    },
+    {
+      "id": "P12-S1-H2048",
+      "config": {
+        "id": "P12-S1-H2048",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "checkpoints": {
+        "initial": {
+          "file": "docs/development/settlement-v2/campaign/P12-S1-H2048-initial.json.gz",
+          "raw_sha256": "c5b68a4c74ce33d2b74966ab0606ad28a80ba5841f03eba00b9d5f7b59a85cfa",
+          "gzip_sha256": "2759563c3dc26ad5bd3e89a5229bd6181f300806be12767da3412e53d02caa18",
+          "raw_bytes": 2676,
+          "gzip_bytes": 750
+        },
+        "middle": {
+          "file": "docs/development/settlement-v2/campaign/P12-S1-H2048-middle.json.gz",
+          "raw_sha256": "530c941560e7a09012cd4683fcded1e5fd21176b2d3773d6add8580b3782fb76",
+          "gzip_sha256": "d3fd80d4ea71d2cab542a178987bfac8475270625c80a8b55c502c269787dd0c",
+          "raw_bytes": 30356898,
+          "gzip_bytes": 1596711
+        },
+        "final": {
+          "file": "docs/development/settlement-v2/campaign/P12-S1-H2048-final.json.gz",
+          "raw_sha256": "7141cdef394da5b07302ba00c4e4adec6dc826530d69e9e093abdca2a7626952",
+          "gzip_sha256": "0e1303cabc43c19012c1df67a02f916529522cb5376f8c238b21e1fade429a8f",
+          "raw_bytes": 65883648,
+          "gzip_bytes": 3706935
+        }
+      }
+    },
+    {
+      "id": "P12-S7-H2048",
+      "config": {
+        "id": "P12-S7-H2048",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "checkpoints": {
+        "initial": {
+          "file": "docs/development/settlement-v2/campaign/P12-S7-H2048-initial.json.gz",
+          "raw_sha256": "4383d0f708157331a12a59c34d9983f1dcd6af7e04292fcf34e0fc44e8448b1e",
+          "gzip_sha256": "8156fa9e8a35e29430fc624017290d8b2f2a4e4d0713998ec3b068e41082d913",
+          "raw_bytes": 2676,
+          "gzip_bytes": 739
+        },
+        "middle": {
+          "file": "docs/development/settlement-v2/campaign/P12-S7-H2048-middle.json.gz",
+          "raw_sha256": "6d0d20c6a17d64b2c47327e9018e452c19752e83fa573f1410b886f99c624fbf",
+          "gzip_sha256": "ab14d805720e2e90165dc95f74d08a04f334b57c3b9302796cf9d3fdbd593af6",
+          "raw_bytes": 30188059,
+          "gzip_bytes": 1615199
+        },
+        "final": {
+          "file": "docs/development/settlement-v2/campaign/P12-S7-H2048-final.json.gz",
+          "raw_sha256": "eee252b1bd61e50221e266d28d93f70e63d24c9a05233679a23cc5943b465d1f",
+          "gzip_sha256": "3b63681cf947d59e5f2ff41c00323ae46b297df1bc22fcae89dbbd56a322f068",
+          "raw_bytes": 65821794,
+          "gzip_bytes": 3765488
+        }
+      }
+    },
+    {
+      "id": "P12-S42-H2048",
+      "config": {
+        "id": "P12-S42-H2048",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025
+      },
+      "checkpoints": {
+        "initial": {
+          "file": "docs/development/settlement-v2/campaign/P12-S42-H2048-initial.json.gz",
+          "raw_sha256": "d9254e0929fe56aabd79043f523ef127b8850cb0e735d5b4e28e66ab8ad7be5e",
+          "gzip_sha256": "181656189a848853e472c51691e1118809a1ee86cf19734866d86a21a5d09926",
+          "raw_bytes": 2677,
+          "gzip_bytes": 734
+        },
+        "middle": {
+          "file": "docs/development/settlement-v2/campaign/P12-S42-H2048-middle.json.gz",
+          "raw_sha256": "bf330105a14454ba7b8203ff12918299cb3bfb874a4b44d770c4233270bbd19a",
+          "gzip_sha256": "133c5da67e7d2f3fb8528b5af37bee86d156506aa7863001412dde1cbe09fccd",
+          "raw_bytes": 29911821,
+          "gzip_bytes": 1526676
+        },
+        "final": {
+          "file": "docs/development/settlement-v2/campaign/P12-S42-H2048-final.json.gz",
+          "raw_sha256": "671d526118367fdeb32fb40466031df117e01c6389fd0532da9e601e8560518c",
+          "gzip_sha256": "94e22c00c1d8aaef9f7ef47edf6d81e3ccd87a5dd056ebda4452fa476842288a",
+          "raw_bytes": 65574665,
+          "gzip_bytes": 3609725
+        }
+      }
+    }
+  ],
+  "worlds": [
+    {
+      "id": "P8-S1-Finite",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Finite"
+    },
+    {
+      "id": "P8-S1-Renewable",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Renewable"
+    },
+    {
+      "id": "P8-S1-Limited",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Limited"
+    },
+    {
+      "id": "P8-S1-Exhausted",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Exhausted"
+    },
+    {
+      "id": "P8-S1-NoEnergy",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoEnergy"
+    },
+    {
+      "id": "P8-S1-NoWater",
+      "population": 8,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoWater"
+    },
+    {
+      "id": "P8-S7-Finite",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Finite"
+    },
+    {
+      "id": "P8-S7-Renewable",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Renewable"
+    },
+    {
+      "id": "P8-S7-Limited",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Limited"
+    },
+    {
+      "id": "P8-S7-Exhausted",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Exhausted"
+    },
+    {
+      "id": "P8-S7-NoEnergy",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoEnergy"
+    },
+    {
+      "id": "P8-S7-NoWater",
+      "population": 8,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoWater"
+    },
+    {
+      "id": "P8-S42-Finite",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Finite"
+    },
+    {
+      "id": "P8-S42-Renewable",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Renewable"
+    },
+    {
+      "id": "P8-S42-Limited",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Limited"
+    },
+    {
+      "id": "P8-S42-Exhausted",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Exhausted"
+    },
+    {
+      "id": "P8-S42-NoEnergy",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoEnergy"
+    },
+    {
+      "id": "P8-S42-NoWater",
+      "population": 8,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoWater"
+    },
+    {
+      "id": "P12-S1-Finite",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Finite"
+    },
+    {
+      "id": "P12-S1-Renewable",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Renewable"
+    },
+    {
+      "id": "P12-S1-Limited",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Limited"
+    },
+    {
+      "id": "P12-S1-Exhausted",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Exhausted"
+    },
+    {
+      "id": "P12-S1-NoEnergy",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoEnergy"
+    },
+    {
+      "id": "P12-S1-NoWater",
+      "population": 12,
+      "seed": 1,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoWater"
+    },
+    {
+      "id": "P12-S7-Finite",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Finite"
+    },
+    {
+      "id": "P12-S7-Renewable",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Renewable"
+    },
+    {
+      "id": "P12-S7-Limited",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Limited"
+    },
+    {
+      "id": "P12-S7-Exhausted",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Exhausted"
+    },
+    {
+      "id": "P12-S7-NoEnergy",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoEnergy"
+    },
+    {
+      "id": "P12-S7-NoWater",
+      "population": 12,
+      "seed": 7,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoWater"
+    },
+    {
+      "id": "P12-S42-Finite",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Finite"
+    },
+    {
+      "id": "P12-S42-Renewable",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Renewable"
+    },
+    {
+      "id": "P12-S42-Limited",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Limited"
+    },
+    {
+      "id": "P12-S42-Exhausted",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "Exhausted"
+    },
+    {
+      "id": "P12-S42-NoEnergy",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoEnergy"
+    },
+    {
+      "id": "P12-S42-NoWater",
+      "population": 12,
+      "seed": 42,
+      "horizon": 2048,
+      "split": 1025,
+      "environment": "NoWater"
+    }
+  ],
+  "duration": 12,
+  "scratch_bytes": 8589934592,
+  "retained_bytes": 1073741824,
+  "build_bytes": 8589934592,
+  "minimum_free_bytes": 21474836480
+}
