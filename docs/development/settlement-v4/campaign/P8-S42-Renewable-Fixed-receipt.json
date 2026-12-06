@@ -1,0 +1,213 @@
+{
+  "config": {
+    "id": "P8-S42-Renewable-Fixed",
+    "population": 8,
+    "seed": 42,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Fixed"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P8-S42-Renewable-Fixed-initial.json.gz",
+      "raw_sha256": "cf3b6d364d2bef22867318b55b7955061fe5dbd464fe4565e17800c0e3660519",
+      "gzip_sha256": "e70918ed9005a91851589998d87c9bcede4c3b32c5d1887a5cb144e4bf675255",
+      "raw_bytes": 2254,
+      "gzip_bytes": 756
+    },
+    "middle": {
+      "file": "P8-S42-Renewable-Fixed-middle.json.gz",
+      "raw_sha256": "416a5039bd8cb5e0dfd885b4b3954b99dc6d522bfe226c44c10f4831a451bba0",
+      "gzip_sha256": "bcf653ff7e9bc0aebc64dfd0a5efecf0de8db4d92bab6d0210057a660a16a2bc",
+      "raw_bytes": 14731781,
+      "gzip_bytes": 348413
+    },
+    "final": {
+      "file": "P8-S42-Renewable-Fixed-final.json.gz",
+      "raw_sha256": "e7d1c2b3f1d681ca2ee84f87814fe946bb70ef94aca6ab5d3f09f10153ea3493",
+      "gzip_sha256": "6b184813e3bd1f253e3feaa4eab6bef0108f4b9903670d105b71ef2cc0c1d88e",
+      "raw_bytes": 30434576,
+      "gzip_bytes": 713761
+    }
+  },
+  "analysis": {
+    "file": "P8-S42-Renewable-Fixed-analysis.json.gz",
+    "raw_sha256": "2c4defb38318d7dd5fd1dcea4d7f85eee5f934fce2d88e012c4b827c3b90bb49",
+    "gzip_sha256": "800fb495645f8e1bec5a4c58cf7301505340124471b46065636aa1d6daeeb4b1",
+    "raw_bytes": 928573,
+    "gzip_bytes": 118298
+  },
+  "causal": {
+    "file": "P8-S42-Renewable-Fixed-causal.json.gz",
+    "raw_sha256": "6ad800b6dddfbdaf8126ce07a3a76f30849cbe7f5bb65872573a7bd439b8bee5",
+    "gzip_sha256": "9ba57fbea645e2e697d71aeee9575928db11b90debe1b248b7ad739ae91e4e76",
+    "raw_bytes": 128932,
+    "gzip_bytes": 18177
+  },
+  "qualification": {
+    "counts": {
+      "enough_food": 12643,
+      "unknown_empty": 3324,
+      "contention": 4,
+      "score_changed": 2382,
+      "high_opportunity_cost": 552,
+      "legal_flip": 1830,
+      "flip_stale_wrong": 1830,
+      "observed_arrival_without_later_gather": 2,
+      "committed_boundaries": 1619
+    },
+    "witnesses": {
+      "enough_food": {
+        "record": 8,
+        "tick": 1,
+        "actor": 1069
+      },
+      "unknown_empty": {
+        "record": 8,
+        "tick": 1,
+        "actor": 1069,
+        "destination": 0
+      },
+      "contention": {
+        "record": 8362,
+        "tick": 684,
+        "actor": 1001
+      },
+      "score_changed": {
+        "record": 9883,
+        "tick": 804,
+        "actor": 1120
+      },
+      "high_opportunity_cost": {
+        "record": 9883,
+        "tick": 804,
+        "actor": 1120,
+        "fixed": "Wait",
+        "changed_travel": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "legal_flip": {
+        "record": 12459,
+        "tick": 1008,
+        "actor": 1120,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 688,
+          "receipt": 8428
+        },
+        "actual_stock": 3,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      },
+      "flip_stale_wrong": {
+        "record": 12459,
+        "tick": 1008,
+        "actor": 1120,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 688,
+          "receipt": 8428
+        },
+        "actual_stock": 3,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      }
+    }
+  },
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 25541,
+    "terminal_prefix": "62bbf3658bf8f425d6b4f324e626b669b56fc57bbad9668150f1d92ed4465339",
+    "world": "dedf4c0c4e40ade6e8decbc6549c824de985f1f30efacc3e7c417c795affbc50",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 15618048,
+  "index_sha256": "fbab61cbcf08ad714ccd577d163e88573e8a5b4155b1ec5ded7c7bc0a398f567",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S42-Renewable-Fixed\\initial.json",
+        "--policy",
+        "Fixed",
+        "--environment",
+        "Renewable",
+        "--population",
+        "8",
+        "--seed",
+        "42",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.045975000015459955
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S42-Renewable-Fixed\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S42-Renewable-Fixed\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.3555741999880411
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S42-Renewable-Fixed\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S42-Renewable-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 0.8838548000203446
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S42-Renewable-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.5991287999786437
+    }
+  ],
+  "fixed_parent_projection_exact": true,
+  "process_isolated": true
+}

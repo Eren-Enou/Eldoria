@@ -1,0 +1,213 @@
+{
+  "config": {
+    "id": "P8-S7-Renewable-Fixed",
+    "population": 8,
+    "seed": 7,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Fixed"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P8-S7-Renewable-Fixed-initial.json.gz",
+      "raw_sha256": "7407c852360558e7c7dba85923a511451a82b99f660de395c02bfce9bc52f7bf",
+      "gzip_sha256": "6e5b739fb3854253a223fc80632e9fbf510450f3e63386397795f0559e119b04",
+      "raw_bytes": 2253,
+      "gzip_bytes": 761
+    },
+    "middle": {
+      "file": "P8-S7-Renewable-Fixed-middle.json.gz",
+      "raw_sha256": "a9c340be1d649deda16935ed41696eefca7b826bf80091bfb643b8c5fc7f4b59",
+      "gzip_sha256": "222bd92b49cea6183f3aeb7dbf5a80f76704fae65594c83e1b2066b7abe8eb81",
+      "raw_bytes": 14276875,
+      "gzip_bytes": 336105
+    },
+    "final": {
+      "file": "P8-S7-Renewable-Fixed-final.json.gz",
+      "raw_sha256": "c8dd843828bc2b34a089d338694b1e484d9f9319a9fa56d8cfcbd33d5c3195dd",
+      "gzip_sha256": "efdec23ea02538180975e821d55c3d981ae260fd13385acad1a21576dea9563d",
+      "raw_bytes": 29424466,
+      "gzip_bytes": 673556
+    }
+  },
+  "analysis": {
+    "file": "P8-S7-Renewable-Fixed-analysis.json.gz",
+    "raw_sha256": "702c1f4a33897fce64b5aa8df73b2dd73512db3525444ab0bdf5aad3636be20f",
+    "gzip_sha256": "2050258a506a1f1b4cd4b71d6aeb98e6810efd1c36948203694a3de5adec143d",
+    "raw_bytes": 857936,
+    "gzip_bytes": 107495
+  },
+  "causal": {
+    "file": "P8-S7-Renewable-Fixed-causal.json.gz",
+    "raw_sha256": "2f63d7889241af422d12f0b4f65e12a08e9ff69aadbf3ad1c0969204b5e62b17",
+    "gzip_sha256": "52365a371d7d39521e0634919fad6e9d4bed8a1dbf6fe9940d3e572c3edfb608",
+    "raw_bytes": 106827,
+    "gzip_bytes": 14751
+  },
+  "qualification": {
+    "counts": {
+      "enough_food": 13874,
+      "unknown_empty": 4515,
+      "contention": 2,
+      "score_changed": 1239,
+      "high_opportunity_cost": 164,
+      "legal_flip": 1075,
+      "flip_stale_wrong": 1075,
+      "observed_arrival_without_later_gather": 1,
+      "committed_boundaries": 1541
+    },
+    "witnesses": {
+      "enough_food": {
+        "record": 8,
+        "tick": 1,
+        "actor": 1086
+      },
+      "unknown_empty": {
+        "record": 10,
+        "tick": 1,
+        "actor": 1120,
+        "destination": 0
+      },
+      "contention": {
+        "record": 7909,
+        "tick": 648,
+        "actor": 1069
+      },
+      "score_changed": {
+        "record": 9835,
+        "tick": 804,
+        "actor": 1069
+      },
+      "high_opportunity_cost": {
+        "record": 9835,
+        "tick": 804,
+        "actor": 1069,
+        "fixed": "Wait",
+        "changed_travel": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -40,
+            "terms": {
+              "hunger": 12,
+              "investigation": 24,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "legal_flip": {
+        "record": 11832,
+        "tick": 968,
+        "actor": 1069,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 648,
+          "receipt": 7924
+        },
+        "actual_stock": 3,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      },
+      "flip_stale_wrong": {
+        "record": 11832,
+        "tick": 968,
+        "actor": 1069,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 648,
+          "receipt": 7924
+        },
+        "actual_stock": 3,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      }
+    }
+  },
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 24878,
+    "terminal_prefix": "b16d61fc5c21d8f34f406b23d82b46df9b5745e383372dc257d58bda7af5cb50",
+    "world": "22fdbd0833fbee0a8e2bccd53f8c07b4ced49e79e6fc4bee3a15c3663330b06f",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 15077376,
+  "index_sha256": "290045f9f9d96c6682999c05385a57243e090eb4129670614b9dfd5c6af80543",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Fixed\\initial.json",
+        "--policy",
+        "Fixed",
+        "--environment",
+        "Renewable",
+        "--population",
+        "8",
+        "--seed",
+        "7",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.04136370000196621
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Fixed\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Fixed\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.43822870001895353
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Fixed\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 0.8719625000376254
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.6174821999738924
+    }
+  ],
+  "fixed_parent_projection_exact": true,
+  "process_isolated": true
+}

@@ -1,0 +1,2087 @@
+{
+  "schema": "settlement-v4-fixed-opportunity-gate/v1",
+  "GO": true,
+  "requirements": {
+    "P8-S1-Finite-Fixed:score_and_legal_flip": true,
+    "P8-S1-Finite-Fixed:flip_old_zero_correct": true,
+    "P8-S7-Finite-Fixed:score_and_legal_flip": true,
+    "P8-S7-Finite-Fixed:flip_old_zero_correct": true,
+    "P8-S42-Finite-Fixed:score_and_legal_flip": true,
+    "P8-S42-Finite-Fixed:flip_old_zero_correct": true,
+    "P12-S1-Finite-Fixed:score_and_legal_flip": true,
+    "P12-S1-Finite-Fixed:flip_old_zero_correct": true,
+    "P12-S7-Finite-Fixed:score_and_legal_flip": true,
+    "P12-S7-Finite-Fixed:flip_old_zero_correct": true,
+    "P12-S42-Finite-Fixed:score_and_legal_flip": true,
+    "P12-S42-Finite-Fixed:flip_old_zero_correct": true,
+    "P8-S1-Renewable-Fixed:score_and_legal_flip": true,
+    "P8-S1-Renewable-Fixed:flip_stale_wrong": true,
+    "P8-S1-Limited-Fixed:score_and_legal_flip": true,
+    "P8-S1-Limited-Fixed:flip_old_zero_correct": true,
+    "P8-S7-Renewable-Fixed:score_and_legal_flip": true,
+    "P8-S7-Renewable-Fixed:flip_stale_wrong": true,
+    "P8-S7-Limited-Fixed:score_and_legal_flip": true,
+    "P8-S7-Limited-Fixed:flip_old_zero_correct": true,
+    "P8-S42-Renewable-Fixed:score_and_legal_flip": true,
+    "P8-S42-Renewable-Fixed:flip_stale_wrong": true,
+    "P8-S42-Limited-Fixed:score_and_legal_flip": true,
+    "P8-S42-Limited-Fixed:flip_old_zero_correct": true,
+    "P12-S1-Renewable-Fixed:score_and_legal_flip": true,
+    "P12-S1-Renewable-Fixed:flip_stale_wrong": true,
+    "P12-S1-Limited-Fixed:score_and_legal_flip": true,
+    "P12-S1-Limited-Fixed:flip_old_zero_correct": true,
+    "P12-S7-Renewable-Fixed:score_and_legal_flip": true,
+    "P12-S7-Renewable-Fixed:flip_stale_wrong": true,
+    "P12-S7-Limited-Fixed:score_and_legal_flip": true,
+    "P12-S7-Limited-Fixed:flip_old_zero_correct": true,
+    "P12-S42-Renewable-Fixed:score_and_legal_flip": true,
+    "P12-S42-Renewable-Fixed:flip_stale_wrong": true,
+    "P12-S42-Limited-Fixed:score_and_legal_flip": true,
+    "P12-S42-Limited-Fixed:flip_old_zero_correct": true,
+    "overall:unknown_empty": true,
+    "overall:high_opportunity_cost": true,
+    "overall:contention": true,
+    "overall:committed_boundaries": true,
+    "overall:enough_food": true,
+    "overall:observed_arrival_without_later_gather": true
+  },
+  "counts": {
+    "unknown_empty": 46017,
+    "score_changed": 166460,
+    "legal_flip": 89100,
+    "high_opportunity_cost": 77360,
+    "enough_food": 134594,
+    "contention": 116,
+    "flip_old_zero_correct": 77448,
+    "observed_arrival_without_later_gather": 147,
+    "committed_boundaries": 91929,
+    "flip_stale_wrong": 11640
+  },
+  "worlds": [
+    {
+      "config": {
+        "id": "P8-S1-Finite-Fixed",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 1086,
+          "score_changed": 10895,
+          "legal_flip": 7075,
+          "high_opportunity_cost": 3820,
+          "enough_food": 2481,
+          "contention": 1,
+          "flip_old_zero_correct": 7073,
+          "observed_arrival_without_later_gather": 7,
+          "committed_boundaries": 3732
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 9,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1052
+          },
+          "legal_flip": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1052,
+            "destination": 1,
+            "belief": null,
+            "actual_stock": 56,
+            "fixed": {
+              "Invite": {
+                "to": 1001,
+                "kind": "RequestFood"
+              }
+            },
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "high_opportunity_cost": {
+            "record": 81,
+            "tick": 4,
+            "actor": 1052,
+            "fixed": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": 174,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 120,
+                  "local_work": 0,
+                  "opportunity": 18,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "enough_food": {
+            "record": 123,
+            "tick": 7,
+            "actor": 1120
+          },
+          "contention": {
+            "record": 3160,
+            "tick": 256,
+            "actor": 1103
+          },
+          "flip_old_zero_correct": {
+            "record": 8351,
+            "tick": 576,
+            "actor": 1103,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 256,
+              "receipt": 3173
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S7-Finite-Fixed",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 2743,
+          "unknown_empty": 1115,
+          "contention": 1,
+          "score_changed": 10697,
+          "high_opportunity_cost": 3774,
+          "legal_flip": 6923,
+          "flip_old_zero_correct": 6923,
+          "observed_arrival_without_later_gather": 7,
+          "committed_boundaries": 3676
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1086
+          },
+          "unknown_empty": {
+            "record": 10,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "contention": {
+            "record": 3450,
+            "tick": 288,
+            "actor": 1120
+          },
+          "score_changed": {
+            "record": 5179,
+            "tick": 420,
+            "actor": 1018
+          },
+          "high_opportunity_cost": {
+            "record": 5179,
+            "tick": 420,
+            "actor": 1018,
+            "fixed": {
+              "Invite": {
+                "to": 1120,
+                "kind": "RequestFood"
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 8673,
+            "tick": 608,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 288,
+              "receipt": 3467
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 8673,
+            "tick": 608,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 288,
+              "receipt": 3467
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S42-Finite-Fixed",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 2701,
+          "unknown_empty": 1122,
+          "score_changed": 10676,
+          "high_opportunity_cost": 3567,
+          "legal_flip": 7109,
+          "flip_old_zero_correct": 7109,
+          "observed_arrival_without_later_gather": 9,
+          "committed_boundaries": 3685
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1069
+          },
+          "unknown_empty": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 6371,
+            "tick": 484,
+            "actor": 1069
+          },
+          "high_opportunity_cost": {
+            "record": 6371,
+            "tick": 484,
+            "actor": 1069,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -48,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 24,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 9363,
+            "tick": 641,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 321,
+              "receipt": 3874
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 9363,
+            "tick": 641,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 321,
+              "receipt": 3874
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S1-Finite-Fixed",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 1504,
+          "score_changed": 14900,
+          "legal_flip": 6825,
+          "high_opportunity_cost": 8075,
+          "enough_food": 3816,
+          "contention": 2,
+          "flip_old_zero_correct": 6823,
+          "observed_arrival_without_later_gather": 13,
+          "committed_boundaries": 9114
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 21,
+            "tick": 1,
+            "actor": 1052
+          },
+          "legal_flip": {
+            "record": 21,
+            "tick": 1,
+            "actor": 1052,
+            "destination": 1,
+            "belief": null,
+            "actual_stock": 84,
+            "fixed": {
+              "Invite": {
+                "to": 1001,
+                "kind": "RequestFood"
+              }
+            },
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "high_opportunity_cost": {
+            "record": 111,
+            "tick": 4,
+            "actor": 1052,
+            "fixed": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": 174,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 120,
+                  "local_work": 0,
+                  "opportunity": 18,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "enough_food": {
+            "record": 172,
+            "tick": 7,
+            "actor": 1120
+          },
+          "contention": {
+            "record": 6171,
+            "tick": 338,
+            "actor": 1103
+          },
+          "flip_old_zero_correct": {
+            "record": 16634,
+            "tick": 650,
+            "actor": 1001,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 329,
+              "receipt": 5997
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S7-Finite-Fixed",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 1524,
+          "enough_food": 3981,
+          "contention": 2,
+          "score_changed": 14772,
+          "high_opportunity_cost": 8640,
+          "legal_flip": 6132,
+          "flip_old_zero_correct": 6132,
+          "observed_arrival_without_later_gather": 15,
+          "committed_boundaries": 9075
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 12,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "enough_food": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1086
+          },
+          "contention": {
+            "record": 5970,
+            "tick": 328,
+            "actor": 1120
+          },
+          "score_changed": {
+            "record": 9902,
+            "tick": 472,
+            "actor": 1137
+          },
+          "high_opportunity_cost": {
+            "record": 9902,
+            "tick": 472,
+            "actor": 1137,
+            "fixed": {
+              "Invite": {
+                "to": 1188,
+                "kind": "RequestFood"
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 16416,
+            "tick": 649,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 328,
+              "receipt": 5991
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 16416,
+            "tick": 649,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 328,
+              "receipt": 5991
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S42-Finite-Fixed",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 4060,
+          "unknown_empty": 1629,
+          "contention": 3,
+          "score_changed": 14673,
+          "high_opportunity_cost": 8159,
+          "legal_flip": 6514,
+          "flip_old_zero_correct": 6514,
+          "observed_arrival_without_later_gather": 14,
+          "committed_boundaries": 8989
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1069
+          },
+          "unknown_empty": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "contention": {
+            "record": 6624,
+            "tick": 366,
+            "actor": 1103
+          },
+          "score_changed": {
+            "record": 9875,
+            "tick": 484,
+            "actor": 1120
+          },
+          "high_opportunity_cost": {
+            "record": 9875,
+            "tick": 484,
+            "actor": 1120,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 17198,
+            "tick": 681,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 361,
+              "receipt": 6528
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 17198,
+            "tick": 681,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 361,
+              "receipt": 6528
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S1-Renewable-Fixed",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 4510,
+          "score_changed": 1310,
+          "legal_flip": 1148,
+          "high_opportunity_cost": 162,
+          "enough_food": 13884,
+          "flip_stale_wrong": 1146,
+          "observed_arrival_without_later_gather": 1,
+          "committed_boundaries": 1492
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 9,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1052
+          },
+          "legal_flip": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1052,
+            "destination": 1,
+            "belief": null,
+            "actual_stock": 56,
+            "fixed": {
+              "Invite": {
+                "to": 1001,
+                "kind": "RequestFood"
+              }
+            },
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "high_opportunity_cost": {
+            "record": 81,
+            "tick": 4,
+            "actor": 1052,
+            "fixed": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": 174,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 120,
+                  "local_work": 0,
+                  "opportunity": 18,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "enough_food": {
+            "record": 125,
+            "tick": 7,
+            "actor": 1120
+          },
+          "flip_stale_wrong": {
+            "record": 11066,
+            "tick": 897,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 577,
+              "receipt": 7164
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S1-Limited-Fixed",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 1506,
+          "score_changed": 9818,
+          "legal_flip": 6456,
+          "high_opportunity_cost": 3362,
+          "enough_food": 3669,
+          "contention": 3,
+          "flip_old_zero_correct": 6454,
+          "observed_arrival_without_later_gather": 7,
+          "committed_boundaries": 3519
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 9,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1052
+          },
+          "legal_flip": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1052,
+            "destination": 1,
+            "belief": null,
+            "actual_stock": 56,
+            "fixed": {
+              "Invite": {
+                "to": 1001,
+                "kind": "RequestFood"
+              }
+            },
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "high_opportunity_cost": {
+            "record": 81,
+            "tick": 4,
+            "actor": 1052,
+            "fixed": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": 174,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 120,
+                  "local_work": 0,
+                  "opportunity": 18,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "enough_food": {
+            "record": 125,
+            "tick": 7,
+            "actor": 1120
+          },
+          "contention": {
+            "record": 4600,
+            "tick": 372,
+            "actor": 1018
+          },
+          "flip_old_zero_correct": {
+            "record": 9490,
+            "tick": 696,
+            "actor": 1052,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 376,
+              "receipt": 4663
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S7-Renewable-Fixed",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 13874,
+          "unknown_empty": 4515,
+          "contention": 2,
+          "score_changed": 1239,
+          "high_opportunity_cost": 164,
+          "legal_flip": 1075,
+          "flip_stale_wrong": 1075,
+          "observed_arrival_without_later_gather": 1,
+          "committed_boundaries": 1541
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1086
+          },
+          "unknown_empty": {
+            "record": 10,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "contention": {
+            "record": 7909,
+            "tick": 648,
+            "actor": 1069
+          },
+          "score_changed": {
+            "record": 9835,
+            "tick": 804,
+            "actor": 1069
+          },
+          "high_opportunity_cost": {
+            "record": 9835,
+            "tick": 804,
+            "actor": 1069,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -40,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 24,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 11832,
+            "tick": 968,
+            "actor": 1069,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 648,
+              "receipt": 7924
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_stale_wrong": {
+            "record": 11832,
+            "tick": 968,
+            "actor": 1069,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 648,
+              "receipt": 7924
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S7-Limited-Fixed",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 3920,
+          "unknown_empty": 1584,
+          "score_changed": 9645,
+          "high_opportunity_cost": 3361,
+          "legal_flip": 6284,
+          "flip_old_zero_correct": 6284,
+          "observed_arrival_without_later_gather": 7,
+          "committed_boundaries": 3442
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1086
+          },
+          "unknown_empty": {
+            "record": 10,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 6434,
+            "tick": 524,
+            "actor": 1120
+          },
+          "high_opportunity_cost": {
+            "record": 6434,
+            "tick": 524,
+            "actor": 1120,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 9674,
+            "tick": 725,
+            "actor": 1069,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 405,
+              "receipt": 4903
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 9674,
+            "tick": 725,
+            "actor": 1069,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 405,
+              "receipt": 4903
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S42-Renewable-Fixed",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 12643,
+          "unknown_empty": 3324,
+          "contention": 4,
+          "score_changed": 2382,
+          "high_opportunity_cost": 552,
+          "legal_flip": 1830,
+          "flip_stale_wrong": 1830,
+          "observed_arrival_without_later_gather": 2,
+          "committed_boundaries": 1619
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1069
+          },
+          "unknown_empty": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "contention": {
+            "record": 8362,
+            "tick": 684,
+            "actor": 1001
+          },
+          "score_changed": {
+            "record": 9883,
+            "tick": 804,
+            "actor": 1120
+          },
+          "high_opportunity_cost": {
+            "record": 9883,
+            "tick": 804,
+            "actor": 1120,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 12459,
+            "tick": 1008,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 688,
+              "receipt": 8428
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_stale_wrong": {
+            "record": 12459,
+            "tick": 1008,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 688,
+              "receipt": 8428
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P8-S42-Limited-Fixed",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 3889,
+          "unknown_empty": 1585,
+          "contention": 1,
+          "score_changed": 9587,
+          "high_opportunity_cost": 3116,
+          "legal_flip": 6471,
+          "flip_old_zero_correct": 6471,
+          "observed_arrival_without_later_gather": 8,
+          "committed_boundaries": 3474
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1069
+          },
+          "unknown_empty": {
+            "record": 8,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "contention": {
+            "record": 6933,
+            "tick": 564,
+            "actor": 1001
+          },
+          "score_changed": {
+            "record": 6944,
+            "tick": 564,
+            "actor": 1120
+          },
+          "high_opportunity_cost": {
+            "record": 6944,
+            "tick": 564,
+            "actor": 1120,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 9928,
+            "tick": 729,
+            "actor": 1052,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 409,
+              "receipt": 4988
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 9928,
+            "tick": 729,
+            "actor": 1052,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 409,
+              "receipt": 4988
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S1-Renewable-Fixed",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 4056,
+          "score_changed": 5688,
+          "legal_flip": 2527,
+          "high_opportunity_cost": 3161,
+          "enough_food": 15515,
+          "contention": 12,
+          "flip_stale_wrong": 2436,
+          "flip_old_zero_correct": 89,
+          "observed_arrival_without_later_gather": 7,
+          "committed_boundaries": 4444
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 21,
+            "tick": 1,
+            "actor": 1052
+          },
+          "legal_flip": {
+            "record": 21,
+            "tick": 1,
+            "actor": 1052,
+            "destination": 1,
+            "belief": null,
+            "actual_stock": 84,
+            "fixed": {
+              "Invite": {
+                "to": 1001,
+                "kind": "RequestFood"
+              }
+            },
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "high_opportunity_cost": {
+            "record": 111,
+            "tick": 4,
+            "actor": 1052,
+            "fixed": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": 174,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 120,
+                  "local_work": 0,
+                  "opportunity": 18,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "enough_food": {
+            "record": 174,
+            "tick": 7,
+            "actor": 1120
+          },
+          "contention": {
+            "record": 9770,
+            "tick": 532,
+            "actor": 1018
+          },
+          "flip_stale_wrong": {
+            "record": 16109,
+            "tick": 858,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 537,
+              "receipt": 9893
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 17711,
+            "tick": 940,
+            "actor": 1171,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 565,
+              "receipt": 10378
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S1-Limited-Fixed",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 2151,
+          "score_changed": 13354,
+          "legal_flip": 6101,
+          "high_opportunity_cost": 7253,
+          "enough_food": 5572,
+          "flip_old_zero_correct": 6099,
+          "observed_arrival_without_later_gather": 12,
+          "committed_boundaries": 8478
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1120,
+            "destination": 0
+          },
+          "score_changed": {
+            "record": 21,
+            "tick": 1,
+            "actor": 1052
+          },
+          "legal_flip": {
+            "record": 21,
+            "tick": 1,
+            "actor": 1052,
+            "destination": 1,
+            "belief": null,
+            "actual_stock": 84,
+            "fixed": {
+              "Invite": {
+                "to": 1001,
+                "kind": "RequestFood"
+              }
+            },
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "high_opportunity_cost": {
+            "record": 111,
+            "tick": 4,
+            "actor": 1052,
+            "fixed": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": 174,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 120,
+                  "local_work": 0,
+                  "opportunity": 18,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "enough_food": {
+            "record": 174,
+            "tick": 7,
+            "actor": 1120
+          },
+          "flip_old_zero_correct": {
+            "record": 18130,
+            "tick": 770,
+            "actor": 1001,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 449,
+              "receipt": 8229
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S7-Renewable-Fixed",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 4920,
+          "enough_food": 14538,
+          "score_changed": 5081,
+          "high_opportunity_cost": 2205,
+          "legal_flip": 2876,
+          "flip_stale_wrong": 2736,
+          "contention": 72,
+          "flip_old_zero_correct": 140,
+          "observed_arrival_without_later_gather": 6,
+          "committed_boundaries": 4255
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 12,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "enough_food": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1086
+          },
+          "score_changed": {
+            "record": 13115,
+            "tick": 700,
+            "actor": 1018
+          },
+          "high_opportunity_cost": {
+            "record": 13115,
+            "tick": 700,
+            "actor": 1018,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 17067,
+            "tick": 885,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 565,
+              "receipt": 10390
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_stale_wrong": {
+            "record": 17067,
+            "tick": 885,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 565,
+              "receipt": 10390
+            },
+            "actual_stock": 3,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "contention": {
+            "record": 22836,
+            "tick": 1156,
+            "actor": 1086
+          },
+          "flip_old_zero_correct": {
+            "record": 25445,
+            "tick": 1276,
+            "actor": 1171,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 589,
+              "receipt": 10819
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S7-Limited-Fixed",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "unknown_empty": 2173,
+          "enough_food": 5731,
+          "contention": 1,
+          "score_changed": 13200,
+          "high_opportunity_cost": 7655,
+          "legal_flip": 5545,
+          "flip_old_zero_correct": 5545,
+          "observed_arrival_without_later_gather": 12,
+          "committed_boundaries": 8459
+        },
+        "witnesses": {
+          "unknown_empty": {
+            "record": 12,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "enough_food": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1086
+          },
+          "contention": {
+            "record": 8202,
+            "tick": 448,
+            "actor": 1069
+          },
+          "score_changed": {
+            "record": 12947,
+            "tick": 632,
+            "actor": 1035
+          },
+          "high_opportunity_cost": {
+            "record": 12947,
+            "tick": 632,
+            "actor": 1035,
+            "fixed": {
+              "Invite": {
+                "to": 1120,
+                "kind": "RequestFood"
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -56,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 18065,
+            "tick": 771,
+            "actor": 1069,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 448,
+              "receipt": 8217
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 18065,
+            "tick": 771,
+            "actor": 1069,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 448,
+              "receipt": 8217
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S42-Renewable-Fixed",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 15733,
+          "unknown_empty": 5446,
+          "contention": 10,
+          "score_changed": 5453,
+          "high_opportunity_cost": 3033,
+          "legal_flip": 2420,
+          "flip_old_zero_correct": 3,
+          "flip_stale_wrong": 2417,
+          "observed_arrival_without_later_gather": 7,
+          "committed_boundaries": 4504
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1069
+          },
+          "unknown_empty": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "contention": {
+            "record": 11041,
+            "tick": 604,
+            "actor": 1001
+          },
+          "score_changed": {
+            "record": 13199,
+            "tick": 720,
+            "actor": 1018
+          },
+          "high_opportunity_cost": {
+            "record": 13199,
+            "tick": 720,
+            "actor": 1018,
+            "fixed": "Wait",
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -56,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 24
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 17037,
+            "tick": 924,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 604,
+              "receipt": 11044
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 17037,
+            "tick": 924,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 604,
+              "receipt": 11044
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_stale_wrong": {
+            "record": 17209,
+            "tick": 930,
+            "actor": 1120,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 608,
+              "receipt": 11151
+            },
+            "actual_stock": 1,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "id": "P12-S42-Limited-Fixed",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "qualification": {
+        "counts": {
+          "enough_food": 5844,
+          "unknown_empty": 2267,
+          "contention": 2,
+          "score_changed": 13090,
+          "high_opportunity_cost": 7301,
+          "legal_flip": 5789,
+          "flip_old_zero_correct": 5789,
+          "observed_arrival_without_later_gather": 12,
+          "committed_boundaries": 8431
+        },
+        "witnesses": {
+          "enough_food": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1069
+          },
+          "unknown_empty": {
+            "record": 13,
+            "tick": 1,
+            "actor": 1069,
+            "destination": 0
+          },
+          "contention": {
+            "record": 9702,
+            "tick": 532,
+            "actor": 1086
+          },
+          "score_changed": {
+            "record": 13056,
+            "tick": 644,
+            "actor": 1120
+          },
+          "high_opportunity_cost": {
+            "record": 13056,
+            "tick": 644,
+            "actor": 1120,
+            "fixed": {
+              "Invite": {
+                "to": 1086,
+                "kind": "RequestFood"
+              }
+            },
+            "changed_travel": [
+              {
+                "action": {
+                  "Travel": {
+                    "to": 1
+                  }
+                },
+                "score": -64,
+                "terms": {
+                  "hunger": 12,
+                  "investigation": 8,
+                  "local_work": 0,
+                  "opportunity": -100,
+                  "reserve": 16
+                }
+              }
+            ]
+          },
+          "legal_flip": {
+            "record": 18858,
+            "tick": 801,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 481,
+              "receipt": 8752
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          },
+          "flip_old_zero_correct": {
+            "record": 18858,
+            "tick": 801,
+            "actor": 1018,
+            "destination": 1,
+            "belief": {
+              "place": 1,
+              "stock": 0,
+              "observed_at": 481,
+              "receipt": 8752
+            },
+            "actual_stock": 0,
+            "fixed": "Wait",
+            "investigate": {
+              "Travel": {
+                "to": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "meaning": "Actual new Fixed decisions only; counterfactual registered local scores are eligibility evidence, not independent confirmation of a useful policy. All conditions conjunctive. Failure ends treatment permission; no retuning."
+}

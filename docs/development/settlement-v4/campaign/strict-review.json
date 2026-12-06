@@ -1,0 +1,755 @@
+{
+  "schema": "settlement-v4-strict-fixed-review/v1",
+  "GO": true,
+  "original_gate_GO": true,
+  "strict_high_opportunity_cost_count": 77354,
+  "worlds": [
+    {
+      "config": {
+        "id": "P8-S1-Finite-Fixed",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3819,
+      "credited_winner_only_decisions": 7076,
+      "witness": {
+        "record": 5692,
+        "tick": 436,
+        "actor": 1018,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -56,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "9f4c93945353e5f66e8160ad5f250a695cda7d6fd5aecc873b3e5825fe82040c"
+    },
+    {
+      "config": {
+        "id": "P8-S7-Finite-Fixed",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3774,
+      "credited_winner_only_decisions": 6923,
+      "witness": {
+        "record": 5179,
+        "tick": 420,
+        "actor": 1018,
+        "actual_fixed": {
+          "Invite": {
+            "to": 1120,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate_selected": {
+          "Invite": {
+            "to": 1120,
+            "kind": "RequestFood"
+          }
+        },
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "70c597d301440b64e07fef455e92e1296fcb4798309a9a61cd7e701624b6e3dd"
+    },
+    {
+      "config": {
+        "id": "P8-S42-Finite-Fixed",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3567,
+      "credited_winner_only_decisions": 7109,
+      "witness": {
+        "record": 6371,
+        "tick": 484,
+        "actor": 1069,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -48,
+            "terms": {
+              "hunger": 12,
+              "investigation": 24,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "59addcf72e8d80166555f22e58586ffc6fd70b53ffb46ebe516c77971b07570e"
+    },
+    {
+      "config": {
+        "id": "P12-S1-Finite-Fixed",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 8074,
+      "credited_winner_only_decisions": 6826,
+      "witness": {
+        "record": 9204,
+        "tick": 449,
+        "actor": 1001,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "94d12d59a34562a39abb31f1509427349a797a1399ebb400027862d2b6f79923"
+    },
+    {
+      "config": {
+        "id": "P12-S7-Finite-Fixed",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 8640,
+      "credited_winner_only_decisions": 6132,
+      "witness": {
+        "record": 9902,
+        "tick": 472,
+        "actor": 1137,
+        "actual_fixed": {
+          "Invite": {
+            "to": 1188,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate_selected": {
+          "Invite": {
+            "to": 1188,
+            "kind": "RequestFood"
+          }
+        },
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "a1c33cbc3729787f952e3eab09489ff0eff146a8797329ba7f7afc5d1d0ce9f1"
+    },
+    {
+      "config": {
+        "id": "P12-S42-Finite-Fixed",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Finite",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 8159,
+      "credited_winner_only_decisions": 6514,
+      "witness": {
+        "record": 9875,
+        "tick": 484,
+        "actor": 1120,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "c925131c72a7954eb35ba8300ccde08f0ccd025324420b9879fcc77e62a98dfc"
+    },
+    {
+      "config": {
+        "id": "P8-S1-Renewable-Fixed",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 161,
+      "credited_winner_only_decisions": 1149,
+      "witness": {
+        "record": 9114,
+        "tick": 736,
+        "actor": 1120,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -40,
+            "terms": {
+              "hunger": 12,
+              "investigation": 24,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "197e1cb05dc1a16297b34e0aedf161fcde407fb8a083717c5b93cbf389682f34"
+    },
+    {
+      "config": {
+        "id": "P8-S1-Limited-Fixed",
+        "population": 8,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3361,
+      "credited_winner_only_decisions": 6457,
+      "witness": {
+        "record": 6590,
+        "tick": 528,
+        "actor": 1069,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "c6098dcca1effef6ab235e9e6b87dba335e0de09d76f26ff53504629cf8643ed"
+    },
+    {
+      "config": {
+        "id": "P8-S7-Renewable-Fixed",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 164,
+      "credited_winner_only_decisions": 1075,
+      "witness": {
+        "record": 9835,
+        "tick": 804,
+        "actor": 1069,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -40,
+            "terms": {
+              "hunger": 12,
+              "investigation": 24,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "c8dd843828bc2b34a089d338694b1e484d9f9319a9fa56d8cfcbd33d5c3195dd"
+    },
+    {
+      "config": {
+        "id": "P8-S7-Limited-Fixed",
+        "population": 8,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3361,
+      "credited_winner_only_decisions": 6284,
+      "witness": {
+        "record": 6434,
+        "tick": 524,
+        "actor": 1120,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "dd0374870f56bae8ea24d21dd785b348c20b821a51d5c74b55b422ddbbe804ef"
+    },
+    {
+      "config": {
+        "id": "P8-S42-Renewable-Fixed",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 552,
+      "credited_winner_only_decisions": 1830,
+      "witness": {
+        "record": 9883,
+        "tick": 804,
+        "actor": 1120,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "e7d1c2b3f1d681ca2ee84f87814fe946bb70ef94aca6ab5d3f09f10153ea3493"
+    },
+    {
+      "config": {
+        "id": "P8-S42-Limited-Fixed",
+        "population": 8,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3116,
+      "credited_winner_only_decisions": 6471,
+      "witness": {
+        "record": 6944,
+        "tick": 564,
+        "actor": 1120,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "41cb72d5f1e02bf8dce81bd4d04fbdaf0019ff32bb46a167cb7e80788280f34a"
+    },
+    {
+      "config": {
+        "id": "P12-S1-Renewable-Fixed",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3160,
+      "credited_winner_only_decisions": 2528,
+      "witness": {
+        "record": 12671,
+        "tick": 684,
+        "actor": 1171,
+        "actual_fixed": {
+          "Invite": {
+            "to": 1069,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate_selected": {
+          "Invite": {
+            "to": 1069,
+            "kind": "RequestFood"
+          }
+        },
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "923c7fc33e73947320538e983c663e81594f6bd739a56d3b4e3bbdad50383d7d"
+    },
+    {
+      "config": {
+        "id": "P12-S1-Limited-Fixed",
+        "population": 12,
+        "seed": 1,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 7252,
+      "credited_winner_only_decisions": 6102,
+      "witness": {
+        "record": 12453,
+        "tick": 616,
+        "actor": 1086,
+        "actual_fixed": {
+          "Invite": {
+            "to": 1018,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate_selected": {
+          "Invite": {
+            "to": 1018,
+            "kind": "RequestFood"
+          }
+        },
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -56,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "28acdadc38fb8e9a9e5dbcf1b3533b89537618f379de356f8b79935d159d803a"
+    },
+    {
+      "config": {
+        "id": "P12-S7-Renewable-Fixed",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 2205,
+      "credited_winner_only_decisions": 2876,
+      "witness": {
+        "record": 13115,
+        "tick": 700,
+        "actor": 1018,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "06cd1e9a809e9b78259fdc804427f0aeb0ca5712ceabddb994971751759c62a0"
+    },
+    {
+      "config": {
+        "id": "P12-S7-Limited-Fixed",
+        "population": 12,
+        "seed": 7,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 7655,
+      "credited_winner_only_decisions": 5545,
+      "witness": {
+        "record": 12947,
+        "tick": 632,
+        "actor": 1035,
+        "actual_fixed": {
+          "Invite": {
+            "to": 1120,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate_selected": {
+          "Invite": {
+            "to": 1120,
+            "kind": "RequestFood"
+          }
+        },
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -56,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "c1cad331847d7c59df7ca8a9b6172f2c53f62c5af7db43508ada8e6298321a53"
+    },
+    {
+      "config": {
+        "id": "P12-S42-Renewable-Fixed",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Renewable",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 3033,
+      "credited_winner_only_decisions": 2420,
+      "witness": {
+        "record": 13199,
+        "tick": 720,
+        "actor": 1018,
+        "actual_fixed": "Wait",
+        "investigate_selected": "Wait",
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -56,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "174d554fae13ff305e561828ac76a583ad1203de87561d9b3d42346e219d3c5f"
+    },
+    {
+      "config": {
+        "id": "P12-S42-Limited-Fixed",
+        "population": 12,
+        "seed": 42,
+        "horizon": 2048,
+        "split": 1025,
+        "environment": "Limited",
+        "policy": "Fixed"
+      },
+      "strict_losing_investigation_decisions": 7301,
+      "credited_winner_only_decisions": 5789,
+      "witness": {
+        "record": 13056,
+        "tick": 644,
+        "actor": 1120,
+        "actual_fixed": {
+          "Invite": {
+            "to": 1086,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate_selected": {
+          "Invite": {
+            "to": 1086,
+            "kind": "RequestFood"
+          }
+        },
+        "losing_travel_candidates": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "fixed_checkpoint_raw_sha256": "d9868fc103e89ef77b520d70fc1fc480ef1e177970d05003d8d868d98d707f4d"
+    }
+  ],
+  "review_source_sha256": "fb04e18c6e800104df513493b6466559678a9cd624bcf5067798db8d87e2d484",
+  "original_qualification_sha256": "117ea362bc173a2b2befc6249f697425d543188dc873c2549d702caafe897d25",
+  "meaning": "Registered criterion4 requires at least one positive-credit Travel candidate losing to another selected action; a credited winner alone is excluded. Other conjunctive criteria remain original and unchanged. No parameter, matrix, threshold or original frozen source changes. Both original gate and strict review must pass and be published before treatment."
+}

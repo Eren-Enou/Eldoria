@@ -19,9 +19,18 @@ Fresh001–026/027/I1 custody passes after restoring source-bound root attribute
 scoped new V4 attributes apply only to new outputs. Development failures retained
 in qualification-before-fixed.json and target/settlement-v4/logs.
 
-Next: publish source freeze/qualification, then all18 main Fixed worlds. Each must
-project exactly to its sealed V3 original and pass replay/reopen/independent/index
-gates. Publish the conjunctive actual-Fixed qualification before any Investigate
-world; NO-GO blocks treatment. No main2048 V4 worlds run yet. Scratch8GiB, retained
-1GiB, shared cache8GiB, free20GiB; no implicit failure resume or automatic cleanup.
+Source/qualification publishedcaf70bc. All18 main Fixed worlds now pass exact V3
+projection, native replay/reopen, independent middle/final/repeat and index/privacy.
+Original42-condition gate GO. Separate strict review published5475540 preserves
+the27-binding freeze and corrects broad opportunity-cost classification;77354
+genuine losing-credit decisions versus original77360 (six credited winners).
+Two review tests pass. See ../settlement-v4-fixed-gate.md and campaign/strict-review.json.
+
+Next: publish complete Fixed evidence and both GO results; then enter treatment
+only via tools/settlement-discovery-review/run_treatment.py. It guards published
+review/source/input bindings before invoking the frozen Investigate phase.
+No registered Investigate world run yet. Exactly18 allowed, unchanged rule/matrix.
+Scratch8GiB, retained1GiB, shared cache8GiB, free20GiB; no implicit failure resume
+or automatic cleanup. Frozen original sources remain exact; do not add/edit Python
+inside tools/settlement-discovery while main execution is active.
 Keep old product sources/saves/indices and001–027 unchanged. No028/adoption/GUI.

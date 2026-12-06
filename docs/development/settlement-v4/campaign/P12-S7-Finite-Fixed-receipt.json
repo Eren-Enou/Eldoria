@@ -1,0 +1,218 @@
+{
+  "config": {
+    "id": "P12-S7-Finite-Fixed",
+    "population": 12,
+    "seed": 7,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Finite",
+    "policy": "Fixed"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P12-S7-Finite-Fixed-initial.json.gz",
+      "raw_sha256": "1cffb0dd963015b812e914a80d656085509c9f879aa07bfe8f6623a86610f34e",
+      "gzip_sha256": "fdfe3e06e170f7b87b26e1a5fa715ce3a5e357f885c64cd7ce6de82f9ad89b41",
+      "raw_bytes": 2913,
+      "gzip_bytes": 827
+    },
+    "middle": {
+      "file": "P12-S7-Finite-Fixed-middle.json.gz",
+      "raw_sha256": "75e6226f91d2554b5f6cbeece48e3420640bfdadb39481f245325d5dc39f8f31",
+      "gzip_sha256": "c57e96ddc0b79b8d631cdb133f6a1029200bea9dbdf09b47b275dac61980088c",
+      "raw_bytes": 30188296,
+      "gzip_bytes": 1615316
+    },
+    "final": {
+      "file": "P12-S7-Finite-Fixed-final.json.gz",
+      "raw_sha256": "a1c33cbc3729787f952e3eab09489ff0eff146a8797329ba7f7afc5d1d0ce9f1",
+      "gzip_sha256": "86f6b90f1e397a1e2fe9dde713963da561febf17b7c84901c78bb83c9b28a44d",
+      "raw_bytes": 65822031,
+      "gzip_bytes": 3765584
+    }
+  },
+  "analysis": {
+    "file": "P12-S7-Finite-Fixed-analysis.json.gz",
+    "raw_sha256": "af4eb48dea9f0e611d608f20a7b32366620628e5c506842292c975c1c68dfa74",
+    "gzip_sha256": "4334a7813dc0a3fdaa9861810e1f849d100215ec60091b200718d07542c48649",
+    "raw_bytes": 4147735,
+    "gzip_bytes": 584682
+  },
+  "causal": {
+    "file": "P12-S7-Finite-Fixed-causal.json.gz",
+    "raw_sha256": "b04023a663b163f04ef633e3b3927742719f1af1b2f840f53e8782e1317d4d7b",
+    "gzip_sha256": "862ed1803850b2a97d30d23da28fe9fc1f98ae271ca147d3efedde2c409bc715",
+    "raw_bytes": 638721,
+    "gzip_bytes": 110273
+  },
+  "qualification": {
+    "counts": {
+      "unknown_empty": 1524,
+      "enough_food": 3981,
+      "contention": 2,
+      "score_changed": 14772,
+      "high_opportunity_cost": 8640,
+      "legal_flip": 6132,
+      "flip_old_zero_correct": 6132,
+      "observed_arrival_without_later_gather": 15,
+      "committed_boundaries": 9075
+    },
+    "witnesses": {
+      "unknown_empty": {
+        "record": 12,
+        "tick": 1,
+        "actor": 1069,
+        "destination": 0
+      },
+      "enough_food": {
+        "record": 13,
+        "tick": 1,
+        "actor": 1086
+      },
+      "contention": {
+        "record": 5970,
+        "tick": 328,
+        "actor": 1120
+      },
+      "score_changed": {
+        "record": 9902,
+        "tick": 472,
+        "actor": 1137
+      },
+      "high_opportunity_cost": {
+        "record": 9902,
+        "tick": 472,
+        "actor": 1137,
+        "fixed": {
+          "Invite": {
+            "to": 1188,
+            "kind": "RequestFood"
+          }
+        },
+        "changed_travel": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -64,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ]
+      },
+      "legal_flip": {
+        "record": 16416,
+        "tick": 649,
+        "actor": 1120,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 328,
+          "receipt": 5991
+        },
+        "actual_stock": 0,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      },
+      "flip_old_zero_correct": {
+        "record": 16416,
+        "tick": 649,
+        "actor": 1120,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 328,
+          "receipt": 5991
+        },
+        "actual_stock": 0,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      }
+    }
+  },
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 68105,
+    "terminal_prefix": "975220467bdbeb91a1c03c870051cabe1845887a8617557bbdcadb0b257c465e",
+    "world": "bd82c70230f1a8e31440acd2f5f92b4bf4e49a8d1f6d402e4eb5c46ed205b4eb",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 39858176,
+  "index_sha256": "dfce32b94aa093e29253d2efd00b37e0586c9151849200b5318dacdd5d8f46a3",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S7-Finite-Fixed\\initial.json",
+        "--policy",
+        "Fixed",
+        "--environment",
+        "Finite",
+        "--population",
+        "12",
+        "--seed",
+        "7",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.03721189999487251
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S7-Finite-Fixed\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S7-Finite-Fixed\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.5513301999890245
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S7-Finite-Fixed\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S7-Finite-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.206018800032325
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S7-Finite-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 3.129659299971536
+    }
+  ],
+  "fixed_parent_projection_exact": true,
+  "process_isolated": true
+}

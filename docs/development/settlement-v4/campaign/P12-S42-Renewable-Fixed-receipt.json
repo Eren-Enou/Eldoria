@@ -1,0 +1,233 @@
+{
+  "config": {
+    "id": "P12-S42-Renewable-Fixed",
+    "population": 12,
+    "seed": 42,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Fixed"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P12-S42-Renewable-Fixed-initial.json.gz",
+      "raw_sha256": "4d71332b724c9bd386b3099cbebfd089dc40d25c31469802868c5d8c85245f0c",
+      "gzip_sha256": "1bfa2085cf07b959a458cbc69e8850f03e851c26aa8a664ce3253525462688ba",
+      "raw_bytes": 2929,
+      "gzip_bytes": 826
+    },
+    "middle": {
+      "file": "P12-S42-Renewable-Fixed-middle.json.gz",
+      "raw_sha256": "eed7c9da531ef11e5a37b3d8fd2662c0b2e0c30daf2235dee1a946e960e0ff47",
+      "gzip_sha256": "718ca5274266129c99ce27f0868924603970a372a357447a036ae4fbda35b873",
+      "raw_bytes": 23728660,
+      "gzip_bytes": 778122
+    },
+    "final": {
+      "file": "P12-S42-Renewable-Fixed-final.json.gz",
+      "raw_sha256": "174d554fae13ff305e561828ac76a583ad1203de87561d9b3d42346e219d3c5f",
+      "gzip_sha256": "b1b5575e7e54788ca723a0a4e6e319d6d7863579864f759bfb1e28a3ac8b9bff",
+      "raw_bytes": 52508102,
+      "gzip_bytes": 2168203
+    }
+  },
+  "analysis": {
+    "file": "P12-S42-Renewable-Fixed-analysis.json.gz",
+    "raw_sha256": "012264241f640ffa37beff20cc2152b17721849c81553904f4905d1679cfa860",
+    "gzip_sha256": "7b72be65e33e0137f7d0de74cb44b769d580804700c234647107ab26f9696525",
+    "raw_bytes": 2000332,
+    "gzip_bytes": 288443
+  },
+  "causal": {
+    "file": "P12-S42-Renewable-Fixed-causal.json.gz",
+    "raw_sha256": "d990f2e9c17017959d947a500f940e3b223ba7ecf328e44d5a00cf6465f813fa",
+    "gzip_sha256": "c0fd289c75f6a5f187112d37f34f83202d18757f8861547f40a5a4bf6b1fb027",
+    "raw_bytes": 359085,
+    "gzip_bytes": 56758
+  },
+  "qualification": {
+    "counts": {
+      "enough_food": 15733,
+      "unknown_empty": 5446,
+      "contention": 10,
+      "score_changed": 5453,
+      "high_opportunity_cost": 3033,
+      "legal_flip": 2420,
+      "flip_old_zero_correct": 3,
+      "flip_stale_wrong": 2417,
+      "observed_arrival_without_later_gather": 7,
+      "committed_boundaries": 4504
+    },
+    "witnesses": {
+      "enough_food": {
+        "record": 13,
+        "tick": 1,
+        "actor": 1069
+      },
+      "unknown_empty": {
+        "record": 13,
+        "tick": 1,
+        "actor": 1069,
+        "destination": 0
+      },
+      "contention": {
+        "record": 11041,
+        "tick": 604,
+        "actor": 1001
+      },
+      "score_changed": {
+        "record": 13199,
+        "tick": 720,
+        "actor": 1018
+      },
+      "high_opportunity_cost": {
+        "record": 13199,
+        "tick": 720,
+        "actor": 1018,
+        "fixed": "Wait",
+        "changed_travel": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -56,
+            "terms": {
+              "hunger": 12,
+              "investigation": 8,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "legal_flip": {
+        "record": 17037,
+        "tick": 924,
+        "actor": 1018,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 604,
+          "receipt": 11044
+        },
+        "actual_stock": 0,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      },
+      "flip_old_zero_correct": {
+        "record": 17037,
+        "tick": 924,
+        "actor": 1018,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 604,
+          "receipt": 11044
+        },
+        "actual_stock": 0,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      },
+      "flip_stale_wrong": {
+        "record": 17209,
+        "tick": 930,
+        "actor": 1120,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 608,
+          "receipt": 11151
+        },
+        "actual_stock": 1,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      }
+    }
+  },
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 47036,
+    "terminal_prefix": "9a6781b4ef92c09542933135e248a828824d239b20a0557b2f499aa65ab8ac5e",
+    "world": "ee28a9cdc9713d232d25fe1d7561782c7dff3b7c135e7912b8af3d7f358dd2e1",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 28368896,
+  "index_sha256": "fc012d3e5278057ab5747c7f55f3de0c7061b6e828b78208756475de98db0779",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S42-Renewable-Fixed\\initial.json",
+        "--policy",
+        "Fixed",
+        "--environment",
+        "Renewable",
+        "--population",
+        "12",
+        "--seed",
+        "42",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.03996769996592775
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S42-Renewable-Fixed\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S42-Renewable-Fixed\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.46722089999821037
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S42-Renewable-Fixed\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S42-Renewable-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.4658519999939017
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P12-S42-Renewable-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.45994560001418
+    }
+  ],
+  "fixed_parent_projection_exact": true,
+  "process_isolated": true
+}

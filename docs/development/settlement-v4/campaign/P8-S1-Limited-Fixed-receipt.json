@@ -1,0 +1,217 @@
+{
+  "config": {
+    "id": "P8-S1-Limited-Fixed",
+    "population": 8,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Limited",
+    "policy": "Fixed"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P8-S1-Limited-Fixed-initial.json.gz",
+      "raw_sha256": "d6d876135ec79b1789377997b71fa0894dcdd5e8cc1ec87c105f617657f376c1",
+      "gzip_sha256": "302cd59f9a5db6a19877a4a66713cf8792bed5e0a89865948ce147fd82e765ca",
+      "raw_bytes": 2245,
+      "gzip_bytes": 759
+    },
+    "middle": {
+      "file": "P8-S1-Limited-Fixed-middle.json.gz",
+      "raw_sha256": "d28cf2fd8109e67d487505ea80d5eb408f49fdab24afff5f8844cb62b72300cc",
+      "gzip_sha256": "13f35a18af2fed6e053b1fa1c870630b9f30f14918bd12ee0e3779f1020bf355",
+      "raw_bytes": 17528493,
+      "gzip_bytes": 491783
+    },
+    "final": {
+      "file": "P8-S1-Limited-Fixed-final.json.gz",
+      "raw_sha256": "c6098dcca1effef6ab235e9e6b87dba335e0de09d76f26ff53504629cf8643ed",
+      "gzip_sha256": "b3489abaf2721bdcf1c46cb2f9dc9204e4df7cadf3b9f16f84c8b9ab944cfae9",
+      "raw_bytes": 38087856,
+      "gzip_bytes": 1154857
+    }
+  },
+  "analysis": {
+    "file": "P8-S1-Limited-Fixed-analysis.json.gz",
+    "raw_sha256": "53ca9fa3cba83dae52fff0fff16435a79b1e1d6372814faf1ace963d80d70afc",
+    "gzip_sha256": "5c80f4b2966001e5451de3243e2a3538da56277310cd662bf8e6d28546cd55ac",
+    "raw_bytes": 1767991,
+    "gzip_bytes": 241375
+  },
+  "causal": {
+    "file": "P8-S1-Limited-Fixed-causal.json.gz",
+    "raw_sha256": "d7fb67e1aa5e1712aa108f8310d69c397861555e02bfd74cfa24fe2ff536de11",
+    "gzip_sha256": "a73dbccd72e83d545d43b3b55f488a3332dfaf0f5e2e4a8e000e6a6b31d4af46",
+    "raw_bytes": 288997,
+    "gzip_bytes": 46551
+  },
+  "qualification": {
+    "counts": {
+      "unknown_empty": 1506,
+      "score_changed": 9818,
+      "legal_flip": 6456,
+      "high_opportunity_cost": 3362,
+      "enough_food": 3669,
+      "contention": 3,
+      "flip_old_zero_correct": 6454,
+      "observed_arrival_without_later_gather": 7,
+      "committed_boundaries": 3519
+    },
+    "witnesses": {
+      "unknown_empty": {
+        "record": 9,
+        "tick": 1,
+        "actor": 1120,
+        "destination": 0
+      },
+      "score_changed": {
+        "record": 13,
+        "tick": 1,
+        "actor": 1052
+      },
+      "legal_flip": {
+        "record": 13,
+        "tick": 1,
+        "actor": 1052,
+        "destination": 1,
+        "belief": null,
+        "actual_stock": 56,
+        "fixed": {
+          "Invite": {
+            "to": 1001,
+            "kind": "RequestFood"
+          }
+        },
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      },
+      "high_opportunity_cost": {
+        "record": 81,
+        "tick": 4,
+        "actor": 1052,
+        "fixed": {
+          "Travel": {
+            "to": 1
+          }
+        },
+        "changed_travel": [
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 174,
+            "terms": {
+              "hunger": 12,
+              "investigation": 120,
+              "local_work": 0,
+              "opportunity": 18,
+              "reserve": 24
+            }
+          }
+        ]
+      },
+      "enough_food": {
+        "record": 125,
+        "tick": 7,
+        "actor": 1120
+      },
+      "contention": {
+        "record": 4600,
+        "tick": 372,
+        "actor": 1018
+      },
+      "flip_old_zero_correct": {
+        "record": 9490,
+        "tick": 696,
+        "actor": 1052,
+        "destination": 1,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 376,
+          "receipt": 4663
+        },
+        "actual_stock": 0,
+        "fixed": "Wait",
+        "investigate": {
+          "Travel": {
+            "to": 1
+          }
+        }
+      }
+    }
+  },
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 35151,
+    "terminal_prefix": "8567f705a406da4eeaedb1927ea10ba571bae3ae45b25b8369014f48a053c5aa",
+    "world": "c112f131c54d75a0b4e8080fca9633bc0f592201117f34ac0cd82305386b0bec",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 21200896,
+  "index_sha256": "4a736a4e595d5f81f8b2a3f7e757e91788471ef93e149c5124512fcf3e27a190",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S1-Limited-Fixed\\initial.json",
+        "--policy",
+        "Fixed",
+        "--environment",
+        "Limited",
+        "--population",
+        "8",
+        "--seed",
+        "1",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.0389695999911055
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S1-Limited-Fixed\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S1-Limited-Fixed\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.413418099982664
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S1-Limited-Fixed\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S1-Limited-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 0.9009660999872722
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S1-Limited-Fixed\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.804019600036554
+    }
+  ],
+  "fixed_parent_projection_exact": true,
+  "process_isolated": true
+}
