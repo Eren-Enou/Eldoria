@@ -10,7 +10,9 @@ After native/readers qualification and published source-freeze.json:
 python -B tools/settlement-discovery/v4_campaign.py Fixed --output docs/development/settlement-v4/campaign --scratch target/settlement-v4/campaign
 # Commit/push all Fixed evidence, fixed-receipt.json and qualification.json.
 # Proceed only if all registered requirements are true; otherwise publish NO-GO.
-python -B tools/settlement-discovery/v4_campaign.py Investigate --output docs/development/settlement-v4/campaign --scratch target/settlement-v4/campaign
+python -B tools/settlement-discovery-review/qualification_review.py docs/development/settlement-v4/campaign --output docs/development/settlement-v4/campaign/strict-review.json
+# Publish strict review results as well; both gates must pass.
+python -B tools/settlement-discovery-review/run_treatment.py
 python -B tools/settlement-discovery/v4_report.py docs/development/settlement-v4/campaign --output docs/development/settlement-v4/findings.json
 python -B tools/settlement-discovery/v4_life.py
 python -B tools/settlement-discovery/v4_delivery.py
@@ -42,3 +44,10 @@ is active. Report post-outcome corrections separately without retuning the score
 After validated work, optional storage reporting/dry run is documented in
 docs/development/storage-maintenance.md. No automatic cleanup, evidence removal,
 scientific regeneration, old-save migration or per-world compilation root.
+
+The independent pre-treatment strict review corrects the broad original
+high_opportunity_cost counter, which can include an already-winning boosted trip.
+Use run_treatment.py for treatment entry; it enforces publication and exact input
+bindings for both original and strict gates. The27-binding runtime/reader/driver
+freeze stays exact; the review has separate published source bindings. See
+docs/development/settlement-v4/qualification-review-plan.md.

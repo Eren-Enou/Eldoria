@@ -1,0 +1,11 @@
+{
+  "schema": "settlement-v4-strict-review-source/v1",
+  "bindings_lf": {
+    "tools/settlement-discovery-review/qualification_review.py": "60247beb7b18555ca5dffbe4aaf6719b19d1da8ba32bc905a35b894a90c9d397",
+    "tools/settlement-discovery-review/run_treatment.py": "27ff8a4bbd7eb54e6a22d974eee3c81d49ec3488b1f31f3ca5741060c5fe4d43",
+    "tools/settlement-discovery-review/test_review.py": "571508b6bfd67da675ac8c94c1838015e7f2e62c47c5d8ba56fe27bb7982a2e7",
+    "docs/development/settlement-v4/qualification-review-plan.md": "8f09b2cf61d362c825dd4c926c220a4a00a2c3e594a3698e04b066c0bd685900",
+    "docs/development/settlement-v4/source-freeze.json": "cd35689d4daa06d53c6b61dfbce6a2934aff6e1e8da987c7cd07bedc9d02cf17"
+  },
+  "native_runtime_unchanged": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc"
+}
