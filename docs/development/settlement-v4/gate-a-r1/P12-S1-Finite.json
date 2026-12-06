@@ -1,0 +1,1867 @@
+{
+  "id": "P12-S1-Finite",
+  "config": {
+    "id": "P12-S1-Finite",
+    "population": 12,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Finite"
+  },
+  "decisions": 24251,
+  "travel_candidates": 16543,
+  "counts": {
+    "enough_food_decisions": 3816,
+    "memory_full_decisions": 22416,
+    "prior_arrival_but_no_retained_arrival_decisions": 20051,
+    "all:A_available_not_known": 3668,
+    "all:D_unknown_retained": 5172,
+    "all:positive_travel_loses_competition": 73,
+    "hungry_unknown_empty": 1,
+    "hungry_old_zero_correct": 18676,
+    "hungry_legal_available_nonpositive_travel": 0,
+    "hungry_positive_travel_loses": 11,
+    "all:unknown_empty": 1504,
+    "inadequate_decisions": 18688,
+    "A_available_not_known": 12,
+    "D_unknown_retained": 13,
+    "all:E_old_zero": 20671,
+    "all:old_zero_remains_correct": 20671,
+    "E_old_zero": 18676,
+    "all:F_insufficient_horizon": 12
+  },
+  "observation_age_bins": {
+    "unknown": 5172,
+    "recent_0_7": 75,
+    "intermediate_8_63": 853,
+    "old_64_plus": 20671
+  },
+  "F_committed_actor_boundaries": 9114,
+  "memory_evictions": 17077,
+  "arrivals": 20,
+  "arrival_positive": 7,
+  "arrival_empty": 13,
+  "arrival_observed_without_later_gather": 13,
+  "journey_witnesses": [
+    {
+      "arrival": {
+        "record": 85,
+        "tick": 4,
+        "destination": 1
+      },
+      "actor": 1154,
+      "observed": {
+        "record": 86,
+        "tick": 4,
+        "place": 1,
+        "stock": 82,
+        "observed_at": 4,
+        "receipt": 86
+      },
+      "first_later_decision": {
+        "record": 107,
+        "tick": 4,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 107,
+        "tick": 4
+      }
+    },
+    {
+      "arrival": {
+        "record": 138,
+        "tick": 6,
+        "destination": 1
+      },
+      "actor": 1001,
+      "observed": {
+        "record": 139,
+        "tick": 6,
+        "place": 1,
+        "stock": 80,
+        "observed_at": 6,
+        "receipt": 139
+      },
+      "first_later_decision": {
+        "record": 147,
+        "tick": 6,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 147,
+        "tick": 6
+      }
+    },
+    {
+      "arrival": {
+        "record": 140,
+        "tick": 6,
+        "destination": 1
+      },
+      "actor": 1052,
+      "observed": {
+        "record": 141,
+        "tick": 6,
+        "place": 1,
+        "stock": 80,
+        "observed_at": 6,
+        "receipt": 141
+      },
+      "first_later_decision": {
+        "record": 144,
+        "tick": 6,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 144,
+        "tick": 6
+      }
+    },
+    {
+      "arrival": {
+        "record": 162,
+        "tick": 7,
+        "destination": 1
+      },
+      "actor": 1103,
+      "observed": {
+        "record": 163,
+        "tick": 7,
+        "place": 1,
+        "stock": 77,
+        "observed_at": 7,
+        "receipt": 163
+      },
+      "first_later_decision": {
+        "record": 171,
+        "tick": 7,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 171,
+        "tick": 7
+      }
+    },
+    {
+      "arrival": {
+        "record": 5939,
+        "tick": 327,
+        "destination": 0
+      },
+      "actor": 1171,
+      "observed": {
+        "record": 5940,
+        "tick": 327,
+        "place": 0,
+        "stock": 0,
+        "observed_at": 327,
+        "receipt": 5940
+      },
+      "first_later_decision": {
+        "record": 5947,
+        "tick": 327,
+        "selected": "Wait"
+      },
+      "first_later_gather": null
+    },
+    {
+      "arrival": {
+        "record": 6022,
+        "tick": 331,
+        "destination": 2
+      },
+      "actor": 1001,
+      "observed": {
+        "record": 6023,
+        "tick": 331,
+        "place": 2,
+        "stock": 3,
+        "observed_at": 331,
+        "receipt": 6023
+      },
+      "first_later_decision": {
+        "record": 6035,
+        "tick": 331,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 6035,
+        "tick": 331
+      }
+    },
+    {
+      "arrival": {
+        "record": 6024,
+        "tick": 331,
+        "destination": 0
+      },
+      "actor": 1069,
+      "observed": {
+        "record": 6025,
+        "tick": 331,
+        "place": 0,
+        "stock": 0,
+        "observed_at": 331,
+        "receipt": 6025
+      },
+      "first_later_decision": {
+        "record": 6028,
+        "tick": 331,
+        "selected": "Wait"
+      },
+      "first_later_gather": null
+    },
+    {
+      "arrival": {
+        "record": 6100,
+        "tick": 335,
+        "destination": 2
+      },
+      "actor": 1052,
+      "observed": {
+        "record": 6101,
+        "tick": 335,
+        "place": 2,
+        "stock": 1,
+        "observed_at": 335,
+        "receipt": 6101
+      },
+      "first_later_decision": {
+        "record": 6113,
+        "tick": 335,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 6113,
+        "tick": 335
+      }
+    },
+    {
+      "arrival": {
+        "record": 6102,
+        "tick": 335,
+        "destination": 2
+      },
+      "actor": 1103,
+      "observed": {
+        "record": 6103,
+        "tick": 335,
+        "place": 2,
+        "stock": 1,
+        "observed_at": 335,
+        "receipt": 6103
+      },
+      "first_later_decision": {
+        "record": 6105,
+        "tick": 335,
+        "selected": "Gather"
+      },
+      "first_later_gather": {
+        "record": 6105,
+        "tick": 335
+      }
+    },
+    {
+      "arrival": {
+        "record": 6185,
+        "tick": 339,
+        "destination": 1
+      },
+      "actor": 1086,
+      "observed": {
+        "record": 6186,
+        "tick": 339,
+        "place": 1,
+        "stock": 0,
+        "observed_at": 339,
+        "receipt": 6186
+      },
+      "first_later_decision": {
+        "record": 6192,
+        "tick": 339,
+        "selected": {
+          "Travel": {
+            "to": 0
+          }
+        }
+      },
+      "first_later_gather": null
+    },
+    {
+      "arrival": {
+        "record": 6187,
+        "tick": 339,
+        "destination": 0
+      },
+      "actor": 1120,
+      "observed": {
+        "record": 6188,
+        "tick": 339,
+        "place": 0,
+        "stock": 0,
+        "observed_at": 339,
+        "receipt": 6188
+      },
+      "first_later_decision": {
+        "record": 6194,
+        "tick": 339,
+        "selected": "Wait"
+      },
+      "first_later_gather": null
+    },
+    {
+      "arrival": {
+        "record": 6225,
+        "tick": 341,
+        "destination": 0
+      },
+      "actor": 1086,
+      "observed": {
+        "record": 6226,
+        "tick": 341,
+        "place": 0,
+        "stock": 0,
+        "observed_at": 341,
+        "receipt": 6226
+      },
+      "first_later_decision": {
+        "record": 6234,
+        "tick": 341,
+        "selected": "Wait"
+      },
+      "first_later_gather": null
+    }
+  ],
+  "witnesses": {
+    "A_available_not_known": [
+      {
+        "record": 14,
+        "tick": 1,
+        "actor": 1137,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 84,
+        "hunger": 64,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": 8,
+          "terms": {
+            "hunger": 12,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 79,
+            "terms": {
+              "hunger": 64,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 74,
+            "terms": {
+              "need": 32,
+              "reserve": 12,
+              "self_reliance": 14,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 8,
+            "terms": {
+              "hunger": 12,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1035,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1086,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1188,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 18,
+        "tick": 1,
+        "actor": 1001,
+        "place": 0,
+        "destination": 1,
+        "actual_stock": 84,
+        "hunger": 66,
+        "food": 1,
+        "reserve_goal": 2,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": 39,
+          "terms": {
+            "hunger": 13,
+            "local_work": 0,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 81,
+            "terms": {
+              "hunger": 66,
+              "relief": 15
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 39,
+            "terms": {
+              "hunger": 13,
+              "local_work": 0,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 19,
+        "tick": 1,
+        "actor": 1018,
+        "place": 1,
+        "destination": 2,
+        "actual_stock": 48,
+        "hunger": 74,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 2
+            }
+          },
+          "score": 10,
+          "terms": {
+            "hunger": 14,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 89,
+            "terms": {
+              "hunger": 74,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 72,
+            "terms": {
+              "need": 37,
+              "reserve": 12,
+              "self_reliance": 7,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 0
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 2
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1069,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1120,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1171,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      }
+    ],
+    "D_unknown_retained": [
+      {
+        "record": 14,
+        "tick": 1,
+        "actor": 1137,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 84,
+        "hunger": 64,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": 8,
+          "terms": {
+            "hunger": 12,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 79,
+            "terms": {
+              "hunger": 64,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 74,
+            "terms": {
+              "need": 32,
+              "reserve": 12,
+              "self_reliance": 14,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 8,
+            "terms": {
+              "hunger": 12,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1035,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1086,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1188,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 18,
+        "tick": 1,
+        "actor": 1001,
+        "place": 0,
+        "destination": 1,
+        "actual_stock": 84,
+        "hunger": 66,
+        "food": 1,
+        "reserve_goal": 2,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": 39,
+          "terms": {
+            "hunger": 13,
+            "local_work": 0,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 81,
+            "terms": {
+              "hunger": 66,
+              "relief": 15
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 39,
+            "terms": {
+              "hunger": 13,
+              "local_work": 0,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 19,
+        "tick": 1,
+        "actor": 1018,
+        "place": 1,
+        "destination": 0,
+        "actual_stock": 0,
+        "hunger": 74,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 0
+            }
+          },
+          "score": 10,
+          "terms": {
+            "hunger": 14,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 89,
+            "terms": {
+              "hunger": 74,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 72,
+            "terms": {
+              "need": 37,
+              "reserve": 12,
+              "self_reliance": 7,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 0
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 2
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1069,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1120,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1171,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      }
+    ],
+    "positive_travel_loses_competition": [
+      {
+        "record": 14,
+        "tick": 1,
+        "actor": 1137,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 84,
+        "hunger": 64,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": 8,
+          "terms": {
+            "hunger": 12,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 79,
+            "terms": {
+              "hunger": 64,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 74,
+            "terms": {
+              "need": 32,
+              "reserve": 12,
+              "self_reliance": 14,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 8,
+            "terms": {
+              "hunger": 12,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1035,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1086,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1188,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 57,
+            "terms": {
+              "caution": -11,
+              "efficient_work": 24,
+              "need": 32,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 18,
+        "tick": 1,
+        "actor": 1001,
+        "place": 0,
+        "destination": 1,
+        "actual_stock": 84,
+        "hunger": 66,
+        "food": 1,
+        "reserve_goal": 2,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": 39,
+          "terms": {
+            "hunger": 13,
+            "local_work": 0,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 81,
+            "terms": {
+              "hunger": 66,
+              "relief": 15
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": 39,
+            "terms": {
+              "hunger": 13,
+              "local_work": 0,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 19,
+        "tick": 1,
+        "actor": 1018,
+        "place": 1,
+        "destination": 0,
+        "actual_stock": 0,
+        "hunger": 74,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 0
+            }
+          },
+          "score": 10,
+          "terms": {
+            "hunger": 14,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 89,
+            "terms": {
+              "hunger": 74,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 72,
+            "terms": {
+              "need": 37,
+              "reserve": 12,
+              "self_reliance": 7,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 0
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 2
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1069,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1120,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1171,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      }
+    ],
+    "unknown_empty": [
+      {
+        "record": 19,
+        "tick": 1,
+        "actor": 1018,
+        "place": 1,
+        "destination": 0,
+        "actual_stock": 0,
+        "hunger": 74,
+        "food": 2,
+        "reserve_goal": 3,
+        "belief": null,
+        "age": null,
+        "remaining": 2047,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 0
+            }
+          },
+          "score": 10,
+          "terms": {
+            "hunger": 14,
+            "local_work": -30,
+            "opportunity": 18,
+            "reserve": 8
+          }
+        },
+        "selected": "Eat",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": "Eat",
+            "score": 89,
+            "terms": {
+              "hunger": 74,
+              "relief": 15
+            }
+          },
+          {
+            "action": "Gather",
+            "score": 72,
+            "terms": {
+              "need": 37,
+              "reserve": 12,
+              "self_reliance": 7,
+              "work": 16
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 0
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 2
+              }
+            },
+            "score": 10,
+            "terms": {
+              "hunger": 14,
+              "local_work": -30,
+              "opportunity": 18,
+              "reserve": 8
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1069,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1120,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          },
+          {
+            "action": {
+              "Invite": {
+                "to": 1171,
+                "kind": "GatherTogether"
+              }
+            },
+            "score": 67,
+            "terms": {
+              "caution": -6,
+              "efficient_work": 24,
+              "need": 37,
+              "reserve": 12,
+              "trust": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 0,
+        "retained_arrival_episodes": 0
+      }
+    ],
+    "E_old_zero": [
+      {
+        "record": 9163,
+        "tick": 448,
+        "actor": 1001,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 60,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        "age": 119,
+        "remaining": 1600,
+        "travel": null,
+        "selected": {
+          "Decline": {
+            "invitation": 603
+          }
+        },
+        "candidates": [
+          {
+            "action": {
+              "Decline": {
+                "invitation": 603
+              }
+            },
+            "score": 68,
+            "terms": {
+              "own_alternative": 68
+            }
+          }
+        ],
+        "incoming": true,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 9204,
+        "tick": 449,
+        "actor": 1001,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 60,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        "age": 120,
+        "remaining": 1599,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": -72,
+          "terms": {
+            "hunger": 12,
+            "local_work": 0,
+            "opportunity": -100,
+            "reserve": 16
+          }
+        },
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -72,
+            "terms": {
+              "hunger": 12,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 9239,
+        "tick": 450,
+        "actor": 1001,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 60,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        "age": 121,
+        "remaining": 1598,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": -72,
+          "terms": {
+            "hunger": 12,
+            "local_work": 0,
+            "opportunity": -100,
+            "reserve": 16
+          }
+        },
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -72,
+            "terms": {
+              "hunger": 12,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      }
+    ],
+    "old_zero_remains_correct": [
+      {
+        "record": 9163,
+        "tick": 448,
+        "actor": 1001,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 60,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        "age": 119,
+        "remaining": 1600,
+        "travel": null,
+        "selected": {
+          "Decline": {
+            "invitation": 603
+          }
+        },
+        "candidates": [
+          {
+            "action": {
+              "Decline": {
+                "invitation": 603
+              }
+            },
+            "score": 68,
+            "terms": {
+              "own_alternative": 68
+            }
+          }
+        ],
+        "incoming": true,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 9204,
+        "tick": 449,
+        "actor": 1001,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 60,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        "age": 120,
+        "remaining": 1599,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": -72,
+          "terms": {
+            "hunger": 12,
+            "local_work": 0,
+            "opportunity": -100,
+            "reserve": 16
+          }
+        },
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -72,
+            "terms": {
+              "hunger": 12,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 9239,
+        "tick": 450,
+        "actor": 1001,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 60,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 329,
+          "receipt": 5997
+        },
+        "age": 121,
+        "remaining": 1598,
+        "travel": {
+          "action": {
+            "Travel": {
+              "to": 1
+            }
+          },
+          "score": -72,
+          "terms": {
+            "hunger": 12,
+            "local_work": 0,
+            "opportunity": -100,
+            "reserve": 16
+          }
+        },
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          },
+          {
+            "action": {
+              "Travel": {
+                "to": 1
+              }
+            },
+            "score": -72,
+            "terms": {
+              "hunger": 12,
+              "local_work": 0,
+              "opportunity": -100,
+              "reserve": 16
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      }
+    ],
+    "F_insufficient_horizon": [
+      {
+        "record": 68264,
+        "tick": 2047,
+        "actor": 1137,
+        "place": 0,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 100,
+        "food": 0,
+        "reserve_goal": 3,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 371,
+          "receipt": 6771
+        },
+        "age": 1676,
+        "remaining": 1,
+        "travel": null,
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 68265,
+        "tick": 2047,
+        "actor": 1154,
+        "place": 2,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 100,
+        "food": 0,
+        "reserve_goal": 3,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 353,
+          "receipt": 6433
+        },
+        "age": 1694,
+        "remaining": 1,
+        "travel": null,
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 2,
+        "retained_arrival_episodes": 0
+      },
+      {
+        "record": 68266,
+        "tick": 2047,
+        "actor": 1171,
+        "place": 0,
+        "destination": 1,
+        "actual_stock": 0,
+        "hunger": 100,
+        "food": 0,
+        "reserve_goal": 2,
+        "belief": {
+          "place": 1,
+          "stock": 0,
+          "observed_at": 325,
+          "receipt": 5914
+        },
+        "age": 1722,
+        "remaining": 1,
+        "travel": null,
+        "selected": "Wait",
+        "candidates": [
+          {
+            "action": "Wait",
+            "score": 0,
+            "terms": {
+              "rest": 0
+            }
+          }
+        ],
+        "incoming": false,
+        "observer_prior_arrivals": 1,
+        "retained_arrival_episodes": 0
+      }
+    ]
+  },
+  "final_checkpoint_raw_sha256": "890426eadeea685f880172106b4db5847d71c0ca370f524d7269008395e0c452",
+  "analysis_raw_sha256": "4df581e84cea529f9d15b7afee984b0f539c0155bcfda4cefcef4b46fa380fd2"
+}

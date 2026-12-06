@@ -1,4 +1,6 @@
 # Preserve exact bytes of newly captured025evidence and provenance.
+docs/development/settlement-v4/**/*.json -text
+docs/development/settlement-v4/**/*.gz -text
 # Existing prospectively published registration retains its prior text handling.
 experiments/025/aborted-run/** -text
 experiments/025/diagnostics/** -text
