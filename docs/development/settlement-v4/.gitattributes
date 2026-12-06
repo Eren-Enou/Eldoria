@@ -1,0 +1,3 @@
+# Preserve newly captured V4 JSON receipts and compressed originals in this tree.
+*.json -text
+*.gz -text

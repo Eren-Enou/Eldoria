@@ -1,0 +1,53 @@
+{
+  "schema": "settlement-v4-development-qualification/v1",
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "binary_sha256": "bf07e54ca51f9a5e5420a8a6ec83235d3d4793c553ca3f0c53671876f1eae3b3",
+  "design_revision": "b6c8159",
+  "source_bindings": 27,
+  "native_checks": {
+    "fmt": 0,
+    "locked_clippy_all_targets": 0,
+    "inherited_tests": 13,
+    "new_tests": 7,
+    "distinct_tests_passed": 20,
+    "full_suite18_then_two_added_targeted_tests": true,
+    "continuation_split_points_per_policy": 9,
+    "fixture_horizon_for_splits": 1024
+  },
+  "independent_checks": {
+    "reader_tests": 6,
+    "diagnosis_tests": 3,
+    "adversarial_categories": 19,
+    "development_fixtures": 8,
+    "horizons": [
+      64,
+      1024
+    ],
+    "presentation_smoke_worlds": 8,
+    "presentation_actor_balances": 64
+  },
+  "lifecycle_tests": 6,
+  "legacy_full_suite_reuse": {
+    "revision": "51401b0",
+    "full_read_only_archive_and_001_026_foundation": true,
+    "original027_exact_replay_and_faults": true,
+    "root_fmt_clippy_tests217": true,
+    "fresh495_portable_512raw_93source_review027_I1": "PASS"
+  },
+  "source_unchanged_for_prior_products_research": true,
+  "main_fixed_worlds_so_far": 0,
+  "main_treatment_worlds_so_far": 0,
+  "budgets": {
+    "scratch_bytes": 83729055,
+    "retained_bytes": 6139262,
+    "build_bytes": 2575230530
+  },
+  "development_failures_preserved": [
+    "initial generator reverse check used an empty replacement; corrected transport checker before any native world",
+    "initial integration test passed successor Config to distinct parent type; corrected test construction",
+    "Clippy caught nested if in a test; collapsed without semantic change",
+    "presentation smoke treated preaggregated score_links as list; corrected scalar handling",
+    "fresh legacy custody detected two new root .gitattributes patterns added during Gate A; restored root file exactly to b5eaa51, scoped new attributes inside V4 only; all inherited guards now pass"
+  ],
+  "preflight_receipt_sha256": "8fafa26a8f891c53202f9cdd7757185f9c20c3b9303e47dc75ed17fad8b5e47e"
+}

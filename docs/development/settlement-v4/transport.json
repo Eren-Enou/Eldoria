@@ -1,0 +1,121 @@
+{
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "bindings": {
+    "parent_runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+    "parent_bindings_lf": {
+      "docs/development/settlement-v3/matrix.json": "6d6d5876f84ab3db276bcf35307ac484ae8d78e17a978adc4e444d49f2e68bf6",
+      "docs/development/settlement-v3/original-source.json": "a542b7bfb3f9f9d6d89d36846f490a92739f055f7657d89cad8e37f6325d1dbd",
+      "docs/development/settlement-v3-design.md": "231012dfeec96689c54a9539fd060b95862feaac165a7b95cbe4cfdf893f680e",
+      "products/settlement-renewal/build.rs": "9c1b42aa9832525e3c3ed8be49d9d88dc266b00d0754b9f7a64dbf6b40c6f22d",
+      "products/settlement-renewal/Cargo.lock": "3b5baa87d1c2373a02c30228c39a3f7f1763b0fb6195aeb0e9fd79051cc2fd05",
+      "products/settlement-renewal/Cargo.toml": "1acce072c6ebcb78c00d6c3d30d0617bdaf4109d1b485163da83f22ff1105016",
+      "products/settlement-renewal/generate.py": "dd490b9294bebec84059fb48bc9c87eae3b54caf9a7bdf01ef71c6f1d987305f",
+      "products/settlement-renewal/src/ecology.rs": "5425201db5b9104dcd79d8014452a3ec327aaa7e2ac0eb542fa7cc5c82ae7070",
+      "products/settlement-renewal/src/lib.rs": "50fb0b2ac7edc2482f2e1cd5805f061f4ac2bd68059c090d88fa1dcdb071a149",
+      "products/settlement-renewal/src/main.rs": "3b9941e13c79f4b29baa217aa2580c5fa18e5e2cb6ae9c2bcaa56980d6f76518",
+      "products/settlement-renewal/src/privacy_tests.rs": "648cdb59785f7412f7f8c66236f7e77c1de75c3bc177ba073124d62a5c21cc45",
+      "products/settlement-renewal/tests/renewal.rs": "401422942b37fff9145c2eadf2d37b7827514536dcd15a9185ff3d6c935661d4",
+      "tools/settlement-analysis/analysis.py": "fe19c0ad90f17b0f107fb9c037f2bd32a29bfb14d1c4144f8939ceb30dca6eda",
+      "tools/settlement-analysis/campaign.py": "1414eb8f53f9e31979e9b7b78b27054204e87a35f2b5e45acf7cdd8e20e9f24b",
+      "tools/settlement-analysis/history_index.py": "813a923b248d39518dd3a952dafbecbf03cc11ba3b57a975397d69094bef1028",
+      "tools/settlement-renewal/index_adapter.py": "3bc114b9be8b673d6f6ca193a15c75b0ba9770a6d0964afc138d19c957852e0b",
+      "tools/settlement-renewal/preflight.py": "0cefa22ea64593b5491bb2c777ac8ef5715b91b59aeb6521b0f26e83cda51bd3",
+      "tools/settlement-renewal/reader.py": "387bf4b90ab5c0394a962ac1e45b56689a0789960fbb8424175fd71dbe7438a4",
+      "tools/settlement-renewal/report.py": "ed1046b5125dd9cb136f18efc5fe5f53578ad267958ffc16d124ad37bd104cb6",
+      "tools/settlement-renewal/run_campaign.py": "df910edefbe88969ff0f5a9feb41701ef8fa9066b2096c40f13292c17cadf69c",
+      "tools/settlement-renewal/support.py": "722081ce36df3ecd9323ff8e2563a3c891727e61f9b03a587aac4ad9fc640a90",
+      "tools/settlement-renewal/test_reader.py": "653f22f1dc9185a46e7cd3a0abb847bc1a1d0caae315cf393ce4cc97187e82ca"
+    },
+    "bindings_lf": {
+      "products/settlement-discovery/Cargo.toml": "b29cd89ce8b828d71fd419c5a7cf54109bba610c10fc45fe5e4c5c37bba167d9",
+      "products/settlement-discovery/Cargo.lock": "3c8fa918a10335b481f25aa3a6815c9a9a0995b7cb0293d70ad6977f8a32098e",
+      "products/settlement-discovery/build.rs": "3cea5c2d3b58aab734b2a4f93592506ac5b20d32a4f978349b5e1475036bd5c4",
+      "products/settlement-discovery/generate.py": "70f974d4eeafdc1c6368e3af47f8fd55df627b67fc7588fdcb144003bb9723b6",
+      "products/settlement-discovery/src/lib.rs": "8b46e1e979f8bbd916aa2641ba4398e0bf25e8d440eb45364be5c841856fea8b",
+      "products/settlement-discovery/src/main.rs": "05d63f60fe31e342c64eb635cff722b29f8dcbafe4de1e445ce98e5fddbe74d3",
+      "products/settlement-discovery/src/discovery.rs": "b9fad467a88d782b1fde80b55955375a1cf674dc416da0d965a4fdbf68284a6c"
+    }
+  },
+  "parent_transport": {
+    "runtime": "0a2ad5c010d95a674af7377606c2e62d38a3c9d5eb11f9c4ef47333ce9cc6459",
+    "bindings": {
+      "products/settlement/build.rs": "90791d2a925b9893b05008a63def6a83c2a87b71159ea01e4eb514ce55145e03",
+      "products/settlement/Cargo.lock": "5bb99225f4393adc5c7c2953e94c78639446d8b5bae569ec8613a6c21643c21f",
+      "products/settlement/Cargo.toml": "0676c1182434d700f3b4a8e10f1c487957161b05a28e43973834c2758e2b7626",
+      "products/settlement/src/lib.rs": "e6754e70004248115450643d681beb8d04f8367f0d956ac15a136a0641b198a9",
+      "products/settlement/src/main.rs": "fce878340dab210f74287c067be827ac424f6071eb8e04a0ffdffb86dce5bece",
+      "products/settlement/src/model.rs": "85c91f0457f39b6022e9f3514b035327ffaf436d569a42e7555c29020693b688",
+      "products/settlement/src/observer.rs": "e8f48099bacac53fe6c5df3b8b5b7b345504814a54bae6941827d737cf854cb6",
+      "products/settlement/src/policy.rs": "179614e51c11d4d54f907238b5a49e329fb617be5268b66284cb1f532ebc72cd",
+      "products/settlement/src/runtime.rs": "84f1b382a2079337286676ebeb638c5db2ff80215ff6d2ad3f5b471aed89b9ad",
+      "products/settlement/src/storage.rs": "0e0164a0ea73229ced8b09cf36e94c025d6deca1bc5b648202f1792519414079",
+      "products/settlement-renewal/build.rs": "9c1b42aa9832525e3c3ed8be49d9d88dc266b00d0754b9f7a64dbf6b40c6f22d",
+      "products/settlement-renewal/Cargo.lock": "3b5baa87d1c2373a02c30228c39a3f7f1763b0fb6195aeb0e9fd79051cc2fd05",
+      "products/settlement-renewal/Cargo.toml": "1acce072c6ebcb78c00d6c3d30d0617bdaf4109d1b485163da83f22ff1105016",
+      "products/settlement-renewal/generate.py": "dd490b9294bebec84059fb48bc9c87eae3b54caf9a7bdf01ef71c6f1d987305f",
+      "products/settlement-renewal/src/ecology.rs": "5425201db5b9104dcd79d8014452a3ec327aaa7e2ac0eb542fa7cc5c82ae7070",
+      "products/settlement-renewal/src/lib.rs": "50fb0b2ac7edc2482f2e1cd5805f061f4ac2bd68059c090d88fa1dcdb071a149",
+      "products/settlement-renewal/src/main.rs": "3b9941e13c79f4b29baa217aa2580c5fa18e5e2cb6ae9c2bcaa56980d6f76518"
+    },
+    "transports": [
+      {
+        "module": "model",
+        "substitutions": 3,
+        "reverse_exact": true,
+        "base_lf_sha256": "85c91f0457f39b6022e9f3514b035327ffaf436d569a42e7555c29020693b688",
+        "generated_lf_sha256": "65cbbb649fe51763d25156f6ec6c94ac9d570e8c88ffa8b725e9b3b7fba03005"
+      },
+      {
+        "module": "runtime",
+        "substitutions": 5,
+        "reverse_exact": true,
+        "base_lf_sha256": "84f1b382a2079337286676ebeb638c5db2ff80215ff6d2ad3f5b471aed89b9ad",
+        "generated_lf_sha256": "3e1ee3ea2fa48d6e5be1e0fb0e727cee73ab096a48ac56653f51d9079c9acd56"
+      },
+      {
+        "module": "storage",
+        "substitutions": 1,
+        "reverse_exact": true,
+        "base_lf_sha256": "0e0164a0ea73229ced8b09cf36e94c025d6deca1bc5b648202f1792519414079",
+        "generated_lf_sha256": "7383d2350a6a6146ca379294f66b2688d6e78b4c0450ddd4ded70c3cafea15c1"
+      },
+      {
+        "module": "observer",
+        "substitutions": 4,
+        "reverse_exact": true,
+        "base_lf_sha256": "e8f48099bacac53fe6c5df3b8b5b7b345504814a54bae6941827d737cf854cb6",
+        "generated_lf_sha256": "d979e5b56bbe2ace11684cda3af2ed77da04c4975f49c68207a86b2c9cef0ff8"
+      }
+    ]
+  },
+  "transports": [
+    {
+      "module": "model",
+      "substitutions": 2,
+      "reverse_exact": true,
+      "parent_generated_lf_sha256": "65cbbb649fe51763d25156f6ec6c94ac9d570e8c88ffa8b725e9b3b7fba03005",
+      "generated_lf_sha256": "958857bb2b5b45ee76f3c378cff339ae75da5d607385bd0a373e673493860611"
+    },
+    {
+      "module": "runtime",
+      "substitutions": 7,
+      "reverse_exact": true,
+      "parent_generated_lf_sha256": "3e1ee3ea2fa48d6e5be1e0fb0e727cee73ab096a48ac56653f51d9079c9acd56",
+      "generated_lf_sha256": "aa57e341e237d78a0d7104de3e17c74d1e9f69d36194358ded03ab90232d761b"
+    },
+    {
+      "module": "storage",
+      "substitutions": 1,
+      "reverse_exact": true,
+      "parent_generated_lf_sha256": "7383d2350a6a6146ca379294f66b2688d6e78b4c0450ddd4ded70c3cafea15c1",
+      "generated_lf_sha256": "2411f12771723cb0b8256b164619f48a86ff6784f0d88fe2d5bcd4a2adadb6ca"
+    },
+    {
+      "module": "observer",
+      "substitutions": 3,
+      "reverse_exact": true,
+      "parent_generated_lf_sha256": "d979e5b56bbe2ace11684cda3af2ed77da04c4975f49c68207a86b2c9cef0ff8",
+      "generated_lf_sha256": "6f56aa06a277159d1309b4678c601aa20de6da5650b129841a2fb014604f1f2c"
+    }
+  ]
+}
