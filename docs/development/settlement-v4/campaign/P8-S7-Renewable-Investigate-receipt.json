@@ -1,0 +1,117 @@
+{
+  "config": {
+    "id": "P8-S7-Renewable-Investigate",
+    "population": 8,
+    "seed": 7,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Investigate"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P8-S7-Renewable-Investigate-initial.json.gz",
+      "raw_sha256": "3c0b6f2665db6831330d250f41c20f3b103f7b27e6a3ff7a2441cffb73e4771e",
+      "gzip_sha256": "ae7f1410b4b6dc4f9463f48d4a0aef9d22955e2f56254520f89d2492b8f69785",
+      "raw_bytes": 2259,
+      "gzip_bytes": 764
+    },
+    "middle": {
+      "file": "P8-S7-Renewable-Investigate-middle.json.gz",
+      "raw_sha256": "1d5e8d0d177ecac9f96f27d2fe40408657d869a87ad7d16c43e7b6595ababe3b",
+      "gzip_sha256": "5838673970697f00cc0762915b152fff77adf158445e2b757a4c24137c16925d",
+      "raw_bytes": 14377266,
+      "gzip_bytes": 340000
+    },
+    "final": {
+      "file": "P8-S7-Renewable-Investigate-final.json.gz",
+      "raw_sha256": "05492e78372a9867c4e0a763d81be36679d0be77aacf661745b46e6e29a86c1f",
+      "gzip_sha256": "32c06e220a72b8938ee5c80910260fd86f7cc72a72332b50bff55cc274a87fe6",
+      "raw_bytes": 30207194,
+      "gzip_bytes": 708395
+    }
+  },
+  "analysis": {
+    "file": "P8-S7-Renewable-Investigate-analysis.json.gz",
+    "raw_sha256": "90d5cea6745e4a0e999ac69b63c1514522592992ea7ab5d971ea442fd74b33bf",
+    "gzip_sha256": "2f98cf5e2cd1d9c2cb06631b4d60c4203ec4ffb5a10a86ecf5e167f8bbde7294",
+    "raw_bytes": 881519,
+    "gzip_bytes": 114082
+  },
+  "causal": {
+    "file": "P8-S7-Renewable-Investigate-causal.json.gz",
+    "raw_sha256": "1171fdf1442a5fda1f866e05118bc0770ea78397eb1b4ee86b74da8d39ecd20a",
+    "gzip_sha256": "9e90323935a00f20475d7818f5d8492c5f471e4f73d95aaf24109e59796db7eb",
+    "raw_bytes": 142970,
+    "gzip_bytes": 19080
+  },
+  "qualification": null,
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 25207,
+    "terminal_prefix": "e6228aa4901d7da3bf7a68b09c2c3220cc5ec67f0ce97852290ea885a3ac19e2",
+    "world": "c0b8c77cd7285b15edbd995383fb3a8f683fd5e2e51baedb1ba14eccb88dcec9",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 15581184,
+  "index_sha256": "412fad7f5b2313a8dc8eb338d015b5a78f12ebe02a0416ff1f8cacae72309d24",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Investigate\\initial.json",
+        "--policy",
+        "Investigate",
+        "--environment",
+        "Renewable",
+        "--population",
+        "8",
+        "--seed",
+        "7",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.04014870000537485
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Investigate\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Investigate\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.3411780000315048
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Investigate\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Investigate\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 0.9094541999511421
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Renewable-Investigate\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 1.5672339999582618
+    }
+  ],
+  "fixed_parent_projection_exact": false,
+  "process_isolated": true
+}

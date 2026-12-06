@@ -1,0 +1,8 @@
+{
+  "scope": "post hoc projection consistency, no simulator execution",
+  "worlds": 18,
+  "investigative_visits": 1223,
+  "all_success_counts_match_frozen_causal": true,
+  "all_admitted_jobs_equal_completed_success_plus_failure": true,
+  "source_receipt_sha256": "91343b150789108a1d6624096f238c28c8285074acafd319bf70f3e66fbb0228"
+}

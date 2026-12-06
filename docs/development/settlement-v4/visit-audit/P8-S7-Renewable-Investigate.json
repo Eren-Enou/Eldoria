@@ -1,0 +1,49 @@
+{
+  "config": {
+    "id": "P8-S7-Renewable-Investigate",
+    "population": 8,
+    "seed": 7,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Investigate"
+  },
+  "checkpoint_raw_sha256": "05492e78372a9867c4e0a763d81be36679d0be77aacf661745b46e6e29a86c1f",
+  "counts": {
+    "positive_arrivals": 1,
+    "positive_visits_with_gather_candidate": 1,
+    "positive_visits_with_solo_or_joint_pursuit": 1,
+    "positive_visits_with_admitted_gather": 1,
+    "positive_visits_with_successful_gather": 1,
+    "positive_visits_with_failed_gather": 1,
+    "positive_visits_without_success_but_with_attempt": 0,
+    "positive_visits_without_admitted_attempt": 0
+  },
+  "visits": [
+    {
+      "decision": 11832,
+      "actor": 1069,
+      "arrival": 11850,
+      "arrival_tick": 970,
+      "initial_observation": {
+        "record": 11851,
+        "tick": 970,
+        "stock": 3,
+        "cause": 11850
+      },
+      "gather_candidate_decisions": 6,
+      "selected_solo_gather": 4,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 4,
+      "successful_gather_jobs": 3,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 11859,
+        "tick": 970,
+        "job": 422,
+        "cause": 11852,
+        "work": "Gather"
+      }
+    }
+  ]
+}

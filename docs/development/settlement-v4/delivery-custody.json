@@ -1,0 +1,51 @@
+{
+  "schema": "settlement-v4-delivery-custody/v1",
+  "source": {
+    "schema": "settlement-v4-source-readers/v1",
+    "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+    "bindings_lf": {
+      ".gitattributes": "b3acf41b932ae053014be7077cea44a44921e9e2e4796fb59ed49e42732b04a3",
+      "docs/development/settlement-v4/.gitattributes": "436114596873276995c7e413d512fea8189a931b924ae99bdf0a11effbd1e5bd",
+      "docs/development/settlement-v4/analysis-contract.md": "237db316b568530806a411fe60f29d636891853a2c7044a9245200cb89eed55d",
+      "docs/development/settlement-v4/matrix.json": "e49add5ddc2f172037dc6df00b1fd1326fa370cc4aac46f464bcaa6606193e95",
+      "docs/development/settlement-v4/parent-source.json": "a7433a0c865c5b9ff5c6d4b3dfede7ca28c693776a6491232131b4faed731bb6",
+      "docs/development/settlement-v4-design.md": "058630a6ce8ac3a307f9422f6bf7f3ea02d2713aede933f8399cc88014f9f235",
+      "products/settlement-discovery/build.rs": "3cea5c2d3b58aab734b2a4f93592506ac5b20d32a4f978349b5e1475036bd5c4",
+      "products/settlement-discovery/Cargo.lock": "3c8fa918a10335b481f25aa3a6815c9a9a0995b7cb0293d70ad6977f8a32098e",
+      "products/settlement-discovery/Cargo.toml": "b29cd89ce8b828d71fd419c5a7cf54109bba610c10fc45fe5e4c5c37bba167d9",
+      "products/settlement-discovery/generate.py": "70f974d4eeafdc1c6368e3af47f8fd55df627b67fc7588fdcb144003bb9723b6",
+      "products/settlement-discovery/src/discovery.rs": "b9fad467a88d782b1fde80b55955375a1cf674dc416da0d965a4fdbf68284a6c",
+      "products/settlement-discovery/src/lib.rs": "8b46e1e979f8bbd916aa2641ba4398e0bf25e8d440eb45364be5c841856fea8b",
+      "products/settlement-discovery/src/main.rs": "05d63f60fe31e342c64eb635cff722b29f8dcbafe4de1e445ce98e5fddbe74d3",
+      "products/settlement-discovery/tests/discovery.rs": "f4a312a1dc9c7711e610cf8cbf10e6247d8027c0b80be600217db8be154240a6",
+      "tools/settlement-discovery/diagnose.py": "ac0b6337a58133b2b5d65e83d299ae907613df66347e9c1df5668c2ce5e4e13f",
+      "tools/settlement-discovery/test_diagnose.py": "2e66c54b8d738b7307455ca8dd5dfcaf688a26143b7ee6c7cb6db4a0e0065fb7",
+      "tools/settlement-discovery/test_v4_reader.py": "61bcd6863b26ae109a0c4c97a36a9310f5317852017faebd15d3574b9a6f8b24",
+      "tools/settlement-discovery/v4_campaign.py": "c4cd8d9af7e8dafabe0bb516ca128756af572eb1f7b7a6b7fc812b12ca5a1548",
+      "tools/settlement-discovery/v4_causal.py": "e19ab912e4769d393c3a31013c2e8a30dcbe787876ea735a812f47cb4c115d82",
+      "tools/settlement-discovery/v4_delivery.py": "7e6ba0c5e02ca5c068e134fb54cb916fb4f6a3a02a21b20516f03cf0966beba6",
+      "tools/settlement-discovery/v4_index.py": "1f3a21690f0512142db41cb6a2a0ebc5cc4668d65dd8f61895424c7a24b43001",
+      "tools/settlement-discovery/v4_life.py": "9f0251bbd849ec270cee9658bc272e23ecde51c0432ec7acf9050d7fbaceb58f",
+      "tools/settlement-discovery/v4_preflight.py": "ef9819281f17f120fef62103ce7764b47603778ef4797e6529e2b8f6d5d88d78",
+      "tools/settlement-discovery/v4_qualify.py": "e1e3f9a8860f3516f76967b2103201e78a49814d95d412d049bc7f2a4b3cc137",
+      "tools/settlement-discovery/v4_reader.py": "c6ab0a739b15c8b08608fac707318b2563e046f267fc2cd1e0ed57dafc17af79",
+      "tools/settlement-discovery/v4_report.py": "b7e2a7064376d4f54e74ec84a77a5b0301d354fbb40c97dabf5abd9bee42cd83",
+      "tools/settlement-discovery/v4_support.py": "ef724e6fa12507836e8ec366c2efa686870a2dde396466a9ac8211c0d109caab"
+    }
+  },
+  "worlds": 36,
+  "fixed_parent_projections": 18,
+  "checkpoint_raw_gzip_hashes": 108,
+  "analysis_raw_gzip_hashes": 36,
+  "causal_raw_gzip_hashes": 36,
+  "index_hashes": 36,
+  "preserved_v3_bindings": 378,
+  "old_world_notebook_metadata_unchanged": 13680,
+  "protected_original_git_diff_empty": true,
+  "budgets": {
+    "scratch_bytes": 3672114554,
+    "retained_bytes": 134310947,
+    "build_bytes": 2575230530
+  },
+  "no_cleanup": true
+}

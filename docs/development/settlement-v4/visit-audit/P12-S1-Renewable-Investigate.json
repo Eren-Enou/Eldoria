@@ -1,0 +1,1093 @@
+{
+  "config": {
+    "id": "P12-S1-Renewable-Investigate",
+    "population": 12,
+    "seed": 1,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Investigate"
+  },
+  "checkpoint_raw_sha256": "435bad707def953887679c361b73c8e643cdf66e43ec09d689800499443df440",
+  "counts": {
+    "positive_arrivals": 15,
+    "positive_visits_with_gather_candidate": 15,
+    "positive_visits_with_solo_or_joint_pursuit": 15,
+    "positive_visits_with_admitted_gather": 15,
+    "positive_visits_with_successful_gather": 10,
+    "positive_visits_with_failed_gather": 12,
+    "positive_visits_without_success_but_with_attempt": 5,
+    "positive_visits_without_admitted_attempt": 0,
+    "empty_arrivals": 32,
+    "empty_visits_with_gather_candidate": 13,
+    "empty_visits_with_solo_or_joint_pursuit": 13,
+    "empty_visits_with_admitted_gather": 13,
+    "empty_visits_with_successful_gather": 10,
+    "empty_visits_with_failed_gather": 11,
+    "empty_visits_without_success_but_with_attempt": 3,
+    "empty_visits_without_admitted_attempt": 19
+  },
+  "visits": [
+    {
+      "decision": 21,
+      "actor": 1052,
+      "arrival": 64,
+      "arrival_tick": 3,
+      "initial_observation": {
+        "record": 65,
+        "tick": 3,
+        "stock": 84,
+        "cause": 64
+      },
+      "gather_candidate_decisions": 19,
+      "selected_solo_gather": 17,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 18,
+      "successful_gather_jobs": 18,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 76,
+        "tick": 3,
+        "job": 17,
+        "cause": 72,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 16115,
+      "actor": 1120,
+      "arrival": 16137,
+      "arrival_tick": 860,
+      "initial_observation": {
+        "record": 16138,
+        "tick": 860,
+        "stock": 3,
+        "cause": 16137
+      },
+      "gather_candidate_decisions": 6,
+      "selected_solo_gather": 4,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 4,
+      "successful_gather_jobs": 4,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 16165,
+        "tick": 860,
+        "job": 677,
+        "cause": 16158,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 16654,
+      "actor": 1171,
+      "arrival": 16668,
+      "arrival_tick": 887,
+      "initial_observation": {
+        "record": 16669,
+        "tick": 887,
+        "stock": 1,
+        "cause": 16668
+      },
+      "gather_candidate_decisions": 2,
+      "selected_solo_gather": 2,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 2,
+      "successful_gather_jobs": 1,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 16682,
+        "tick": 887,
+        "job": 704,
+        "cause": 16672,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 16853,
+      "actor": 1069,
+      "arrival": 16906,
+      "arrival_tick": 897,
+      "initial_observation": {
+        "record": 16907,
+        "tick": 897,
+        "stock": 0,
+        "cause": 16906
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 16915,
+      "actor": 1069,
+      "arrival": 16938,
+      "arrival_tick": 899,
+      "initial_observation": {
+        "record": 16939,
+        "tick": 899,
+        "stock": 0,
+        "cause": 16938
+      },
+      "gather_candidate_decisions": 29,
+      "selected_solo_gather": 25,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 25,
+      "successful_gather_jobs": 3,
+      "failed_gather_jobs": 22,
+      "first_attempt": {
+        "record": 17179,
+        "tick": 905,
+        "job": 764,
+        "cause": 17171,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 22882,
+      "actor": 1052,
+      "arrival": 22921,
+      "arrival_tick": 1098,
+      "initial_observation": {
+        "record": 22922,
+        "tick": 1098,
+        "stock": 10,
+        "cause": 22921
+      },
+      "gather_candidate_decisions": 16,
+      "selected_solo_gather": 15,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 15,
+      "successful_gather_jobs": 9,
+      "failed_gather_jobs": 6,
+      "first_attempt": {
+        "record": 22944,
+        "tick": 1098,
+        "job": 1527,
+        "cause": 22940,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 25785,
+      "actor": 1103,
+      "arrival": 25818,
+      "arrival_tick": 1194,
+      "initial_observation": {
+        "record": 25819,
+        "tick": 1194,
+        "stock": 9,
+        "cause": 25818
+      },
+      "gather_candidate_decisions": 56,
+      "selected_solo_gather": 55,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 55,
+      "successful_gather_jobs": 19,
+      "failed_gather_jobs": 36,
+      "first_attempt": {
+        "record": 25842,
+        "tick": 1194,
+        "job": 1894,
+        "cause": 25834,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 25914,
+      "actor": 1018,
+      "arrival": 25946,
+      "arrival_tick": 1199,
+      "initial_observation": {
+        "record": 25947,
+        "tick": 1199,
+        "stock": 8,
+        "cause": 25946
+      },
+      "gather_candidate_decisions": 6,
+      "selected_solo_gather": 4,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 4,
+      "successful_gather_jobs": 4,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 25976,
+        "tick": 1199,
+        "job": 1913,
+        "cause": 25971,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 26062,
+      "actor": 1154,
+      "arrival": 26097,
+      "arrival_tick": 1204,
+      "initial_observation": {
+        "record": 26098,
+        "tick": 1204,
+        "stock": 5,
+        "cause": 26097
+      },
+      "gather_candidate_decisions": 45,
+      "selected_solo_gather": 44,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 44,
+      "successful_gather_jobs": 12,
+      "failed_gather_jobs": 32,
+      "first_attempt": {
+        "record": 26129,
+        "tick": 1204,
+        "job": 1928,
+        "cause": 26121,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 26497,
+      "actor": 1137,
+      "arrival": 26530,
+      "arrival_tick": 1219,
+      "initial_observation": {
+        "record": 26531,
+        "tick": 1219,
+        "stock": 1,
+        "cause": 26530
+      },
+      "gather_candidate_decisions": 5,
+      "selected_solo_gather": 5,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 5,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 5,
+      "first_attempt": {
+        "record": 26543,
+        "tick": 1219,
+        "job": 1990,
+        "cause": 26540,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 26538,
+      "actor": 1086,
+      "arrival": 26586,
+      "arrival_tick": 1221,
+      "initial_observation": {
+        "record": 26587,
+        "tick": 1221,
+        "stock": 0,
+        "cause": 26586
+      },
+      "gather_candidate_decisions": 51,
+      "selected_solo_gather": 50,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 50,
+      "successful_gather_jobs": 26,
+      "failed_gather_jobs": 24,
+      "first_attempt": {
+        "record": 26869,
+        "tick": 1229,
+        "job": 2030,
+        "cause": 26862,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 26720,
+      "actor": 1069,
+      "arrival": 26747,
+      "arrival_tick": 1226,
+      "initial_observation": {
+        "record": 26748,
+        "tick": 1226,
+        "stock": 0,
+        "cause": 26747
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 1,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 26868,
+        "tick": 1229,
+        "job": 2029,
+        "cause": 26861,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 26975,
+      "actor": 1069,
+      "arrival": 27005,
+      "arrival_tick": 1235,
+      "initial_observation": {
+        "record": 27006,
+        "tick": 1235,
+        "stock": 0,
+        "cause": 27005
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 27648,
+      "actor": 1188,
+      "arrival": 27671,
+      "arrival_tick": 1258,
+      "initial_observation": {
+        "record": 27672,
+        "tick": 1258,
+        "stock": 0,
+        "cause": 27671
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 27902,
+      "actor": 1188,
+      "arrival": 27945,
+      "arrival_tick": 1266,
+      "initial_observation": {
+        "record": 27946,
+        "tick": 1266,
+        "stock": 1,
+        "cause": 27945
+      },
+      "gather_candidate_decisions": 52,
+      "selected_solo_gather": 52,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 52,
+      "successful_gather_jobs": 21,
+      "failed_gather_jobs": 31,
+      "first_attempt": {
+        "record": 27957,
+        "tick": 1266,
+        "job": 2168,
+        "cause": 27949,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 28150,
+      "actor": 1137,
+      "arrival": 28183,
+      "arrival_tick": 1274,
+      "initial_observation": {
+        "record": 28184,
+        "tick": 1274,
+        "stock": 0,
+        "cause": 28183
+      },
+      "gather_candidate_decisions": 40,
+      "selected_solo_gather": 39,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 39,
+      "successful_gather_jobs": 9,
+      "failed_gather_jobs": 30,
+      "first_attempt": {
+        "record": 28337,
+        "tick": 1278,
+        "job": 2219,
+        "cause": 28329,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 28381,
+      "actor": 1001,
+      "arrival": 28410,
+      "arrival_tick": 1282,
+      "initial_observation": {
+        "record": 28411,
+        "tick": 1282,
+        "stock": 0,
+        "cause": 28410
+      },
+      "gather_candidate_decisions": 3,
+      "selected_solo_gather": 3,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 3,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 3,
+      "first_attempt": {
+        "record": 29051,
+        "tick": 1301,
+        "job": 2314,
+        "cause": 29042,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 29835,
+      "actor": 1001,
+      "arrival": 29872,
+      "arrival_tick": 1330,
+      "initial_observation": {
+        "record": 29873,
+        "tick": 1330,
+        "stock": 0,
+        "cause": 29872
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 30542,
+      "actor": 1120,
+      "arrival": 30568,
+      "arrival_tick": 1354,
+      "initial_observation": {
+        "record": 30569,
+        "tick": 1354,
+        "stock": 0,
+        "cause": 30568
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 30693,
+      "actor": 1052,
+      "arrival": 30727,
+      "arrival_tick": 1359,
+      "initial_observation": {
+        "record": 30728,
+        "tick": 1359,
+        "stock": 0,
+        "cause": 30727
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 30749,
+      "actor": 1120,
+      "arrival": 30813,
+      "arrival_tick": 1361,
+      "initial_observation": {
+        "record": 30814,
+        "tick": 1361,
+        "stock": 0,
+        "cause": 30813
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 31441,
+      "actor": 1171,
+      "arrival": 31471,
+      "arrival_tick": 1384,
+      "initial_observation": {
+        "record": 31472,
+        "tick": 1384,
+        "stock": 0,
+        "cause": 31471
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 31577,
+        "tick": 1386,
+        "job": 2640,
+        "cause": 31574,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 31709,
+      "actor": 1171,
+      "arrival": 31760,
+      "arrival_tick": 1393,
+      "initial_observation": {
+        "record": 31761,
+        "tick": 1393,
+        "stock": 0,
+        "cause": 31760
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 35906,
+      "actor": 1035,
+      "arrival": 35937,
+      "arrival_tick": 1535,
+      "initial_observation": {
+        "record": 35938,
+        "tick": 1535,
+        "stock": 0,
+        "cause": 35937
+      },
+      "gather_candidate_decisions": 33,
+      "selected_solo_gather": 33,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 33,
+      "successful_gather_jobs": 11,
+      "failed_gather_jobs": 22,
+      "first_attempt": {
+        "record": 36177,
+        "tick": 1542,
+        "job": 3202,
+        "cause": 36171,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 36501,
+      "actor": 1069,
+      "arrival": 36528,
+      "arrival_tick": 1555,
+      "initial_observation": {
+        "record": 36529,
+        "tick": 1555,
+        "stock": 1,
+        "cause": 36528
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 36545,
+        "tick": 1555,
+        "job": 3245,
+        "cause": 36540,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 36756,
+      "actor": 1069,
+      "arrival": 36779,
+      "arrival_tick": 1564,
+      "initial_observation": {
+        "record": 36780,
+        "tick": 1564,
+        "stock": 0,
+        "cause": 36779
+      },
+      "gather_candidate_decisions": 21,
+      "selected_solo_gather": 20,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 20,
+      "successful_gather_jobs": 1,
+      "failed_gather_jobs": 19,
+      "first_attempt": {
+        "record": 36869,
+        "tick": 1566,
+        "job": 3287,
+        "cause": 36865,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 39189,
+      "actor": 1001,
+      "arrival": 39231,
+      "arrival_tick": 1650,
+      "initial_observation": {
+        "record": 39232,
+        "tick": 1650,
+        "stock": 1,
+        "cause": 39231
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 39254,
+        "tick": 1650,
+        "job": 3572,
+        "cause": 39247,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 39190,
+      "actor": 1018,
+      "arrival": 39233,
+      "arrival_tick": 1650,
+      "initial_observation": {
+        "record": 39234,
+        "tick": 1650,
+        "stock": 1,
+        "cause": 39233
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 39255,
+        "tick": 1650,
+        "job": 3573,
+        "cause": 39248,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 39476,
+      "actor": 1001,
+      "arrival": 39513,
+      "arrival_tick": 1660,
+      "initial_observation": {
+        "record": 39514,
+        "tick": 1660,
+        "stock": 0,
+        "cause": 39513
+      },
+      "gather_candidate_decisions": 27,
+      "selected_solo_gather": 27,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 27,
+      "successful_gather_jobs": 3,
+      "failed_gather_jobs": 24,
+      "first_attempt": {
+        "record": 39592,
+        "tick": 1661,
+        "job": 3618,
+        "cause": 39586,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 39539,
+      "actor": 1018,
+      "arrival": 39593,
+      "arrival_tick": 1662,
+      "initial_observation": {
+        "record": 39594,
+        "tick": 1662,
+        "stock": 0,
+        "cause": 39593
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 40065,
+      "actor": 1052,
+      "arrival": 40106,
+      "arrival_tick": 1680,
+      "initial_observation": {
+        "record": 40107,
+        "tick": 1680,
+        "stock": 0,
+        "cause": 40106
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 40093,
+      "actor": 1120,
+      "arrival": 40160,
+      "arrival_tick": 1681,
+      "initial_observation": {
+        "record": 40161,
+        "tick": 1681,
+        "stock": 0,
+        "cause": 40160
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 1,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 40322,
+        "tick": 1685,
+        "job": 3710,
+        "cause": 40315,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 40289,
+      "actor": 1052,
+      "arrival": 40325,
+      "arrival_tick": 1686,
+      "initial_observation": {
+        "record": 40326,
+        "tick": 1686,
+        "stock": 1,
+        "cause": 40325
+      },
+      "gather_candidate_decisions": 25,
+      "selected_solo_gather": 25,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 25,
+      "successful_gather_jobs": 6,
+      "failed_gather_jobs": 19,
+      "first_attempt": {
+        "record": 40349,
+        "tick": 1686,
+        "job": 3718,
+        "cause": 40343,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 40520,
+      "actor": 1120,
+      "arrival": 40569,
+      "arrival_tick": 1694,
+      "initial_observation": {
+        "record": 40570,
+        "tick": 1694,
+        "stock": 0,
+        "cause": 40569
+      },
+      "gather_candidate_decisions": 25,
+      "selected_solo_gather": 25,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 25,
+      "successful_gather_jobs": 7,
+      "failed_gather_jobs": 18,
+      "first_attempt": {
+        "record": 40729,
+        "tick": 1697,
+        "job": 3768,
+        "cause": 40722,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 41108,
+      "actor": 1171,
+      "arrival": 41162,
+      "arrival_tick": 1713,
+      "initial_observation": {
+        "record": 41163,
+        "tick": 1713,
+        "stock": 0,
+        "cause": 41162
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 41391,
+      "actor": 1171,
+      "arrival": 41457,
+      "arrival_tick": 1721,
+      "initial_observation": {
+        "record": 41458,
+        "tick": 1721,
+        "stock": 1,
+        "cause": 41457
+      },
+      "gather_candidate_decisions": 19,
+      "selected_solo_gather": 19,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 19,
+      "successful_gather_jobs": 4,
+      "failed_gather_jobs": 15,
+      "first_attempt": {
+        "record": 41492,
+        "tick": 1721,
+        "job": 3878,
+        "cause": 41483,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 44657,
+      "actor": 1137,
+      "arrival": 44706,
+      "arrival_tick": 1818,
+      "initial_observation": {
+        "record": 44707,
+        "tick": 1818,
+        "stock": 1,
+        "cause": 44706
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 44721,
+        "tick": 1818,
+        "job": 4341,
+        "cause": 44715,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 44983,
+      "actor": 1137,
+      "arrival": 45020,
+      "arrival_tick": 1828,
+      "initial_observation": {
+        "record": 45021,
+        "tick": 1828,
+        "stock": 0,
+        "cause": 45020
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 45435,
+      "actor": 1154,
+      "arrival": 45476,
+      "arrival_tick": 1842,
+      "initial_observation": {
+        "record": 45477,
+        "tick": 1842,
+        "stock": 0,
+        "cause": 45476
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 46675,
+      "actor": 1069,
+      "arrival": 46709,
+      "arrival_tick": 1884,
+      "initial_observation": {
+        "record": 46710,
+        "tick": 1884,
+        "stock": 0,
+        "cause": 46709
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 46832,
+      "actor": 1069,
+      "arrival": 46887,
+      "arrival_tick": 1889,
+      "initial_observation": {
+        "record": 46888,
+        "tick": 1889,
+        "stock": 0,
+        "cause": 46887
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 49478,
+      "actor": 1001,
+      "arrival": 49514,
+      "arrival_tick": 1980,
+      "initial_observation": {
+        "record": 49515,
+        "tick": 1980,
+        "stock": 0,
+        "cause": 49514
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 49571,
+      "actor": 1018,
+      "arrival": 49607,
+      "arrival_tick": 1983,
+      "initial_observation": {
+        "record": 49608,
+        "tick": 1983,
+        "stock": 0,
+        "cause": 49607
+      },
+      "gather_candidate_decisions": 5,
+      "selected_solo_gather": 5,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 5,
+      "successful_gather_jobs": 4,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 49723,
+        "tick": 1985,
+        "job": 4976,
+        "cause": 49715,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 49679,
+      "actor": 1001,
+      "arrival": 49728,
+      "arrival_tick": 1986,
+      "initial_observation": {
+        "record": 49729,
+        "tick": 1986,
+        "stock": 0,
+        "cause": 49728
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 50601,
+      "actor": 1120,
+      "arrival": 50647,
+      "arrival_tick": 2018,
+      "initial_observation": {
+        "record": 50648,
+        "tick": 2018,
+        "stock": 0,
+        "cause": 50647
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 50803,
+      "actor": 1120,
+      "arrival": 50856,
+      "arrival_tick": 2025,
+      "initial_observation": {
+        "record": 50857,
+        "tick": 2025,
+        "stock": 0,
+        "cause": 50856
+      },
+      "gather_candidate_decisions": 0,
+      "selected_solo_gather": 0,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 0,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 0,
+      "first_attempt": null
+    },
+    {
+      "decision": 51278,
+      "actor": 1171,
+      "arrival": 51328,
+      "arrival_tick": 2041,
+      "initial_observation": {
+        "record": 51329,
+        "tick": 2041,
+        "stock": 0,
+        "cause": 51328
+      },
+      "gather_candidate_decisions": 1,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 0,
+      "failed_gather_jobs": 1,
+      "first_attempt": {
+        "record": 51489,
+        "tick": 2045,
+        "job": 5194,
+        "cause": 51482,
+        "work": "Gather"
+      }
+    }
+  ]
+}

@@ -114,6 +114,7 @@ inspect them if the command fails. A failed or interrupted run remains preserved
 | workbench / portable | Their existing nested tool `target` |
 | settlement / observer | `target/settlement`, `target/settlement-observer` |
 | settlement-renewal | `target/settlement` (distinct package/binary, no per-world target) |
+| settlement-discovery | `target/settlement` (distinct V4 package/binary, Fixed-first research gate) |
 
 The complete executable map is `lifecycle.py::PACKAGES` / `VALIDATIONS`. Build,
 check and test use `--locked -j 1`, explicit manifests and targets. Debug and release

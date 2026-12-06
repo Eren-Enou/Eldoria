@@ -1,0 +1,388 @@
+{
+  "schema": "settlement-v4-final-acceptance/v1",
+  "baseline": "b5eaa51b40c9ac23dd6407f0f6e69eae1a01439e",
+  "publication_stages": {
+    "gate_a": "965d516",
+    "gate_b_matrix": "b6c8159",
+    "native_readers": "caf70bc",
+    "strict_review_source": "5475540",
+    "complete_fixed_gates_before_treatment": "67381cc"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "source_bindings": 27,
+  "source_unchanged": true,
+  "strict_review_bindings": 5,
+  "strict_review_source_unchanged": true,
+  "strict_review_source_sha256": "fb04e18c6e800104df513493b6466559678a9cd624bcf5067798db8d87e2d484",
+  "binary_sha256": "bf07e54ca51f9a5e5420a8a6ec83235d3d4793c553ca3f0c53671876f1eae3b3",
+  "native_checks": {
+    "fmt": 0,
+    "locked_clippy_all_targets": 0,
+    "inherited_tests": 13,
+    "new_tests": 7,
+    "distinct_tests_passed": 20,
+    "full_suite18_then_two_added_targeted_tests": true,
+    "continuation_split_points_per_policy": 9,
+    "fixture_horizon_for_splits": 1024
+  },
+  "independent_development_checks": {
+    "reader_tests": 6,
+    "diagnosis_tests": 3,
+    "adversarial_categories": 19,
+    "development_fixtures": 8,
+    "horizons": [
+      64,
+      1024
+    ],
+    "presentation_smoke_worlds": 8,
+    "presentation_actor_balances": 64
+  },
+  "lifecycle_tests": 6,
+  "strict_review_tests": 2,
+  "gates": {
+    "original_requirements": 42,
+    "original_GO": true,
+    "strict_GO": true,
+    "strict_losing_credit_count": 77354,
+    "broad_counter_false_inclusions": 6,
+    "both_results_published_before_treatment": true
+  },
+  "campaign": {
+    "worlds": 36,
+    "fixed": 18,
+    "investigate": 18,
+    "fixed_parent_projections_exact": 18,
+    "fresh_exact_replays": 36,
+    "exact_reopened_continuations": 36,
+    "independent_middle_final_prefixes": 72,
+    "independent_exact_repeats": 36,
+    "indices_fully_verified": 36,
+    "actor_balances": 360,
+    "receipt_sha256": "2fbd24eef964bfbf53ae51cc7a5cd7cbb84877db0499f524b92c903a895d2f52"
+  },
+  "treatment_entry": {
+    "schema": "settlement-v4-treatment-entry/v1",
+    "published_revision": "67381cc7656df1cea25a2dda2850e376307e8e99",
+    "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+    "source_freeze_sha256": "cd35689d4daa06d53c6b61dfbce6a2934aff6e1e8da987c7cd07bedc9d02cf17",
+    "strict_review_source_sha256": "fb04e18c6e800104df513493b6466559678a9cd624bcf5067798db8d87e2d484",
+    "fixed_receipt_sha256": "bce40867120153b56f7da34088f6580dd7892929dc85da7f04765917db22dffa",
+    "qualification_sha256": "117ea362bc173a2b2befc6249f697425d543188dc873c2549d702caafe897d25",
+    "strict_review_sha256": "21a630959493808e93deb3a1f334382252b0e37ccd99fb3485ee78f467153aaf",
+    "prior_registered_treatment_worlds": 0,
+    "registered_treatment_worlds": 18,
+    "entry": "tools/settlement-discovery-review/run_treatment.py"
+  },
+  "custody": {
+    "schema": "settlement-v4-delivery-custody/v1",
+    "source": {
+      "schema": "settlement-v4-source-readers/v1",
+      "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+      "bindings_lf": {
+        ".gitattributes": "b3acf41b932ae053014be7077cea44a44921e9e2e4796fb59ed49e42732b04a3",
+        "docs/development/settlement-v4/.gitattributes": "436114596873276995c7e413d512fea8189a931b924ae99bdf0a11effbd1e5bd",
+        "docs/development/settlement-v4/analysis-contract.md": "237db316b568530806a411fe60f29d636891853a2c7044a9245200cb89eed55d",
+        "docs/development/settlement-v4/matrix.json": "e49add5ddc2f172037dc6df00b1fd1326fa370cc4aac46f464bcaa6606193e95",
+        "docs/development/settlement-v4/parent-source.json": "a7433a0c865c5b9ff5c6d4b3dfede7ca28c693776a6491232131b4faed731bb6",
+        "docs/development/settlement-v4-design.md": "058630a6ce8ac3a307f9422f6bf7f3ea02d2713aede933f8399cc88014f9f235",
+        "products/settlement-discovery/build.rs": "3cea5c2d3b58aab734b2a4f93592506ac5b20d32a4f978349b5e1475036bd5c4",
+        "products/settlement-discovery/Cargo.lock": "3c8fa918a10335b481f25aa3a6815c9a9a0995b7cb0293d70ad6977f8a32098e",
+        "products/settlement-discovery/Cargo.toml": "b29cd89ce8b828d71fd419c5a7cf54109bba610c10fc45fe5e4c5c37bba167d9",
+        "products/settlement-discovery/generate.py": "70f974d4eeafdc1c6368e3af47f8fd55df627b67fc7588fdcb144003bb9723b6",
+        "products/settlement-discovery/src/discovery.rs": "b9fad467a88d782b1fde80b55955375a1cf674dc416da0d965a4fdbf68284a6c",
+        "products/settlement-discovery/src/lib.rs": "8b46e1e979f8bbd916aa2641ba4398e0bf25e8d440eb45364be5c841856fea8b",
+        "products/settlement-discovery/src/main.rs": "05d63f60fe31e342c64eb635cff722b29f8dcbafe4de1e445ce98e5fddbe74d3",
+        "products/settlement-discovery/tests/discovery.rs": "f4a312a1dc9c7711e610cf8cbf10e6247d8027c0b80be600217db8be154240a6",
+        "tools/settlement-discovery/diagnose.py": "ac0b6337a58133b2b5d65e83d299ae907613df66347e9c1df5668c2ce5e4e13f",
+        "tools/settlement-discovery/test_diagnose.py": "2e66c54b8d738b7307455ca8dd5dfcaf688a26143b7ee6c7cb6db4a0e0065fb7",
+        "tools/settlement-discovery/test_v4_reader.py": "61bcd6863b26ae109a0c4c97a36a9310f5317852017faebd15d3574b9a6f8b24",
+        "tools/settlement-discovery/v4_campaign.py": "c4cd8d9af7e8dafabe0bb516ca128756af572eb1f7b7a6b7fc812b12ca5a1548",
+        "tools/settlement-discovery/v4_causal.py": "e19ab912e4769d393c3a31013c2e8a30dcbe787876ea735a812f47cb4c115d82",
+        "tools/settlement-discovery/v4_delivery.py": "7e6ba0c5e02ca5c068e134fb54cb916fb4f6a3a02a21b20516f03cf0966beba6",
+        "tools/settlement-discovery/v4_index.py": "1f3a21690f0512142db41cb6a2a0ebc5cc4668d65dd8f61895424c7a24b43001",
+        "tools/settlement-discovery/v4_life.py": "9f0251bbd849ec270cee9658bc272e23ecde51c0432ec7acf9050d7fbaceb58f",
+        "tools/settlement-discovery/v4_preflight.py": "ef9819281f17f120fef62103ce7764b47603778ef4797e6529e2b8f6d5d88d78",
+        "tools/settlement-discovery/v4_qualify.py": "e1e3f9a8860f3516f76967b2103201e78a49814d95d412d049bc7f2a4b3cc137",
+        "tools/settlement-discovery/v4_reader.py": "c6ab0a739b15c8b08608fac707318b2563e046f267fc2cd1e0ed57dafc17af79",
+        "tools/settlement-discovery/v4_report.py": "b7e2a7064376d4f54e74ec84a77a5b0301d354fbb40c97dabf5abd9bee42cd83",
+        "tools/settlement-discovery/v4_support.py": "ef724e6fa12507836e8ec366c2efa686870a2dde396466a9ac8211c0d109caab"
+      }
+    },
+    "worlds": 36,
+    "fixed_parent_projections": 18,
+    "checkpoint_raw_gzip_hashes": 108,
+    "analysis_raw_gzip_hashes": 36,
+    "causal_raw_gzip_hashes": 36,
+    "index_hashes": 36,
+    "preserved_v3_bindings": 378,
+    "old_world_notebook_metadata_unchanged": 13680,
+    "protected_original_git_diff_empty": true,
+    "budgets": {
+      "scratch_bytes": 3672114554,
+      "retained_bytes": 134310947,
+      "build_bytes": 2575230530
+    },
+    "no_cleanup": true
+  },
+  "outcome_checks": {
+    "schema": "settlement-v4-outcome-checks/v1",
+    "source_unchanged": true,
+    "strict_review_source_unchanged": true,
+    "matched_initial_states": 18,
+    "treatment_rows": 18,
+    "score_changed_decisions": 130814,
+    "changed_selected_journeys_arrived_and_observed": 1223,
+    "positive_arrivals": 58,
+    "empty_arrivals": 1165,
+    "renewable_actor_less_hunger": 23,
+    "renewable_actor_more_hunger": 27,
+    "renewable_adverse_aggregate_pairs": 1,
+    "finite_limited_no_extra_meals": true,
+    "renewable_extra_meals": 169,
+    "renewable_extra_production": 8,
+    "no_retuning": true
+  },
+  "posthoc_visit_audit": {
+    "scope": "post hoc projection consistency, no simulator execution",
+    "worlds": 18,
+    "investigative_visits": 1223,
+    "all_success_counts_match_frozen_causal": true,
+    "all_admitted_jobs_equal_completed_success_plus_failure": true,
+    "source_receipt_sha256": "91343b150789108a1d6624096f238c28c8285074acafd319bf70f3e66fbb0228"
+  },
+  "legacy_full_suite_reuse": {
+    "revision": "51401b0",
+    "full_read_only_archive_and_001_026_foundation": true,
+    "original027_exact_replay_and_faults": true,
+    "root_fmt_clippy_tests217": true,
+    "fresh495_portable_512raw_93source_review027_I1": "PASS"
+  },
+  "fresh_legacy_and_old_executable_guard_log_sha256": "2ee7c4ac44c3c9646867a7f01e61cc858383e145751200c1e1cb88d78156dc19",
+  "preserved_development_corrections": [
+    "initial generator reverse check used an empty replacement; corrected transport checker before any native world",
+    "initial integration test passed successor Config to distinct parent type; corrected test construction",
+    "Clippy caught nested if in a test; collapsed without semantic change",
+    "presentation smoke treated preaggregated score_links as list; corrected scalar handling",
+    "fresh legacy custody detected two new root .gitattributes patterns added during Gate A; restored root file exactly to b5eaa51, scoped new attributes inside V4 only; all inherited guards now pass"
+  ],
+  "main_campaign_failures": 0,
+  "post_freeze_qualification_correction": "independent strict review, original27 source bindings intact; no rule/matrix/threshold retuning",
+  "operational_costs": {
+    "scope": "one sample per native call/world; includes Windows process, decode, validation, execution and serialization; not isolated ECS throughput",
+    "native_calls": {
+      "init": {
+        "min_seconds": 0.03283129999181256,
+        "median_seconds": 0.039997999992920086,
+        "max_seconds": 0.049302399973385036
+      },
+      "run_to_split": {
+        "min_seconds": 0.2947883000015281,
+        "median_seconds": 0.45272480000858195,
+        "max_seconds": 0.7341936000157148
+      },
+      "resume_to_final": {
+        "min_seconds": 0.7052518000127748,
+        "median_seconds": 1.1978095000376925,
+        "max_seconds": 2.3866393999778666
+      },
+      "exact_fresh_replay": {
+        "min_seconds": 1.2856368999928236,
+        "median_seconds": 2.1221870000008494,
+        "max_seconds": 4.122763600025792
+      }
+    }
+  },
+  "budgets": {
+    "scratch_bytes": 3672133568,
+    "retained_bytes": 152906420,
+    "build_bytes": 2575230530
+  },
+  "storage_report": {
+    "file": "target/storage-cleanup/settlement-v4-usage-final.json",
+    "sha256": "b109238e58c485b15b60011c1e6bb9d9c6431cc7645acc295635ad5af5db51e1",
+    "total_bytes": 66895841380,
+    "disk_free_bytes": 115741753344,
+    "classification_bytes": {
+      "PRESERVE": 19268918560,
+      "UNKNOWN": 31611208996,
+      "REBUILDABLE": 16015711662,
+      "DISPOSABLE TEST OUTPUT": 2162,
+      "ACTIVE": 0
+    },
+    "warnings": [
+      "repository: 62.30 GiB exceeds 45 GiB",
+      "unknown: 29.44 GiB exceeds 15 GiB"
+    ]
+  },
+  "no_cleanup": true,
+  "logs": {
+    "arrival-sensing-test.log": {
+      "bytes": 935,
+      "sha256": "2af48567cd3438608cc31215a160cfbf5852b62296235471ac0befc4597eb2c4"
+    },
+    "clippy-final.log": {
+      "bytes": 1279,
+      "sha256": "e401fc1bb7a41498a80a6fc3f40db753e682b669de3b93978e13eeb12aa77d53"
+    },
+    "clippy-qualified.log": {
+      "bytes": 178,
+      "sha256": "46777ab8e735194a6ffc1ba7338ac5c60a76fc348af9c92c5eb60332b93aa84d"
+    },
+    "clippy-sealed.log": {
+      "bytes": 178,
+      "sha256": "d275274bde584ac0caf1235dc183cfeac04b7b75d81637975a73040210717967"
+    },
+    "delivery-final.log": {
+      "bytes": 510,
+      "sha256": "c2cdbc207df31587fb09560d67211cdb26a095cd752491ee5ec5693870fba166"
+    },
+    "diagnosis-tests.log": {
+      "bytes": 106,
+      "sha256": "8ee4669655aaed29bbc70e28a8ef25f73d1ebe2b002448e637699b5a2cbcaa41"
+    },
+    "fmt-apply.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-arrival-test.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-check.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-clippy-fix.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-final-apply.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-native-fault.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-qualified.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-sealed.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fmt-tests-apply.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gate-a-r1.log": {
+      "bytes": 1224,
+      "sha256": "d16551964e4a1a67fea78ae03dd5c89b1ed71d4cd305c950207fa2a1c81ae6b5"
+    },
+    "gate-a.log": {
+      "bytes": 1224,
+      "sha256": "d16551964e4a1a67fea78ae03dd5c89b1ed71d4cd305c950207fa2a1c81ae6b5"
+    },
+    "legacy-custody-corrected.log": {
+      "bytes": 712,
+      "sha256": "5be8fb7adcce16bbf731d55a760cfc67f66bb7558198e109f147db7a1a628696"
+    },
+    "legacy-custody.log": {
+      "bytes": 847,
+      "sha256": "f3a4fb89354a6d434abbfc977acf8b779ed458ae0b14e6de51db36164586a754"
+    },
+    "legacy-final.log": {
+      "bytes": 639,
+      "sha256": "2ee7c4ac44c3c9646867a7f01e61cc858383e145751200c1e1cb88d78156dc19"
+    },
+    "life-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lifecycle-tests.log": {
+      "bytes": 109,
+      "sha256": "7160d32f0bf63a26fc203811e21ee9cacb813d211110a4892ffeccc56063c84c"
+    },
+    "main-fixed.log": {
+      "bytes": 1218,
+      "sha256": "4e7e968a149f17d878febafdeac8e707572b275d1992241cee26eb03e80d0ddb"
+    },
+    "main-investigate.log": {
+      "bytes": 1281,
+      "sha256": "62cbd3803fa74d53130f637ef8734500f22dd7b3cde04f805bef41f063be1ada"
+    },
+    "native-fault-test.log": {
+      "bytes": 931,
+      "sha256": "9df18f61ddc33f7c1885e055a5be10a49c306ec4b8bee94dbfc2593bd7ea89fb"
+    },
+    "native-tests-final.log": {
+      "bytes": 2647,
+      "sha256": "6bebe06009f81a7f9b69d585dafbba1c6524fdcb9f0ca5e42c9f60cc361448c9"
+    },
+    "native-tests-initial.log": {
+      "bytes": 1686,
+      "sha256": "84c9b637122a425674275f8fe3b96d83c009d6db047df09c3515867a1d226910"
+    },
+    "native-tests-qualified.log": {
+      "bytes": 1673,
+      "sha256": "96e293ab1ec1e261c96cdf037c42f1627a5ec0328d79aaeea993967357fd43b5"
+    },
+    "native-tests-transport-fixed.log": {
+      "bytes": 2105,
+      "sha256": "0f3fc57fe6bf2a850f8e4a0909b505d4a64344492f254ca18302cd85a6dc1eed"
+    },
+    "outcome-checks.log": {
+      "bytes": 87,
+      "sha256": "d2b216559334e4b9f669b5d529e1fe950c437ffbeb1d90457dd825295969ae4b"
+    },
+    "posthoc-visit-audit.log": {
+      "bytes": 2349,
+      "sha256": "4e34cf50f0027078a17e38f84f720485ef52cd734cc28e386f442de0e4afa1bd"
+    },
+    "preflight-v1.log": {
+      "bytes": 501,
+      "sha256": "824894f543d54c1c999b65b7cff87ff15b570caea9d8240d3e90e30a7a935797"
+    },
+    "presentation-smoke-corrected.log": {
+      "bytes": 64,
+      "sha256": "457056236b19ea942986c375e04660fc3d96b6939a7bd8139cb8c520e8272eab"
+    },
+    "presentation-smoke.log": {
+      "bytes": 356,
+      "sha256": "80c54c61653d337ee69bdd47ed9d496200d1a51e6b2e6cea566470450bc9435b"
+    },
+    "qualification-review-tests-sealed.log": {
+      "bytes": 105,
+      "sha256": "4cd49ad0c73a8aa832fab522c6a78b7c7920d0020aa82b81b4234fa118a1a5f0"
+    },
+    "qualification-review-tests.log": {
+      "bytes": 105,
+      "sha256": "4cd49ad0c73a8aa832fab522c6a78b7c7920d0020aa82b81b4234fa118a1a5f0"
+    },
+    "reader-tests-final.log": {
+      "bytes": 109,
+      "sha256": "09a37850a3ab35d3c17c49877271c0f9eb83adb8835d195f2fe6c158e343b570"
+    },
+    "reader-tests-v1.log": {
+      "bytes": 108,
+      "sha256": "fcc2d828cf4eb5e03b8de0c0ccd003483e821d63ac160b4dfee4a97072ed8745"
+    },
+    "release-build.log": {
+      "bytes": 270,
+      "sha256": "c8cdc9b1b3b51b8dc105696259fc413214e26d4083bfc5d633aad8d63ae9b4eb"
+    },
+    "report-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "strict-review.log": {
+      "bytes": 864,
+      "sha256": "5dae35db9948b6e2af9378452f7f46c2d1bae7eada68a464364a291ca71712c2"
+    },
+    "usage-final.log": {
+      "bytes": 16068,
+      "sha256": "4c474b9da0b2fa35e5249d2861ad8ce0549ab850b1c03b4e6b3e87210cafa5c1"
+    }
+  }
+}

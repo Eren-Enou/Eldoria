@@ -1,0 +1,13 @@
+{
+  "schema": "settlement-v4-treatment-entry/v1",
+  "published_revision": "67381cc7656df1cea25a2dda2850e376307e8e99",
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "source_freeze_sha256": "cd35689d4daa06d53c6b61dfbce6a2934aff6e1e8da987c7cd07bedc9d02cf17",
+  "strict_review_source_sha256": "fb04e18c6e800104df513493b6466559678a9cd624bcf5067798db8d87e2d484",
+  "fixed_receipt_sha256": "bce40867120153b56f7da34088f6580dd7892929dc85da7f04765917db22dffa",
+  "qualification_sha256": "117ea362bc173a2b2befc6249f697425d543188dc873c2549d702caafe897d25",
+  "strict_review_sha256": "21a630959493808e93deb3a1f334382252b0e37ccd99fb3485ee78f467153aaf",
+  "prior_registered_treatment_worlds": 0,
+  "registered_treatment_worlds": 18,
+  "entry": "tools/settlement-discovery-review/run_treatment.py"
+}

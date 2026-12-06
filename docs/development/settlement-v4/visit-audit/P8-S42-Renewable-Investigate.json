@@ -1,0 +1,124 @@
+{
+  "config": {
+    "id": "P8-S42-Renewable-Investigate",
+    "population": 8,
+    "seed": 42,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Renewable",
+    "policy": "Investigate"
+  },
+  "checkpoint_raw_sha256": "f5e9e249a8d0d58aea0239acdfc69384a51aaa99c6057b736efc3d4a94097fc0",
+  "counts": {
+    "positive_arrivals": 4,
+    "positive_visits_with_gather_candidate": 4,
+    "positive_visits_with_solo_or_joint_pursuit": 4,
+    "positive_visits_with_admitted_gather": 4,
+    "positive_visits_with_successful_gather": 4,
+    "positive_visits_with_failed_gather": 2,
+    "positive_visits_without_success_but_with_attempt": 0,
+    "positive_visits_without_admitted_attempt": 0
+  },
+  "visits": [
+    {
+      "decision": 12459,
+      "actor": 1120,
+      "arrival": 12481,
+      "arrival_tick": 1010,
+      "initial_observation": {
+        "record": 12482,
+        "tick": 1010,
+        "stock": 3,
+        "cause": 12481
+      },
+      "gather_candidate_decisions": 2,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 1,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 12499,
+        "tick": 1010,
+        "job": 473,
+        "cause": 12495,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 12464,
+      "actor": 1069,
+      "arrival": 12483,
+      "arrival_tick": 1010,
+      "initial_observation": {
+        "record": 12484,
+        "tick": 1010,
+        "stock": 3,
+        "cause": 12483
+      },
+      "gather_candidate_decisions": 2,
+      "selected_solo_gather": 1,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 1,
+      "successful_gather_jobs": 1,
+      "failed_gather_jobs": 0,
+      "first_attempt": {
+        "record": 12497,
+        "tick": 1010,
+        "job": 471,
+        "cause": 12493,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 12555,
+      "actor": 1069,
+      "arrival": 12569,
+      "arrival_tick": 1016,
+      "initial_observation": {
+        "record": 12570,
+        "tick": 1016,
+        "stock": 30,
+        "cause": 12569
+      },
+      "gather_candidate_decisions": 32,
+      "selected_solo_gather": 31,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 31,
+      "successful_gather_jobs": 29,
+      "failed_gather_jobs": 2,
+      "first_attempt": {
+        "record": 12598,
+        "tick": 1016,
+        "job": 481,
+        "cause": 12596,
+        "work": "Gather"
+      }
+    },
+    {
+      "decision": 12558,
+      "actor": 1120,
+      "arrival": 12571,
+      "arrival_tick": 1016,
+      "initial_observation": {
+        "record": 12572,
+        "tick": 1016,
+        "stock": 30,
+        "cause": 12571
+      },
+      "gather_candidate_decisions": 36,
+      "selected_solo_gather": 35,
+      "selected_joint_gather_proposals": 0,
+      "admitted_gather_jobs": 35,
+      "successful_gather_jobs": 29,
+      "failed_gather_jobs": 6,
+      "first_attempt": {
+        "record": 12597,
+        "tick": 1016,
+        "job": 480,
+        "cause": 12591,
+        "work": "Gather"
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "config": {
+    "id": "P8-S7-Limited-Investigate",
+    "population": 8,
+    "seed": 7,
+    "horizon": 2048,
+    "split": 1025,
+    "environment": "Limited",
+    "policy": "Investigate"
+  },
+  "runtime": "1f12a87aa727cc5f9ec39879ae5a39e4d3bc1f669457eb0ceef9fa0ba6d7d0fc",
+  "archives": {
+    "initial": {
+      "file": "P8-S7-Limited-Investigate-initial.json.gz",
+      "raw_sha256": "7b015ed007c815f963a77721bef48a12e892cd7407fa324c1a65df3626e17fb6",
+      "gzip_sha256": "42e772b9b6d684f8a2a897d96864fed4336eb156f9b8a148547d51bfd08bb911",
+      "raw_bytes": 2251,
+      "gzip_bytes": 761
+    },
+    "middle": {
+      "file": "P8-S7-Limited-Investigate-middle.json.gz",
+      "raw_sha256": "f8bc11ceeceff0ef3080ec4f6c59cda511a663adb0f60c7ff9547651ed5471ea",
+      "gzip_sha256": "4d27916a791155f856c0ac1c171bfd8bd05185964263c58f43980a81168d6c2c",
+      "raw_bytes": 16889388,
+      "gzip_bytes": 495873
+    },
+    "final": {
+      "file": "P8-S7-Limited-Investigate-final.json.gz",
+      "raw_sha256": "8e050c31d7f1b691067fbda684dd00315b3671a3ef9ff511156c115354a2d9a9",
+      "gzip_sha256": "e690c5a81f92f687e4fa107683bfa6e7a71d124e29e04521c699f521e3d13eb5",
+      "raw_bytes": 38789451,
+      "gzip_bytes": 1249234
+    }
+  },
+  "analysis": {
+    "file": "P8-S7-Limited-Investigate-analysis.json.gz",
+    "raw_sha256": "44aa328bb55c7835296672b99b32f21ad7d6b043def4d22300fdc54b9a09f758",
+    "gzip_sha256": "1b0a6b5d8fcb2009ac0a0e10d2f650a07399affa723e690a3e28ef5198c8db49",
+    "raw_bytes": 1767450,
+    "gzip_bytes": 242183
+  },
+  "causal": {
+    "file": "P8-S7-Limited-Investigate-causal.json.gz",
+    "raw_sha256": "2892e00f07012dc270e63fee58375ea3544719f00dde74753136372c2a024c8e",
+    "gzip_sha256": "4672af500c516daf04bd66dd75bff659c69a7c17b537e412e85f5e40ddacbc32",
+    "raw_bytes": 397821,
+    "gzip_bytes": 51854
+  },
+  "qualification": null,
+  "exact_fresh_replay": true,
+  "exact_resume": true,
+  "independent_middle_final": true,
+  "independent_repeat": true,
+  "index": {
+    "records": 34904,
+    "terminal_prefix": "ae3938d761d4677b66210ebdafd844f437c440e97cb355f4e85ba241ad5c253c",
+    "world": "945ffcfd971f6ce77c7dfa99186bb5b9f857446ece9e97837765352053125817",
+    "canonical_history_exact": true,
+    "notebook_prefix_algorithm": "unchanged eldoria-observer-prefix/v1"
+  },
+  "index_bytes": 21635072,
+  "index_sha256": "617c86e1ff5f84aeb5f5b3167e725e34d9e1cf3b2c3f700b91d289e537bd87f9",
+  "calls": [
+    {
+      "args": [
+        "init",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Limited-Investigate\\initial.json",
+        "--policy",
+        "Investigate",
+        "--environment",
+        "Limited",
+        "--population",
+        "8",
+        "--seed",
+        "7",
+        "--horizon",
+        "2048"
+      ],
+      "exit": 0,
+      "seconds": 0.03305730002466589
+    },
+    {
+      "args": [
+        "run",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Limited-Investigate\\initial.json",
+        "--ticks",
+        "1025",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Limited-Investigate\\middle.json"
+      ],
+      "exit": 0,
+      "seconds": 0.3592288999934681
+    },
+    {
+      "args": [
+        "resume",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Limited-Investigate\\middle.json",
+        "--ticks",
+        "1023",
+        "--out",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Limited-Investigate\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 0.941349699976854
+    },
+    {
+      "args": [
+        "replay",
+        "C:\\Users\\Aaron\\Eldoria\\target\\settlement-v4\\campaign\\P8-S7-Limited-Investigate\\final.json"
+      ],
+      "exit": 0,
+      "seconds": 2.0930283999769017
+    }
+  ],
+  "fixed_parent_projection_exact": false,
+  "process_isolated": true
+}

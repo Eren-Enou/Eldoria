@@ -1,0 +1,18 @@
+{
+  "schema": "settlement-v4-outcome-checks/v1",
+  "source_unchanged": true,
+  "strict_review_source_unchanged": true,
+  "matched_initial_states": 18,
+  "treatment_rows": 18,
+  "score_changed_decisions": 130814,
+  "changed_selected_journeys_arrived_and_observed": 1223,
+  "positive_arrivals": 58,
+  "empty_arrivals": 1165,
+  "renewable_actor_less_hunger": 23,
+  "renewable_actor_more_hunger": 27,
+  "renewable_adverse_aggregate_pairs": 1,
+  "finite_limited_no_extra_meals": true,
+  "renewable_extra_meals": 169,
+  "renewable_extra_production": 8,
+  "no_retuning": true
+}

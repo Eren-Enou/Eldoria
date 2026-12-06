@@ -1,5 +1,19 @@
 # World of Individuals experiment index
 
+Separate product engineering: [Settlement V4 feasibility](../development/settlement-v4-feasibility.md)
+finds old-zero travel valuation barriers in sealed V3 histories. Its
+[registered mechanism](../development/settlement-v4-design.md) adds one bounded
+actor-local age credit for existing ordinary Travel, preserving original sensing,
+two-tick movement, consent and V3 ecology. New Fixed qualification is mandatory
+before treatment; insufficient coverage means NO-GO. This is not028, adoption or
+an alteration of the027 null/later material-learning NO-GO.
+
+The [completed V4 findings](../development/settlement-v4-results.md) validate36 worlds,
+including all18 exact Fixed/V3 projections and a published strict pre-treatment
+GO review.1223 changed journeys yield58 positive arrival observations and1165 empty.
+Renewable hunger outcomes are mixed, with23 improved/27 worsened actor histories
+and one adverse aggregate pair despite more meals. No policy adoption follows.
+
 Separate product engineering: [Settlement V3 design](../development/settlement-v3-design.md)
 and [validation](../development/settlement-v3-acceptance.md) add finite, explicitly
 costed environmental conversion in a new opt-in product host. Its preregistered

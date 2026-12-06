@@ -1,4 +1,4 @@
-# Settlement V4 checkpoint — qualified source publication
+# Completed Settlement V4 checkpoint
 
 Objective attachment006e72ee. Starting b5eaa51, clean worktree. Read-only Gate A
 diagnosis of all36 sealed V3 R1 worlds completes;378 source/evidence/report bindings
@@ -26,11 +26,33 @@ the27-binding freeze and corrects broad opportunity-cost classification;77354
 genuine losing-credit decisions versus original77360 (six credited winners).
 Two review tests pass. See ../settlement-v4-fixed-gate.md and campaign/strict-review.json.
 
-Next: publish complete Fixed evidence and both GO results; then enter treatment
-only via tools/settlement-discovery-review/run_treatment.py. It guards published
-review/source/input bindings before invoking the frozen Investigate phase.
-No registered Investigate world run yet. Exactly18 allowed, unchanged rule/matrix.
+Complete Fixed evidence and both GO results published67381cc before treatment.
+Treatment entered via tools/settlement-discovery-review/run_treatment.py; exact
+entry/source/review hashes in treatment-entry.json. All18 Investigate pass;36 total
+worlds,108 source archives,72 independent middle/final reconstructions,36 fresh
+exact replay/reopen runs,36 repeat analyses and36 full index/privacy checks pass.
+No main failure or retuning. Frozen report/life/delivery checks pass;360 actor
+food balances close.378 V3 bindings,13,680 old world/notebook identities, old
+product/research source diff and V1/V3/V4 executable hashes remain unchanged.
+
+Results:1223 investigative journeys yield58 positive and1165 empty arrivals.
+Within Renewable: five aggregate hunger gains and one loss,23 better/27 worse/10
+equal actor histories;12/seed7 consumes12 more food yet hunger sum rises59459.
+54 positive arrivals lead to39 successful-gather visits,38 gather-to-meal visits.
+Post hoc pursuit audit distinguishes14 positive visits with failed admitted work
+and one with no admitted attempt; all18 treatment cases/1223 visits cross-check.
+Do not equate score, discovery, effort, successful work or nutrition.
+
+See ../settlement-v4-results.md, ../settlement-v4-acceptance.md and
+../settlement-v4-storage.md; findings.json, life-network.json, delivery-custody.json
+and visit-audit/ hold detailed evidence. Scientific conclusion remains qualified;
+Investigate is optional/unadopted. Next contention diagnosis is a separately
+authorized future design question, not a new implementation or027 adoption.
 Scratch8GiB, retained1GiB, shared cache8GiB, free20GiB; no implicit failure resume
 or automatic cleanup. Frozen original sources remain exact; do not add/edit Python
 inside tools/settlement-discovery while main execution is active.
+Measured scratch about3.67GB, evidence153MB, shared cache2.58GB; budgets pass.
+Read-only repository census fires advisory repository/unknown warnings. No cleanup.
+Final closure manifest/verification and coherent publication finish this milestone;
+no additional simulation or policy work remains. Preserve all source freezes.
 Keep old product sources/saves/indices and001–027 unchanged. No028/adoption/GUI.

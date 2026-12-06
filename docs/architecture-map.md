@@ -4,6 +4,26 @@ Navigation summary, protected through026 with qualification. Source and mode-spe
 contracts remain authoritative; this map does not replace them. Update affected
 rows when ownership, entry points or mode boundaries change.
 
+## Settlement V4 local environmental investigation
+
+[Gate A diagnosis](development/settlement-v4-feasibility.md),
+[registered design](development/settlement-v4-design.md) and
+[checkpoint](development/settlement-v4/checkpoint.md): separate
+`products/settlement-discovery/` owns a selectable Fixed/Investigate host over
+unchanged V3 ecology and original movement/sensing/consent. The bounded age credit
+changes only existing ordinary Travel scores. `tools/settlement-discovery/` owns
+independent local/physical reconstruction, qualification, causal chains and explicit
+new index namespaces. `tools/settlement-discovery-review/` owns strict coverage
+review, guarded treatment entry and the labelled post hoc visit audit. All18 Fixed
+worlds and their published original/strict gates passed before treatment.
+No001–027 change,028 or default adoption.
+
+[Results](development/settlement-v4-results.md): all36 worlds validate.1223 changed
+journeys complete with58 positive/1165 empty arrivals. In Renewable,23 actor histories
+improve cumulative hunger and27 worsen;12/seed7 worsens overall despite more meals.
+Original and strict Fixed gates were published before treatment. Discovery,
+information-dependent choice, successful work and nutrition remain distinct.
+
 ## Settlement V3 finite renewal product
 
 [Physical design](development/settlement-v3-design.md),
